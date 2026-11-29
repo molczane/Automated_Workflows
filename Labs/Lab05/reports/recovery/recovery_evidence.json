@@ -1,0 +1,213 @@
+{
+  "main_catalogue_sha256_unchanged": "9e89cb905ff491497a22df8bfcdf0eca77e0251bb6fff4ee9e3f004be877d4a5",
+  "cases": {
+    "missing-input": {
+      "batch_id": "batch-fd04130638c0cd8a097d91e7ba55af6dc489f563f3c6d4650aca5869213ee7da",
+      "manifest_sha256": "925cc5fdcc2e82b31e425bff65423ec1d52fb5d8f927713c73a2eab64f1ed11b",
+      "before": {
+        "report": "reports/recovery/missing-input/before/report.json",
+        "html": "reports/recovery/missing-input/before/index.html",
+        "snapshot_sha256": "12f2a7d4a820f20bbc12b24af114031a436f48023ead8d7659a2192f4878a100",
+        "counts": {
+          "ready": 0,
+          "complete": 5,
+          "blocked": 1,
+          "unresolved": 0,
+          "failed": 0,
+          "unobserved": 0
+        },
+        "attempts": 5,
+        "observations": 17
+      },
+      "commands": [
+        {
+          "command": [
+            "python",
+            "lab05_cli.py",
+            "case",
+            "--name",
+            "missing-input",
+            "--directory",
+            "cases/missing"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command": [
+            "python",
+            "lab05_cli.py",
+            "report",
+            "--manifest",
+            "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/missing/batch.json",
+            "--output",
+            "reports/recovery/missing-input/before"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "python",
+            "lab05_cli.py",
+            "restore-input",
+            "--manifest",
+            "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/missing/batch.json"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "python",
+            "lab05_cli.py",
+            "run",
+            "--manifest",
+            "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/missing/batch.json"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "python",
+            "lab05_cli.py",
+            "report",
+            "--manifest",
+            "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/missing/batch.json",
+            "--output",
+            "reports/recovery/missing-input/after"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "after": {
+        "report": "reports/recovery/missing-input/after/report.json",
+        "html": "reports/recovery/missing-input/after/index.html",
+        "snapshot_sha256": "2b76cfe16af0531561c793e47ef0ee852413c28c4d8d634dc483f3657bcf8510",
+        "counts": {
+          "ready": 0,
+          "complete": 6,
+          "blocked": 0,
+          "unresolved": 0,
+          "failed": 0,
+          "unobserved": 0
+        },
+        "attempts": 6,
+        "observations": 30
+      },
+      "new_invocations": 1,
+      "original_observations_preserved": 17,
+      "original_output_links_preserved": 5,
+      "affected_member": "S2A_T34UDA_20250604T094637_L2A-river",
+      "request_id": "request-2fd4719c1487b2ee26e807e9e8f1ea6410d5add5b10d6c3c9e1950c663d03660",
+      "missing_role": "red",
+      "attempts_for_member_before_restore": 0,
+      "restored_input_sha256": "ef3ca867df64c8b756ddd817d1ec25c6722f6e88a734863a63a95a9986abf684",
+      "new_attempt_id": "attempt-1751ca7f2601425eb60332cf805da2e7"
+    },
+    "interrupted-worker": {
+      "batch_id": "batch-fd04130638c0cd8a097d91e7ba55af6dc489f563f3c6d4650aca5869213ee7da",
+      "manifest_sha256": "6d0af6a37d10f7723662162b18edc3299ef9acb9083b4c945d420d13baf75dda",
+      "before": {
+        "report": "reports/recovery/interrupted-worker/before/report.json",
+        "html": "reports/recovery/interrupted-worker/before/index.html",
+        "snapshot_sha256": "f910c135e93fb7ef6f31b635090ed422af3b70465fc168abc292b03bbbb17f8b",
+        "counts": {
+          "ready": 0,
+          "complete": 0,
+          "blocked": 5,
+          "unresolved": 1,
+          "failed": 0,
+          "unobserved": 0
+        },
+        "attempts": 1,
+        "observations": 13
+      },
+      "commands": [
+        {
+          "command": [
+            "python",
+            "lab05_cli.py",
+            "case",
+            "--name",
+            "interrupted-worker",
+            "--directory",
+            "cases/worker"
+          ],
+          "exit_code": 1
+        },
+        {
+          "command": [
+            "python",
+            "lab05_cli.py",
+            "report",
+            "--manifest",
+            "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/batch.json",
+            "--output",
+            "reports/recovery/interrupted-worker/before"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "python",
+            "lab05_cli.py",
+            "reconcile",
+            "--manifest",
+            "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/batch.json",
+            "--attempt-id",
+            "attempt-83995cb0519d4030957a854d791f9a93",
+            "--confirm-stopped"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "python",
+            "lab05_cli.py",
+            "run",
+            "--manifest",
+            "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/batch.json"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "python",
+            "lab05_cli.py",
+            "report",
+            "--manifest",
+            "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/batch.json",
+            "--output",
+            "reports/recovery/interrupted-worker/after"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "after": {
+        "report": "reports/recovery/interrupted-worker/after/report.json",
+        "html": "reports/recovery/interrupted-worker/after/index.html",
+        "snapshot_sha256": "43c33a93709c422bd70d9287cdaef729e4552adba1847dfad1fae074f7a33d56",
+        "counts": {
+          "ready": 0,
+          "complete": 6,
+          "blocked": 0,
+          "unresolved": 0,
+          "failed": 0,
+          "unobserved": 0
+        },
+        "attempts": 7,
+        "observations": 31
+      },
+      "new_invocations": 6,
+      "original_observations_preserved": 13,
+      "original_output_links_preserved": 0,
+      "affected_member": "S2A_T34UDA_20250604T094637_L2A-river",
+      "request_id": "request-2fd4719c1487b2ee26e807e9e8f1ea6410d5add5b10d6c3c9e1950c663d03660",
+      "worker_exit_code": 86,
+      "interrupted_attempt_id": "attempt-83995cb0519d4030957a854d791f9a93",
+      "interrupted_stage": "before_rename",
+      "interruption_code": "PROCESS_STOPPED_BEFORE_PUBLISH",
+      "temporary_output_sha256": "1b0f837bce389a728360cd05ea3da8758531faa50b579a9f316ab48821f2f6e9",
+      "quarantined_output": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/quarantine/attempt-83995cb0519d4030957a854d791f9a93.partial.tif",
+      "successful_retry_id": "attempt-6e460090199f4ff7aae9d57321a71edd"
+    }
+  }
+}

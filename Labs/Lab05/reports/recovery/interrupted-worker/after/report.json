@@ -1,0 +1,1804 @@
+{
+  "batch_id": "batch-fd04130638c0cd8a097d91e7ba55af6dc489f563f3c6d4650aca5869213ee7da",
+  "query_version": "lab05_queries_v1",
+  "generated_at": "2026-11-23T09:47:17.696598Z",
+  "membership_sha256": "fd04130638c0cd8a097d91e7ba55af6dc489f563f3c6d4650aca5869213ee7da",
+  "summary": {
+    "expected": 6,
+    "counts": {
+      "ready": 0,
+      "complete": 6,
+      "blocked": 0,
+      "unresolved": 0,
+      "failed": 0,
+      "unobserved": 0
+    },
+    "members": {
+      "ready": [],
+      "complete": [
+        "S2A_T34UDA_20250604T094637_L2A-east",
+        "S2A_T34UDA_20250604T094637_L2A-river",
+        "S2B_T34UDA_20250610T095316_L2A-east",
+        "S2B_T34UDA_20250610T095316_L2A-river",
+        "S2C_T34UDA_20250605T095638_L2A-east",
+        "S2C_T34UDA_20250605T095638_L2A-river"
+      ],
+      "blocked": [],
+      "unresolved": [],
+      "failed": [],
+      "unobserved": []
+    }
+  },
+  "members": [
+    {
+      "member_id": "S2A_T34UDA_20250604T094637_L2A-east",
+      "planned_request_id": "request-564cc1a00e8bd1dd3379d02c150bcb15b06e3acf3c5704492eab5d711f774a1e",
+      "request_id": "request-564cc1a00e8bd1dd3379d02c150bcb15b06e3acf3c5704492eab5d711f774a1e",
+      "observation_id": 27,
+      "state": "complete",
+      "observed_at": "2026-11-23T09:47:17.559035Z",
+      "reason": "Output verified",
+      "attempt_id": "attempt-29448520477a4518a463b939f5e9e660",
+      "evidence": {
+        "artifact_id": "output-a6c053bbdea207ec6cae8b1fecd8e3a9d11a3529dc3ac3919848876ea345cab1",
+        "attempt_id": "attempt-29448520477a4518a463b939f5e9e660",
+        "context": {
+          "active_attempt": null,
+          "attempts_used": 1,
+          "last_attempt": {
+            "attempt_id": "attempt-29448520477a4518a463b939f5e9e660",
+            "error_code": null,
+            "error_message": null,
+            "status": "succeeded"
+          },
+          "max_attempts": 2,
+          "missing_inputs": [],
+          "validation_error": null,
+          "verified_result": {
+            "actual_sha256": "3237dc9506d4d9e7c628dc7de01048a6ead32b90df0bbbb4670807b667ff1e69",
+            "actual_size_bytes": 163957,
+            "artifact_id": "output-a6c053bbdea207ec6cae8b1fecd8e3a9d11a3529dc3ac3919848876ea345cab1",
+            "attempt_id": "attempt-29448520477a4518a463b939f5e9e660",
+            "catalogue_link_verified": true,
+            "checked_at": "2026-11-23T09:47:17.558929Z",
+            "grid_verified": true,
+            "path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-29448520477a4518a463b939f5e9e660.ndvi.tif",
+            "provenance_verified": true,
+            "request_id": "request-564cc1a00e8bd1dd3379d02c150bcb15b06e3acf3c5704492eab5d711f774a1e",
+            "sha256": "3237dc9506d4d9e7c628dc7de01048a6ead32b90df0bbbb4670807b667ff1e69",
+            "size_bytes": 163957,
+            "validation": {
+              "cloud_screened": false,
+              "crs": "EPSG:32634",
+              "dtype": "float32",
+              "mask_policy": "nodata_only",
+              "maximum": 0.8950170278549194,
+              "mean": 0.3555513322353363,
+              "minimum": -0.36459845304489136,
+              "nodata": "NaN",
+              "offset": 0.0,
+              "outside_nominal_range": 0,
+              "scale": 1.0,
+              "shape": [
+                226,
+                219
+              ],
+              "total_pixels": 49494,
+              "transform": [
+                10.0,
+                0.0,
+                424090.0,
+                0.0,
+                -10.0,
+                5545840.0
+              ],
+              "valid_fraction": 0.9650866771729907,
+              "valid_pixels": 47766
+            }
+          }
+        },
+        "inputs": [
+          {
+            "artifact_id": "input-57f6c4f353fbd6ec8586ba2f6acfe88fe97936d0439d5f08c54b53253ceac89c",
+            "lineage": {
+              "aoi": {
+                "bbox": [
+                  19.94,
+                  50.04,
+                  19.97,
+                  50.06
+                ],
+                "crs": "EPSG:4326"
+              },
+              "aoi_key": "394493aeb76b6cb3445ef68c015fdceb44e09d9e4972d96c66e58e8403b87355",
+              "asset_id": "74a138952d6b0c69c51eadf89694b8c6d87ad32c44d0cebf7795552229e60a08",
+              "asset_key": "red",
+              "collection": "sentinel-2-c1-l2a",
+              "item_id": "S2A_T34UDA_20250604T094637_L2A",
+              "metadata_sha256": "e6b117ac3a679b8356322640d3a0c86879502a3dce3c9b28ebf791a7b8f7f1b3",
+              "recipe_version": "native10m-wgs84-mask-v1",
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2A_T34UDA_20250604T094637_L2A/B04.tif",
+              "subset_id": "13d19b99c9e501eafe206741584186324e75a6410c7aa3df61dcab89d15627e0"
+            },
+            "raster": {
+              "aoi_bbox": [
+                19.94,
+                50.04,
+                19.97,
+                50.06
+              ],
+              "asset_key": "red",
+              "crs": "EPSG:32634",
+              "dtype": "uint16",
+              "nodata": 0,
+              "offset": -0.1,
+              "raw_pixel_bytes": 98988,
+              "recipe": "native10m-wgs84-mask-v1",
+              "scale": 0.0001,
+              "shape": [
+                226,
+                219
+              ],
+              "source_shape": [
+                10980,
+                10980
+              ],
+              "source_transform": [
+                10.0,
+                0.0,
+                399960.0,
+                0.0,
+                -10.0,
+                5600040.0
+              ],
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2A_T34UDA_20250604T094637_L2A/B04.tif",
+              "transform": [
+                10.0,
+                0.0,
+                424090.0,
+                0.0,
+                -10.0,
+                5545840.0
+              ],
+              "window": [
+                2413,
+                5420,
+                219,
+                226
+              ]
+            },
+            "role": "red",
+            "sha256": "6e696e135d64a62df163665fe273d0b945878c7864441a20ccddc5c04050c193",
+            "size_bytes": 75278
+          },
+          {
+            "artifact_id": "input-7f632404735d63b7c4f283b50612ca85142c06f6504e331fc90fb007f6dfdc3e",
+            "lineage": {
+              "aoi": {
+                "bbox": [
+                  19.94,
+                  50.04,
+                  19.97,
+                  50.06
+                ],
+                "crs": "EPSG:4326"
+              },
+              "aoi_key": "394493aeb76b6cb3445ef68c015fdceb44e09d9e4972d96c66e58e8403b87355",
+              "asset_id": "0315f21313cfebfd12a148fbec3362416e353bae1e11182dfb918ee4564ccfd6",
+              "asset_key": "nir",
+              "collection": "sentinel-2-c1-l2a",
+              "item_id": "S2A_T34UDA_20250604T094637_L2A",
+              "metadata_sha256": "c02029094b56e1a5756511a55e815a2a14c0e936b73502ed31c5f28f06e8a773",
+              "recipe_version": "native10m-wgs84-mask-v1",
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2A_T34UDA_20250604T094637_L2A/B08.tif",
+              "subset_id": "2f856e16bb7f5647f241944add7da9e868b5071a30e7fccb9940fe60910b70c0"
+            },
+            "raster": {
+              "aoi_bbox": [
+                19.94,
+                50.04,
+                19.97,
+                50.06
+              ],
+              "asset_key": "nir",
+              "crs": "EPSG:32634",
+              "dtype": "uint16",
+              "nodata": 0,
+              "offset": -0.1,
+              "raw_pixel_bytes": 98988,
+              "recipe": "native10m-wgs84-mask-v1",
+              "scale": 0.0001,
+              "shape": [
+                226,
+                219
+              ],
+              "source_shape": [
+                10980,
+                10980
+              ],
+              "source_transform": [
+                10.0,
+                0.0,
+                399960.0,
+                0.0,
+                -10.0,
+                5600040.0
+              ],
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2A_T34UDA_20250604T094637_L2A/B08.tif",
+              "transform": [
+                10.0,
+                0.0,
+                424090.0,
+                0.0,
+                -10.0,
+                5545840.0
+              ],
+              "window": [
+                2413,
+                5420,
+                219,
+                226
+              ]
+            },
+            "role": "nir",
+            "sha256": "588932561a64ae1cbd87e086bff36c277fecf50adafa0851cb36b5f6c726d8be",
+            "size_bytes": 80126
+          }
+        ],
+        "location_checks": [
+          {
+            "artifact_id": "output-a6c053bbdea207ec6cae8b1fecd8e3a9d11a3529dc3ac3919848876ea345cab1",
+            "checked_at": "2026-11-23T09:47:17.557684Z",
+            "error": null,
+            "location_id": "a2158581602235225b7ee55ac1c1b61f4a7d8e1d908215e4b5363bdc8d548fc1",
+            "path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-29448520477a4518a463b939f5e9e660.ndvi.tif",
+            "status": "available"
+          }
+        ],
+        "member_id": "S2A_T34UDA_20250604T094637_L2A-east",
+        "next_check": "Review the mask policy and scientific QC before using the result.",
+        "reason": "Output verified",
+        "rejected_results": [],
+        "request_id": "request-564cc1a00e8bd1dd3379d02c150bcb15b06e3acf3c5704492eab5d711f774a1e",
+        "result": {
+          "actual_sha256": "3237dc9506d4d9e7c628dc7de01048a6ead32b90df0bbbb4670807b667ff1e69",
+          "actual_size_bytes": 163957,
+          "artifact_id": "output-a6c053bbdea207ec6cae8b1fecd8e3a9d11a3529dc3ac3919848876ea345cab1",
+          "attempt_id": "attempt-29448520477a4518a463b939f5e9e660",
+          "catalogue_link_verified": true,
+          "checked_at": "2026-11-23T09:47:17.558929Z",
+          "grid_verified": true,
+          "path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-29448520477a4518a463b939f5e9e660.ndvi.tif",
+          "provenance_verified": true,
+          "request_id": "request-564cc1a00e8bd1dd3379d02c150bcb15b06e3acf3c5704492eab5d711f774a1e",
+          "sha256": "3237dc9506d4d9e7c628dc7de01048a6ead32b90df0bbbb4670807b667ff1e69",
+          "size_bytes": 163957,
+          "validation": {
+            "cloud_screened": false,
+            "crs": "EPSG:32634",
+            "dtype": "float32",
+            "mask_policy": "nodata_only",
+            "maximum": 0.8950170278549194,
+            "mean": 0.3555513322353363,
+            "minimum": -0.36459845304489136,
+            "nodata": "NaN",
+            "offset": 0.0,
+            "outside_nominal_range": 0,
+            "scale": 1.0,
+            "shape": [
+              226,
+              219
+            ],
+            "total_pixels": 49494,
+            "transform": [
+              10.0,
+              0.0,
+              424090.0,
+              0.0,
+              -10.0,
+              5545840.0
+            ],
+            "valid_fraction": 0.9650866771729907,
+            "valid_pixels": 47766
+          }
+        },
+        "state": "complete"
+      },
+      "age_seconds": 0.137024
+    },
+    {
+      "member_id": "S2A_T34UDA_20250604T094637_L2A-river",
+      "planned_request_id": "request-2fd4719c1487b2ee26e807e9e8f1ea6410d5add5b10d6c3c9e1950c663d03660",
+      "request_id": "request-2fd4719c1487b2ee26e807e9e8f1ea6410d5add5b10d6c3c9e1950c663d03660",
+      "observation_id": 26,
+      "state": "complete",
+      "observed_at": "2026-11-23T09:47:17.557201Z",
+      "reason": "Output verified",
+      "attempt_id": "attempt-6e460090199f4ff7aae9d57321a71edd",
+      "evidence": {
+        "artifact_id": "output-4ee37389dd05971ba7fe680eea65d87f7f448fb3765fb945d7e99caa6dde7ca4",
+        "attempt_id": "attempt-6e460090199f4ff7aae9d57321a71edd",
+        "context": {
+          "active_attempt": null,
+          "attempts_used": 2,
+          "last_attempt": {
+            "attempt_id": "attempt-6e460090199f4ff7aae9d57321a71edd",
+            "error_code": null,
+            "error_message": null,
+            "status": "succeeded"
+          },
+          "max_attempts": 2,
+          "missing_inputs": [],
+          "validation_error": null,
+          "verified_result": {
+            "actual_sha256": "9902c58b4567e778d38fcdf7062663c0d6488519b7e933005f430103528b7ece",
+            "actual_size_bytes": 161789,
+            "artifact_id": "output-4ee37389dd05971ba7fe680eea65d87f7f448fb3765fb945d7e99caa6dde7ca4",
+            "attempt_id": "attempt-6e460090199f4ff7aae9d57321a71edd",
+            "catalogue_link_verified": true,
+            "checked_at": "2026-11-23T09:47:17.557095Z",
+            "grid_verified": true,
+            "path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-6e460090199f4ff7aae9d57321a71edd.ndvi.tif",
+            "provenance_verified": true,
+            "request_id": "request-2fd4719c1487b2ee26e807e9e8f1ea6410d5add5b10d6c3c9e1950c663d03660",
+            "sha256": "9902c58b4567e778d38fcdf7062663c0d6488519b7e933005f430103528b7ece",
+            "size_bytes": 161789,
+            "validation": {
+              "cloud_screened": false,
+              "crs": "EPSG:32634",
+              "dtype": "float32",
+              "mask_policy": "nodata_only",
+              "maximum": 0.8816872239112854,
+              "mean": 0.4487844705581665,
+              "minimum": -0.10505836457014084,
+              "nodata": "NaN",
+              "offset": 0.0,
+              "outside_nominal_range": 0,
+              "scale": 1.0,
+              "shape": [
+                227,
+                219
+              ],
+              "total_pixels": 49713,
+              "transform": [
+                10.0,
+                0.0,
+                421940.0,
+                0.0,
+                -10.0,
+                5545880.0
+              ],
+              "valid_fraction": 0.9608351940136383,
+              "valid_pixels": 47766
+            }
+          }
+        },
+        "inputs": [
+          {
+            "artifact_id": "input-331652850adaf4329993d875808c8f484f0193258669c91175a7e127aa51489c",
+            "lineage": {
+              "aoi": {
+                "bbox": [
+                  19.91,
+                  50.04,
+                  19.94,
+                  50.06
+                ],
+                "crs": "EPSG:4326"
+              },
+              "aoi_key": "48e7066dc2510b10454cbc305c90ecb47f71c0966d733d6ab4ec2630c8745724",
+              "asset_id": "74a138952d6b0c69c51eadf89694b8c6d87ad32c44d0cebf7795552229e60a08",
+              "asset_key": "red",
+              "collection": "sentinel-2-c1-l2a",
+              "item_id": "S2A_T34UDA_20250604T094637_L2A",
+              "metadata_sha256": "e6b117ac3a679b8356322640d3a0c86879502a3dce3c9b28ebf791a7b8f7f1b3",
+              "recipe_version": "native10m-wgs84-mask-v1",
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2A_T34UDA_20250604T094637_L2A/B04.tif",
+              "subset_id": "605eae38ac9d08e4a04c6ff64319c2fa97fa109589f3c2a6fdfc27541c6a1fd2"
+            },
+            "raster": {
+              "aoi_bbox": [
+                19.91,
+                50.04,
+                19.94,
+                50.06
+              ],
+              "asset_key": "red",
+              "crs": "EPSG:32634",
+              "dtype": "uint16",
+              "nodata": 0,
+              "offset": -0.1,
+              "raw_pixel_bytes": 99426,
+              "recipe": "native10m-wgs84-mask-v1",
+              "scale": 0.0001,
+              "shape": [
+                227,
+                219
+              ],
+              "source_shape": [
+                10980,
+                10980
+              ],
+              "source_transform": [
+                10.0,
+                0.0,
+                399960.0,
+                0.0,
+                -10.0,
+                5600040.0
+              ],
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2A_T34UDA_20250604T094637_L2A/B04.tif",
+              "transform": [
+                10.0,
+                0.0,
+                421940.0,
+                0.0,
+                -10.0,
+                5545880.0
+              ],
+              "window": [
+                2198,
+                5416,
+                219,
+                227
+              ]
+            },
+            "role": "red",
+            "sha256": "ef3ca867df64c8b756ddd817d1ec25c6722f6e88a734863a63a95a9986abf684",
+            "size_bytes": 74802
+          },
+          {
+            "artifact_id": "input-fba7326c264aca47b39ccef5b6423d14e8fab639d62b4fa5c47fe5d65fa82232",
+            "lineage": {
+              "aoi": {
+                "bbox": [
+                  19.91,
+                  50.04,
+                  19.94,
+                  50.06
+                ],
+                "crs": "EPSG:4326"
+              },
+              "aoi_key": "48e7066dc2510b10454cbc305c90ecb47f71c0966d733d6ab4ec2630c8745724",
+              "asset_id": "0315f21313cfebfd12a148fbec3362416e353bae1e11182dfb918ee4564ccfd6",
+              "asset_key": "nir",
+              "collection": "sentinel-2-c1-l2a",
+              "item_id": "S2A_T34UDA_20250604T094637_L2A",
+              "metadata_sha256": "c02029094b56e1a5756511a55e815a2a14c0e936b73502ed31c5f28f06e8a773",
+              "recipe_version": "native10m-wgs84-mask-v1",
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2A_T34UDA_20250604T094637_L2A/B08.tif",
+              "subset_id": "51a72cca9e72c2a59b1c9e8757db67fa23b52779ee91396aac1e0970d174cdf5"
+            },
+            "raster": {
+              "aoi_bbox": [
+                19.91,
+                50.04,
+                19.94,
+                50.06
+              ],
+              "asset_key": "nir",
+              "crs": "EPSG:32634",
+              "dtype": "uint16",
+              "nodata": 0,
+              "offset": -0.1,
+              "raw_pixel_bytes": 99426,
+              "recipe": "native10m-wgs84-mask-v1",
+              "scale": 0.0001,
+              "shape": [
+                227,
+                219
+              ],
+              "source_shape": [
+                10980,
+                10980
+              ],
+              "source_transform": [
+                10.0,
+                0.0,
+                399960.0,
+                0.0,
+                -10.0,
+                5600040.0
+              ],
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2A_T34UDA_20250604T094637_L2A/B08.tif",
+              "transform": [
+                10.0,
+                0.0,
+                421940.0,
+                0.0,
+                -10.0,
+                5545880.0
+              ],
+              "window": [
+                2198,
+                5416,
+                219,
+                227
+              ]
+            },
+            "role": "nir",
+            "sha256": "e30bbf323834e7602031458e2b00f3d4b5e2ac06cd22a7967acf2032c78ec25c",
+            "size_bytes": 80020
+          }
+        ],
+        "location_checks": [
+          {
+            "artifact_id": "output-4ee37389dd05971ba7fe680eea65d87f7f448fb3765fb945d7e99caa6dde7ca4",
+            "checked_at": "2026-11-23T09:47:17.555893Z",
+            "error": null,
+            "location_id": "a8c53e40753695bf58914aa12b82d0f788955cee3f3caa29623a1f3e048c8923",
+            "path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-6e460090199f4ff7aae9d57321a71edd.ndvi.tif",
+            "status": "available"
+          }
+        ],
+        "member_id": "S2A_T34UDA_20250604T094637_L2A-river",
+        "next_check": "Review the mask policy and scientific QC before using the result.",
+        "reason": "Output verified",
+        "rejected_results": [],
+        "request_id": "request-2fd4719c1487b2ee26e807e9e8f1ea6410d5add5b10d6c3c9e1950c663d03660",
+        "result": {
+          "actual_sha256": "9902c58b4567e778d38fcdf7062663c0d6488519b7e933005f430103528b7ece",
+          "actual_size_bytes": 161789,
+          "artifact_id": "output-4ee37389dd05971ba7fe680eea65d87f7f448fb3765fb945d7e99caa6dde7ca4",
+          "attempt_id": "attempt-6e460090199f4ff7aae9d57321a71edd",
+          "catalogue_link_verified": true,
+          "checked_at": "2026-11-23T09:47:17.557095Z",
+          "grid_verified": true,
+          "path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-6e460090199f4ff7aae9d57321a71edd.ndvi.tif",
+          "provenance_verified": true,
+          "request_id": "request-2fd4719c1487b2ee26e807e9e8f1ea6410d5add5b10d6c3c9e1950c663d03660",
+          "sha256": "9902c58b4567e778d38fcdf7062663c0d6488519b7e933005f430103528b7ece",
+          "size_bytes": 161789,
+          "validation": {
+            "cloud_screened": false,
+            "crs": "EPSG:32634",
+            "dtype": "float32",
+            "mask_policy": "nodata_only",
+            "maximum": 0.8816872239112854,
+            "mean": 0.4487844705581665,
+            "minimum": -0.10505836457014084,
+            "nodata": "NaN",
+            "offset": 0.0,
+            "outside_nominal_range": 0,
+            "scale": 1.0,
+            "shape": [
+              227,
+              219
+            ],
+            "total_pixels": 49713,
+            "transform": [
+              10.0,
+              0.0,
+              421940.0,
+              0.0,
+              -10.0,
+              5545880.0
+            ],
+            "valid_fraction": 0.9608351940136383,
+            "valid_pixels": 47766
+          }
+        },
+        "state": "complete"
+      },
+      "age_seconds": 0.138858
+    },
+    {
+      "member_id": "S2B_T34UDA_20250610T095316_L2A-east",
+      "planned_request_id": "request-f834a7089b7e41b1c1cf10af48f194ab6f6ed95cc4bb1fcd02845db13326b5ee",
+      "request_id": "request-f834a7089b7e41b1c1cf10af48f194ab6f6ed95cc4bb1fcd02845db13326b5ee",
+      "observation_id": 31,
+      "state": "complete",
+      "observed_at": "2026-11-23T09:47:17.566879Z",
+      "reason": "Output verified",
+      "attempt_id": "attempt-bfe242acfe7e4413b283cb1c88999cf0",
+      "evidence": {
+        "artifact_id": "output-18304d85bc55319f3d93b904e092e09825f7bd201861d64af8018e6219c35cdb",
+        "attempt_id": "attempt-bfe242acfe7e4413b283cb1c88999cf0",
+        "context": {
+          "active_attempt": null,
+          "attempts_used": 1,
+          "last_attempt": {
+            "attempt_id": "attempt-bfe242acfe7e4413b283cb1c88999cf0",
+            "error_code": null,
+            "error_message": null,
+            "status": "succeeded"
+          },
+          "max_attempts": 2,
+          "missing_inputs": [],
+          "validation_error": null,
+          "verified_result": {
+            "actual_sha256": "f1f66cacdead85c7b7e228065bca533e0698248ad89801afe453d6af88bd8c35",
+            "actual_size_bytes": 162695,
+            "artifact_id": "output-18304d85bc55319f3d93b904e092e09825f7bd201861d64af8018e6219c35cdb",
+            "attempt_id": "attempt-bfe242acfe7e4413b283cb1c88999cf0",
+            "catalogue_link_verified": true,
+            "checked_at": "2026-11-23T09:47:17.566757Z",
+            "grid_verified": true,
+            "path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-bfe242acfe7e4413b283cb1c88999cf0.ndvi.tif",
+            "provenance_verified": true,
+            "request_id": "request-f834a7089b7e41b1c1cf10af48f194ab6f6ed95cc4bb1fcd02845db13326b5ee",
+            "sha256": "f1f66cacdead85c7b7e228065bca533e0698248ad89801afe453d6af88bd8c35",
+            "size_bytes": 162695,
+            "validation": {
+              "cloud_screened": false,
+              "crs": "EPSG:32634",
+              "dtype": "float32",
+              "mask_policy": "nodata_only",
+              "maximum": 0.9179810881614685,
+              "mean": 0.3971240520477295,
+              "minimum": -0.24483776092529297,
+              "nodata": "NaN",
+              "offset": 0.0,
+              "outside_nominal_range": 0,
+              "scale": 1.0,
+              "shape": [
+                226,
+                219
+              ],
+              "total_pixels": 49494,
+              "transform": [
+                10.0,
+                0.0,
+                424090.0,
+                0.0,
+                -10.0,
+                5545840.0
+              ],
+              "valid_fraction": 0.9650866771729907,
+              "valid_pixels": 47766
+            }
+          }
+        },
+        "inputs": [
+          {
+            "artifact_id": "input-97e3b8759f24bebfc4050194d9ceb5672e662e3c06251df43186a56acf8c3a46",
+            "lineage": {
+              "aoi": {
+                "bbox": [
+                  19.94,
+                  50.04,
+                  19.97,
+                  50.06
+                ],
+                "crs": "EPSG:4326"
+              },
+              "aoi_key": "394493aeb76b6cb3445ef68c015fdceb44e09d9e4972d96c66e58e8403b87355",
+              "asset_id": "ad9f9a8dd240482b973295afc2c8bf1986473da9d9df148cfbc0ce5280802120",
+              "asset_key": "red",
+              "collection": "sentinel-2-c1-l2a",
+              "item_id": "S2B_T34UDA_20250610T095316_L2A",
+              "metadata_sha256": "e26e9e717397aba503fb56d2fb42aa3d01a832564e93ae30618fc872d7030dc7",
+              "recipe_version": "native10m-wgs84-mask-v1",
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2B_T34UDA_20250610T095316_L2A/B04.tif",
+              "subset_id": "92b63a04d79f2d2ff93298e44e793b13a79a54ee31cd5c9f5dc5f921373d544a"
+            },
+            "raster": {
+              "aoi_bbox": [
+                19.94,
+                50.04,
+                19.97,
+                50.06
+              ],
+              "asset_key": "red",
+              "crs": "EPSG:32634",
+              "dtype": "uint16",
+              "nodata": 0,
+              "offset": -0.1,
+              "raw_pixel_bytes": 98988,
+              "recipe": "native10m-wgs84-mask-v1",
+              "scale": 0.0001,
+              "shape": [
+                226,
+                219
+              ],
+              "source_shape": [
+                10980,
+                10980
+              ],
+              "source_transform": [
+                10.0,
+                0.0,
+                399960.0,
+                0.0,
+                -10.0,
+                5600040.0
+              ],
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2B_T34UDA_20250610T095316_L2A/B04.tif",
+              "transform": [
+                10.0,
+                0.0,
+                424090.0,
+                0.0,
+                -10.0,
+                5545840.0
+              ],
+              "window": [
+                2413,
+                5420,
+                219,
+                226
+              ]
+            },
+            "role": "red",
+            "sha256": "7bac18ef40bfca0d288368f3fe46168694931ed982ce53f76a552d48532af990",
+            "size_bytes": 75714
+          },
+          {
+            "artifact_id": "input-fb80b6dc90471b5f5e759cee0b7b10b9cd60b2ad605f3ec8a426f0c64f0efd50",
+            "lineage": {
+              "aoi": {
+                "bbox": [
+                  19.94,
+                  50.04,
+                  19.97,
+                  50.06
+                ],
+                "crs": "EPSG:4326"
+              },
+              "aoi_key": "394493aeb76b6cb3445ef68c015fdceb44e09d9e4972d96c66e58e8403b87355",
+              "asset_id": "cceb3178db73ea5890ddbcc517b05e7d4f2c4134b5d38674e203aa79fd34729b",
+              "asset_key": "nir",
+              "collection": "sentinel-2-c1-l2a",
+              "item_id": "S2B_T34UDA_20250610T095316_L2A",
+              "metadata_sha256": "3a7d443bd1624c5e26fc5ab9892b1281f91591e180d7daa29474788b2b180aad",
+              "recipe_version": "native10m-wgs84-mask-v1",
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2B_T34UDA_20250610T095316_L2A/B08.tif",
+              "subset_id": "1bddcf53c27d895355cbf024848cf39808a30fb99414d211799bc291ea64247b"
+            },
+            "raster": {
+              "aoi_bbox": [
+                19.94,
+                50.04,
+                19.97,
+                50.06
+              ],
+              "asset_key": "nir",
+              "crs": "EPSG:32634",
+              "dtype": "uint16",
+              "nodata": 0,
+              "offset": -0.1,
+              "raw_pixel_bytes": 98988,
+              "recipe": "native10m-wgs84-mask-v1",
+              "scale": 0.0001,
+              "shape": [
+                226,
+                219
+              ],
+              "source_shape": [
+                10980,
+                10980
+              ],
+              "source_transform": [
+                10.0,
+                0.0,
+                399960.0,
+                0.0,
+                -10.0,
+                5600040.0
+              ],
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2B_T34UDA_20250610T095316_L2A/B08.tif",
+              "transform": [
+                10.0,
+                0.0,
+                424090.0,
+                0.0,
+                -10.0,
+                5545840.0
+              ],
+              "window": [
+                2413,
+                5420,
+                219,
+                226
+              ]
+            },
+            "role": "nir",
+            "sha256": "db1fd4e1e9928f139fa06c6106fb51914e934d222a0a18c3bd9617357cb9c984",
+            "size_bytes": 76364
+          }
+        ],
+        "location_checks": [
+          {
+            "artifact_id": "output-18304d85bc55319f3d93b904e092e09825f7bd201861d64af8018e6219c35cdb",
+            "checked_at": "2026-11-23T09:47:17.565420Z",
+            "error": null,
+            "location_id": "480b2bb82dc59ec59880bb25883b49ef88d887cfe60ba3c0df9b8088812e852d",
+            "path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-bfe242acfe7e4413b283cb1c88999cf0.ndvi.tif",
+            "status": "available"
+          }
+        ],
+        "member_id": "S2B_T34UDA_20250610T095316_L2A-east",
+        "next_check": "Review the mask policy and scientific QC before using the result.",
+        "reason": "Output verified",
+        "rejected_results": [],
+        "request_id": "request-f834a7089b7e41b1c1cf10af48f194ab6f6ed95cc4bb1fcd02845db13326b5ee",
+        "result": {
+          "actual_sha256": "f1f66cacdead85c7b7e228065bca533e0698248ad89801afe453d6af88bd8c35",
+          "actual_size_bytes": 162695,
+          "artifact_id": "output-18304d85bc55319f3d93b904e092e09825f7bd201861d64af8018e6219c35cdb",
+          "attempt_id": "attempt-bfe242acfe7e4413b283cb1c88999cf0",
+          "catalogue_link_verified": true,
+          "checked_at": "2026-11-23T09:47:17.566757Z",
+          "grid_verified": true,
+          "path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-bfe242acfe7e4413b283cb1c88999cf0.ndvi.tif",
+          "provenance_verified": true,
+          "request_id": "request-f834a7089b7e41b1c1cf10af48f194ab6f6ed95cc4bb1fcd02845db13326b5ee",
+          "sha256": "f1f66cacdead85c7b7e228065bca533e0698248ad89801afe453d6af88bd8c35",
+          "size_bytes": 162695,
+          "validation": {
+            "cloud_screened": false,
+            "crs": "EPSG:32634",
+            "dtype": "float32",
+            "mask_policy": "nodata_only",
+            "maximum": 0.9179810881614685,
+            "mean": 0.3971240520477295,
+            "minimum": -0.24483776092529297,
+            "nodata": "NaN",
+            "offset": 0.0,
+            "outside_nominal_range": 0,
+            "scale": 1.0,
+            "shape": [
+              226,
+              219
+            ],
+            "total_pixels": 49494,
+            "transform": [
+              10.0,
+              0.0,
+              424090.0,
+              0.0,
+              -10.0,
+              5545840.0
+            ],
+            "valid_fraction": 0.9650866771729907,
+            "valid_pixels": 47766
+          }
+        },
+        "state": "complete"
+      },
+      "age_seconds": 0.12918
+    },
+    {
+      "member_id": "S2B_T34UDA_20250610T095316_L2A-river",
+      "planned_request_id": "request-c371598c8dae515b8ab13582ec12400fabfe1adc59af02c0046624ea4973f8f5",
+      "request_id": "request-c371598c8dae515b8ab13582ec12400fabfe1adc59af02c0046624ea4973f8f5",
+      "observation_id": 30,
+      "state": "complete",
+      "observed_at": "2026-11-23T09:47:17.564784Z",
+      "reason": "Output verified",
+      "attempt_id": "attempt-e58a4ae0768a435498f0b304e96331c5",
+      "evidence": {
+        "artifact_id": "output-eac9b2d9545bf75dc60c653cdefec19a0cd3b13f3797ffa11954abbb09c5d5b3",
+        "attempt_id": "attempt-e58a4ae0768a435498f0b304e96331c5",
+        "context": {
+          "active_attempt": null,
+          "attempts_used": 1,
+          "last_attempt": {
+            "attempt_id": "attempt-e58a4ae0768a435498f0b304e96331c5",
+            "error_code": null,
+            "error_message": null,
+            "status": "succeeded"
+          },
+          "max_attempts": 2,
+          "missing_inputs": [],
+          "validation_error": null,
+          "verified_result": {
+            "actual_sha256": "98429b2e13a24d5c76efb68430897cec080a92c5bc4ffec36b07240d88ac60aa",
+            "actual_size_bytes": 161279,
+            "artifact_id": "output-eac9b2d9545bf75dc60c653cdefec19a0cd3b13f3797ffa11954abbb09c5d5b3",
+            "attempt_id": "attempt-e58a4ae0768a435498f0b304e96331c5",
+            "catalogue_link_verified": true,
+            "checked_at": "2026-11-23T09:47:17.564638Z",
+            "grid_verified": true,
+            "path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-e58a4ae0768a435498f0b304e96331c5.ndvi.tif",
+            "provenance_verified": true,
+            "request_id": "request-c371598c8dae515b8ab13582ec12400fabfe1adc59af02c0046624ea4973f8f5",
+            "sha256": "98429b2e13a24d5c76efb68430897cec080a92c5bc4ffec36b07240d88ac60aa",
+            "size_bytes": 161279,
+            "validation": {
+              "cloud_screened": false,
+              "crs": "EPSG:32634",
+              "dtype": "float32",
+              "mask_policy": "nodata_only",
+              "maximum": 0.9279019236564636,
+              "mean": 0.4958273470401764,
+              "minimum": -0.512646496295929,
+              "nodata": "NaN",
+              "offset": 0.0,
+              "outside_nominal_range": 0,
+              "scale": 1.0,
+              "shape": [
+                227,
+                219
+              ],
+              "total_pixels": 49713,
+              "transform": [
+                10.0,
+                0.0,
+                421940.0,
+                0.0,
+                -10.0,
+                5545880.0
+              ],
+              "valid_fraction": 0.9608351940136383,
+              "valid_pixels": 47766
+            }
+          }
+        },
+        "inputs": [
+          {
+            "artifact_id": "input-f834f4ed9daad4da79d04ff85689d21cb08da616a0acf841756831f626817d5e",
+            "lineage": {
+              "aoi": {
+                "bbox": [
+                  19.91,
+                  50.04,
+                  19.94,
+                  50.06
+                ],
+                "crs": "EPSG:4326"
+              },
+              "aoi_key": "48e7066dc2510b10454cbc305c90ecb47f71c0966d733d6ab4ec2630c8745724",
+              "asset_id": "ad9f9a8dd240482b973295afc2c8bf1986473da9d9df148cfbc0ce5280802120",
+              "asset_key": "red",
+              "collection": "sentinel-2-c1-l2a",
+              "item_id": "S2B_T34UDA_20250610T095316_L2A",
+              "metadata_sha256": "e26e9e717397aba503fb56d2fb42aa3d01a832564e93ae30618fc872d7030dc7",
+              "recipe_version": "native10m-wgs84-mask-v1",
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2B_T34UDA_20250610T095316_L2A/B04.tif",
+              "subset_id": "73438a988f0222716a5d4ed97f32f3254add079e786ce21103784d9c640b1988"
+            },
+            "raster": {
+              "aoi_bbox": [
+                19.91,
+                50.04,
+                19.94,
+                50.06
+              ],
+              "asset_key": "red",
+              "crs": "EPSG:32634",
+              "dtype": "uint16",
+              "nodata": 0,
+              "offset": -0.1,
+              "raw_pixel_bytes": 99426,
+              "recipe": "native10m-wgs84-mask-v1",
+              "scale": 0.0001,
+              "shape": [
+                227,
+                219
+              ],
+              "source_shape": [
+                10980,
+                10980
+              ],
+              "source_transform": [
+                10.0,
+                0.0,
+                399960.0,
+                0.0,
+                -10.0,
+                5600040.0
+              ],
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2B_T34UDA_20250610T095316_L2A/B04.tif",
+              "transform": [
+                10.0,
+                0.0,
+                421940.0,
+                0.0,
+                -10.0,
+                5545880.0
+              ],
+              "window": [
+                2198,
+                5416,
+                219,
+                227
+              ]
+            },
+            "role": "red",
+            "sha256": "938cd4fe09e3522caa895bcd2e0b38ecfeaecc0b8be52507d58a9b71eb906087",
+            "size_bytes": 75674
+          },
+          {
+            "artifact_id": "input-331ec4843623372a8837f3094ede386452a76fe8ef9e70968918695cbbcabfb2",
+            "lineage": {
+              "aoi": {
+                "bbox": [
+                  19.91,
+                  50.04,
+                  19.94,
+                  50.06
+                ],
+                "crs": "EPSG:4326"
+              },
+              "aoi_key": "48e7066dc2510b10454cbc305c90ecb47f71c0966d733d6ab4ec2630c8745724",
+              "asset_id": "cceb3178db73ea5890ddbcc517b05e7d4f2c4134b5d38674e203aa79fd34729b",
+              "asset_key": "nir",
+              "collection": "sentinel-2-c1-l2a",
+              "item_id": "S2B_T34UDA_20250610T095316_L2A",
+              "metadata_sha256": "3a7d443bd1624c5e26fc5ab9892b1281f91591e180d7daa29474788b2b180aad",
+              "recipe_version": "native10m-wgs84-mask-v1",
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2B_T34UDA_20250610T095316_L2A/B08.tif",
+              "subset_id": "6f58b522fb7add633e399b9929628879d42cdea39af5b0a1e417d79053cf9836"
+            },
+            "raster": {
+              "aoi_bbox": [
+                19.91,
+                50.04,
+                19.94,
+                50.06
+              ],
+              "asset_key": "nir",
+              "crs": "EPSG:32634",
+              "dtype": "uint16",
+              "nodata": 0,
+              "offset": -0.1,
+              "raw_pixel_bytes": 99426,
+              "recipe": "native10m-wgs84-mask-v1",
+              "scale": 0.0001,
+              "shape": [
+                227,
+                219
+              ],
+              "source_shape": [
+                10980,
+                10980
+              ],
+              "source_transform": [
+                10.0,
+                0.0,
+                399960.0,
+                0.0,
+                -10.0,
+                5600040.0
+              ],
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2B_T34UDA_20250610T095316_L2A/B08.tif",
+              "transform": [
+                10.0,
+                0.0,
+                421940.0,
+                0.0,
+                -10.0,
+                5545880.0
+              ],
+              "window": [
+                2198,
+                5416,
+                219,
+                227
+              ]
+            },
+            "role": "nir",
+            "sha256": "e41b7f8fec72c21b2f7683cace7339f68c2776dcc6a133684b6abc81b4ba7dca",
+            "size_bytes": 76316
+          }
+        ],
+        "location_checks": [
+          {
+            "artifact_id": "output-eac9b2d9545bf75dc60c653cdefec19a0cd3b13f3797ffa11954abbb09c5d5b3",
+            "checked_at": "2026-11-23T09:47:17.563256Z",
+            "error": null,
+            "location_id": "f8a7a87f582de661e229e9440998fb5db5ecfc647b25b90dea59fdacdcfbdee4",
+            "path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-e58a4ae0768a435498f0b304e96331c5.ndvi.tif",
+            "status": "available"
+          }
+        ],
+        "member_id": "S2B_T34UDA_20250610T095316_L2A-river",
+        "next_check": "Review the mask policy and scientific QC before using the result.",
+        "reason": "Output verified",
+        "rejected_results": [],
+        "request_id": "request-c371598c8dae515b8ab13582ec12400fabfe1adc59af02c0046624ea4973f8f5",
+        "result": {
+          "actual_sha256": "98429b2e13a24d5c76efb68430897cec080a92c5bc4ffec36b07240d88ac60aa",
+          "actual_size_bytes": 161279,
+          "artifact_id": "output-eac9b2d9545bf75dc60c653cdefec19a0cd3b13f3797ffa11954abbb09c5d5b3",
+          "attempt_id": "attempt-e58a4ae0768a435498f0b304e96331c5",
+          "catalogue_link_verified": true,
+          "checked_at": "2026-11-23T09:47:17.564638Z",
+          "grid_verified": true,
+          "path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-e58a4ae0768a435498f0b304e96331c5.ndvi.tif",
+          "provenance_verified": true,
+          "request_id": "request-c371598c8dae515b8ab13582ec12400fabfe1adc59af02c0046624ea4973f8f5",
+          "sha256": "98429b2e13a24d5c76efb68430897cec080a92c5bc4ffec36b07240d88ac60aa",
+          "size_bytes": 161279,
+          "validation": {
+            "cloud_screened": false,
+            "crs": "EPSG:32634",
+            "dtype": "float32",
+            "mask_policy": "nodata_only",
+            "maximum": 0.9279019236564636,
+            "mean": 0.4958273470401764,
+            "minimum": -0.512646496295929,
+            "nodata": "NaN",
+            "offset": 0.0,
+            "outside_nominal_range": 0,
+            "scale": 1.0,
+            "shape": [
+              227,
+              219
+            ],
+            "total_pixels": 49713,
+            "transform": [
+              10.0,
+              0.0,
+              421940.0,
+              0.0,
+              -10.0,
+              5545880.0
+            ],
+            "valid_fraction": 0.9608351940136383,
+            "valid_pixels": 47766
+          }
+        },
+        "state": "complete"
+      },
+      "age_seconds": 0.131275
+    },
+    {
+      "member_id": "S2C_T34UDA_20250605T095638_L2A-east",
+      "planned_request_id": "request-0b8258bf3b89af35e2a1d3394c7e13379e7c432a126963c81c891211469d3789",
+      "request_id": "request-0b8258bf3b89af35e2a1d3394c7e13379e7c432a126963c81c891211469d3789",
+      "observation_id": 29,
+      "state": "complete",
+      "observed_at": "2026-11-23T09:47:17.562743Z",
+      "reason": "Output verified",
+      "attempt_id": "attempt-51e7eaf778204c0da412e4c7229f9515",
+      "evidence": {
+        "artifact_id": "output-39b9333ba387102338c71ecbb198f2bf32fbb61b527d830cbe9163339bdd8462",
+        "attempt_id": "attempt-51e7eaf778204c0da412e4c7229f9515",
+        "context": {
+          "active_attempt": null,
+          "attempts_used": 1,
+          "last_attempt": {
+            "attempt_id": "attempt-51e7eaf778204c0da412e4c7229f9515",
+            "error_code": null,
+            "error_message": null,
+            "status": "succeeded"
+          },
+          "max_attempts": 2,
+          "missing_inputs": [],
+          "validation_error": null,
+          "verified_result": {
+            "actual_sha256": "32240082130012b65acf9b0763b66dbec04158f9462769a41c1b7783ac8db811",
+            "actual_size_bytes": 161969,
+            "artifact_id": "output-39b9333ba387102338c71ecbb198f2bf32fbb61b527d830cbe9163339bdd8462",
+            "attempt_id": "attempt-51e7eaf778204c0da412e4c7229f9515",
+            "catalogue_link_verified": true,
+            "checked_at": "2026-11-23T09:47:17.562632Z",
+            "grid_verified": true,
+            "path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-51e7eaf778204c0da412e4c7229f9515.ndvi.tif",
+            "provenance_verified": true,
+            "request_id": "request-0b8258bf3b89af35e2a1d3394c7e13379e7c432a126963c81c891211469d3789",
+            "sha256": "32240082130012b65acf9b0763b66dbec04158f9462769a41c1b7783ac8db811",
+            "size_bytes": 161969,
+            "validation": {
+              "cloud_screened": false,
+              "crs": "EPSG:32634",
+              "dtype": "float32",
+              "mask_policy": "nodata_only",
+              "maximum": 0.9336169958114624,
+              "mean": 0.41873010993003845,
+              "minimum": -0.05242334306240082,
+              "nodata": "NaN",
+              "offset": 0.0,
+              "outside_nominal_range": 0,
+              "scale": 1.0,
+              "shape": [
+                226,
+                219
+              ],
+              "total_pixels": 49494,
+              "transform": [
+                10.0,
+                0.0,
+                424090.0,
+                0.0,
+                -10.0,
+                5545840.0
+              ],
+              "valid_fraction": 0.9650866771729907,
+              "valid_pixels": 47766
+            }
+          }
+        },
+        "inputs": [
+          {
+            "artifact_id": "input-52a4c883a7e736674a2881151e8f85ab34d7fa11e2c31408bb5f0b16be07ae96",
+            "lineage": {
+              "aoi": {
+                "bbox": [
+                  19.94,
+                  50.04,
+                  19.97,
+                  50.06
+                ],
+                "crs": "EPSG:4326"
+              },
+              "aoi_key": "394493aeb76b6cb3445ef68c015fdceb44e09d9e4972d96c66e58e8403b87355",
+              "asset_id": "923ad24d7dc392e5a7bd1a701e91806a8803bf092e521e27b099345c50d5ecdc",
+              "asset_key": "red",
+              "collection": "sentinel-2-c1-l2a",
+              "item_id": "S2C_T34UDA_20250605T095638_L2A",
+              "metadata_sha256": "510ce94b78663e7261c41c40221af07448153dfd2ad8c7d3e3fd13f0e09c14d9",
+              "recipe_version": "native10m-wgs84-mask-v1",
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2C_T34UDA_20250605T095638_L2A/B04.tif",
+              "subset_id": "647f294cce3a524af114221163febd60ec4a097ac2cc0cbb8b386e478e8d0e33"
+            },
+            "raster": {
+              "aoi_bbox": [
+                19.94,
+                50.04,
+                19.97,
+                50.06
+              ],
+              "asset_key": "red",
+              "crs": "EPSG:32634",
+              "dtype": "uint16",
+              "nodata": 0,
+              "offset": -0.1,
+              "raw_pixel_bytes": 98988,
+              "recipe": "native10m-wgs84-mask-v1",
+              "scale": 0.0001,
+              "shape": [
+                226,
+                219
+              ],
+              "source_shape": [
+                10980,
+                10980
+              ],
+              "source_transform": [
+                10.0,
+                0.0,
+                399960.0,
+                0.0,
+                -10.0,
+                5600040.0
+              ],
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2C_T34UDA_20250605T095638_L2A/B04.tif",
+              "transform": [
+                10.0,
+                0.0,
+                424090.0,
+                0.0,
+                -10.0,
+                5545840.0
+              ],
+              "window": [
+                2413,
+                5420,
+                219,
+                226
+              ]
+            },
+            "role": "red",
+            "sha256": "4070bed64832e02f785b532e7f77e0a65249064677ba44a44ce384fffaafa0ef",
+            "size_bytes": 76362
+          },
+          {
+            "artifact_id": "input-44a984ec7bf1c1129ec6f7aa5ed83e153538dc8fce544f066b5d110be1aca2cd",
+            "lineage": {
+              "aoi": {
+                "bbox": [
+                  19.94,
+                  50.04,
+                  19.97,
+                  50.06
+                ],
+                "crs": "EPSG:4326"
+              },
+              "aoi_key": "394493aeb76b6cb3445ef68c015fdceb44e09d9e4972d96c66e58e8403b87355",
+              "asset_id": "0b9b8fa003241cdc71532357640d510e83652149a30d9e2a893c1a69dd5c1f93",
+              "asset_key": "nir",
+              "collection": "sentinel-2-c1-l2a",
+              "item_id": "S2C_T34UDA_20250605T095638_L2A",
+              "metadata_sha256": "a3eb4248b73d1a5579d277c06753bda6c2bf88b9ba4b95dd08cd4e58b20dc1c7",
+              "recipe_version": "native10m-wgs84-mask-v1",
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2C_T34UDA_20250605T095638_L2A/B08.tif",
+              "subset_id": "fcde160fa4208d5b6ca010c220bb2c630a9432b3d2b7e2f1dec7f85f1991d538"
+            },
+            "raster": {
+              "aoi_bbox": [
+                19.94,
+                50.04,
+                19.97,
+                50.06
+              ],
+              "asset_key": "nir",
+              "crs": "EPSG:32634",
+              "dtype": "uint16",
+              "nodata": 0,
+              "offset": -0.1,
+              "raw_pixel_bytes": 98988,
+              "recipe": "native10m-wgs84-mask-v1",
+              "scale": 0.0001,
+              "shape": [
+                226,
+                219
+              ],
+              "source_shape": [
+                10980,
+                10980
+              ],
+              "source_transform": [
+                10.0,
+                0.0,
+                399960.0,
+                0.0,
+                -10.0,
+                5600040.0
+              ],
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2C_T34UDA_20250605T095638_L2A/B08.tif",
+              "transform": [
+                10.0,
+                0.0,
+                424090.0,
+                0.0,
+                -10.0,
+                5545840.0
+              ],
+              "window": [
+                2413,
+                5420,
+                219,
+                226
+              ]
+            },
+            "role": "nir",
+            "sha256": "794e5c9a6624de0e529f0f23a925fe4476fed04fcf3d3d2e178267f88c1ea99b",
+            "size_bytes": 76380
+          }
+        ],
+        "location_checks": [
+          {
+            "artifact_id": "output-39b9333ba387102338c71ecbb198f2bf32fbb61b527d830cbe9163339bdd8462",
+            "checked_at": "2026-11-23T09:47:17.561353Z",
+            "error": null,
+            "location_id": "2f7f9fbf939df873b4d05fc015503fc0946a3b0672988c922e900d3ca1a2b0bd",
+            "path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-51e7eaf778204c0da412e4c7229f9515.ndvi.tif",
+            "status": "available"
+          }
+        ],
+        "member_id": "S2C_T34UDA_20250605T095638_L2A-east",
+        "next_check": "Review the mask policy and scientific QC before using the result.",
+        "reason": "Output verified",
+        "rejected_results": [],
+        "request_id": "request-0b8258bf3b89af35e2a1d3394c7e13379e7c432a126963c81c891211469d3789",
+        "result": {
+          "actual_sha256": "32240082130012b65acf9b0763b66dbec04158f9462769a41c1b7783ac8db811",
+          "actual_size_bytes": 161969,
+          "artifact_id": "output-39b9333ba387102338c71ecbb198f2bf32fbb61b527d830cbe9163339bdd8462",
+          "attempt_id": "attempt-51e7eaf778204c0da412e4c7229f9515",
+          "catalogue_link_verified": true,
+          "checked_at": "2026-11-23T09:47:17.562632Z",
+          "grid_verified": true,
+          "path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-51e7eaf778204c0da412e4c7229f9515.ndvi.tif",
+          "provenance_verified": true,
+          "request_id": "request-0b8258bf3b89af35e2a1d3394c7e13379e7c432a126963c81c891211469d3789",
+          "sha256": "32240082130012b65acf9b0763b66dbec04158f9462769a41c1b7783ac8db811",
+          "size_bytes": 161969,
+          "validation": {
+            "cloud_screened": false,
+            "crs": "EPSG:32634",
+            "dtype": "float32",
+            "mask_policy": "nodata_only",
+            "maximum": 0.9336169958114624,
+            "mean": 0.41873010993003845,
+            "minimum": -0.05242334306240082,
+            "nodata": "NaN",
+            "offset": 0.0,
+            "outside_nominal_range": 0,
+            "scale": 1.0,
+            "shape": [
+              226,
+              219
+            ],
+            "total_pixels": 49494,
+            "transform": [
+              10.0,
+              0.0,
+              424090.0,
+              0.0,
+              -10.0,
+              5545840.0
+            ],
+            "valid_fraction": 0.9650866771729907,
+            "valid_pixels": 47766
+          }
+        },
+        "state": "complete"
+      },
+      "age_seconds": 0.133316
+    },
+    {
+      "member_id": "S2C_T34UDA_20250605T095638_L2A-river",
+      "planned_request_id": "request-65f618b28c63ae615863e39a5715b96e5783925c7f9ab5e079d551acf267c4fb",
+      "request_id": "request-65f618b28c63ae615863e39a5715b96e5783925c7f9ab5e079d551acf267c4fb",
+      "observation_id": 28,
+      "state": "complete",
+      "observed_at": "2026-11-23T09:47:17.560824Z",
+      "reason": "Output verified",
+      "attempt_id": "attempt-b67fd0fb3e7546e3a8ac847ace558140",
+      "evidence": {
+        "artifact_id": "output-ccc4237b2f9908dea1ee56d456db7de31aaac513a4aacf2b3b8d348eb6ae9f9a",
+        "attempt_id": "attempt-b67fd0fb3e7546e3a8ac847ace558140",
+        "context": {
+          "active_attempt": null,
+          "attempts_used": 1,
+          "last_attempt": {
+            "attempt_id": "attempt-b67fd0fb3e7546e3a8ac847ace558140",
+            "error_code": null,
+            "error_message": null,
+            "status": "succeeded"
+          },
+          "max_attempts": 2,
+          "missing_inputs": [],
+          "validation_error": null,
+          "verified_result": {
+            "actual_sha256": "a0f07d18a2ce069d9f30e50d6eb583da466780c1dc1efffe07eb98b5e1512ca6",
+            "actual_size_bytes": 160707,
+            "artifact_id": "output-ccc4237b2f9908dea1ee56d456db7de31aaac513a4aacf2b3b8d348eb6ae9f9a",
+            "attempt_id": "attempt-b67fd0fb3e7546e3a8ac847ace558140",
+            "catalogue_link_verified": true,
+            "checked_at": "2026-11-23T09:47:17.560699Z",
+            "grid_verified": true,
+            "path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-b67fd0fb3e7546e3a8ac847ace558140.ndvi.tif",
+            "provenance_verified": true,
+            "request_id": "request-65f618b28c63ae615863e39a5715b96e5783925c7f9ab5e079d551acf267c4fb",
+            "sha256": "a0f07d18a2ce069d9f30e50d6eb583da466780c1dc1efffe07eb98b5e1512ca6",
+            "size_bytes": 160707,
+            "validation": {
+              "cloud_screened": false,
+              "crs": "EPSG:32634",
+              "dtype": "float32",
+              "mask_policy": "nodata_only",
+              "maximum": 0.9234670400619507,
+              "mean": 0.5055400133132935,
+              "minimum": -0.12525667250156403,
+              "nodata": "NaN",
+              "offset": 0.0,
+              "outside_nominal_range": 0,
+              "scale": 1.0,
+              "shape": [
+                227,
+                219
+              ],
+              "total_pixels": 49713,
+              "transform": [
+                10.0,
+                0.0,
+                421940.0,
+                0.0,
+                -10.0,
+                5545880.0
+              ],
+              "valid_fraction": 0.9608351940136383,
+              "valid_pixels": 47766
+            }
+          }
+        },
+        "inputs": [
+          {
+            "artifact_id": "input-cf3eeb82217ff03113019f478a29968c1376c6d5a786991f32356ab393dfa6ec",
+            "lineage": {
+              "aoi": {
+                "bbox": [
+                  19.91,
+                  50.04,
+                  19.94,
+                  50.06
+                ],
+                "crs": "EPSG:4326"
+              },
+              "aoi_key": "48e7066dc2510b10454cbc305c90ecb47f71c0966d733d6ab4ec2630c8745724",
+              "asset_id": "923ad24d7dc392e5a7bd1a701e91806a8803bf092e521e27b099345c50d5ecdc",
+              "asset_key": "red",
+              "collection": "sentinel-2-c1-l2a",
+              "item_id": "S2C_T34UDA_20250605T095638_L2A",
+              "metadata_sha256": "510ce94b78663e7261c41c40221af07448153dfd2ad8c7d3e3fd13f0e09c14d9",
+              "recipe_version": "native10m-wgs84-mask-v1",
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2C_T34UDA_20250605T095638_L2A/B04.tif",
+              "subset_id": "5d049c34307bc1d6b85d76fb3a0884408de225cf1bd4196113948882b49a8a67"
+            },
+            "raster": {
+              "aoi_bbox": [
+                19.91,
+                50.04,
+                19.94,
+                50.06
+              ],
+              "asset_key": "red",
+              "crs": "EPSG:32634",
+              "dtype": "uint16",
+              "nodata": 0,
+              "offset": -0.1,
+              "raw_pixel_bytes": 99426,
+              "recipe": "native10m-wgs84-mask-v1",
+              "scale": 0.0001,
+              "shape": [
+                227,
+                219
+              ],
+              "source_shape": [
+                10980,
+                10980
+              ],
+              "source_transform": [
+                10.0,
+                0.0,
+                399960.0,
+                0.0,
+                -10.0,
+                5600040.0
+              ],
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2C_T34UDA_20250605T095638_L2A/B04.tif",
+              "transform": [
+                10.0,
+                0.0,
+                421940.0,
+                0.0,
+                -10.0,
+                5545880.0
+              ],
+              "window": [
+                2198,
+                5416,
+                219,
+                227
+              ]
+            },
+            "role": "red",
+            "sha256": "8a24d3f8ce5066c13220884c45da5dceb2b8edb24bc84f096a52e4f09260563b",
+            "size_bytes": 75970
+          },
+          {
+            "artifact_id": "input-d7579a2f50d587b0b0865b0155819545f73e2eb0b37e57fc85aabacb35424669",
+            "lineage": {
+              "aoi": {
+                "bbox": [
+                  19.91,
+                  50.04,
+                  19.94,
+                  50.06
+                ],
+                "crs": "EPSG:4326"
+              },
+              "aoi_key": "48e7066dc2510b10454cbc305c90ecb47f71c0966d733d6ab4ec2630c8745724",
+              "asset_id": "0b9b8fa003241cdc71532357640d510e83652149a30d9e2a893c1a69dd5c1f93",
+              "asset_key": "nir",
+              "collection": "sentinel-2-c1-l2a",
+              "item_id": "S2C_T34UDA_20250605T095638_L2A",
+              "metadata_sha256": "a3eb4248b73d1a5579d277c06753bda6c2bf88b9ba4b95dd08cd4e58b20dc1c7",
+              "recipe_version": "native10m-wgs84-mask-v1",
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2C_T34UDA_20250605T095638_L2A/B08.tif",
+              "subset_id": "d1f4de81f5af058ed4e859e8aeef33d27073be2eae1c5a5c6a6567cfc48a8e70"
+            },
+            "raster": {
+              "aoi_bbox": [
+                19.91,
+                50.04,
+                19.94,
+                50.06
+              ],
+              "asset_key": "nir",
+              "crs": "EPSG:32634",
+              "dtype": "uint16",
+              "nodata": 0,
+              "offset": -0.1,
+              "raw_pixel_bytes": 99426,
+              "recipe": "native10m-wgs84-mask-v1",
+              "scale": 0.0001,
+              "shape": [
+                227,
+                219
+              ],
+              "source_shape": [
+                10980,
+                10980
+              ],
+              "source_transform": [
+                10.0,
+                0.0,
+                399960.0,
+                0.0,
+                -10.0,
+                5600040.0
+              ],
+              "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2C_T34UDA_20250605T095638_L2A/B08.tif",
+              "transform": [
+                10.0,
+                0.0,
+                421940.0,
+                0.0,
+                -10.0,
+                5545880.0
+              ],
+              "window": [
+                2198,
+                5416,
+                219,
+                227
+              ]
+            },
+            "role": "nir",
+            "sha256": "84376de856f11a1e463d4c55f167e06aa4a245122833e217bc1d37c46afc1b96",
+            "size_bytes": 76198
+          }
+        ],
+        "location_checks": [
+          {
+            "artifact_id": "output-ccc4237b2f9908dea1ee56d456db7de31aaac513a4aacf2b3b8d348eb6ae9f9a",
+            "checked_at": "2026-11-23T09:47:17.559532Z",
+            "error": null,
+            "location_id": "88b859e7b212f49776826ab24c7275152fe57f3e09c4e87b3d752e2cd855376e",
+            "path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-b67fd0fb3e7546e3a8ac847ace558140.ndvi.tif",
+            "status": "available"
+          }
+        ],
+        "member_id": "S2C_T34UDA_20250605T095638_L2A-river",
+        "next_check": "Review the mask policy and scientific QC before using the result.",
+        "reason": "Output verified",
+        "rejected_results": [],
+        "request_id": "request-65f618b28c63ae615863e39a5715b96e5783925c7f9ab5e079d551acf267c4fb",
+        "result": {
+          "actual_sha256": "a0f07d18a2ce069d9f30e50d6eb583da466780c1dc1efffe07eb98b5e1512ca6",
+          "actual_size_bytes": 160707,
+          "artifact_id": "output-ccc4237b2f9908dea1ee56d456db7de31aaac513a4aacf2b3b8d348eb6ae9f9a",
+          "attempt_id": "attempt-b67fd0fb3e7546e3a8ac847ace558140",
+          "catalogue_link_verified": true,
+          "checked_at": "2026-11-23T09:47:17.560699Z",
+          "grid_verified": true,
+          "path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-b67fd0fb3e7546e3a8ac847ace558140.ndvi.tif",
+          "provenance_verified": true,
+          "request_id": "request-65f618b28c63ae615863e39a5715b96e5783925c7f9ab5e079d551acf267c4fb",
+          "sha256": "a0f07d18a2ce069d9f30e50d6eb583da466780c1dc1efffe07eb98b5e1512ca6",
+          "size_bytes": 160707,
+          "validation": {
+            "cloud_screened": false,
+            "crs": "EPSG:32634",
+            "dtype": "float32",
+            "mask_policy": "nodata_only",
+            "maximum": 0.9234670400619507,
+            "mean": 0.5055400133132935,
+            "minimum": -0.12525667250156403,
+            "nodata": "NaN",
+            "offset": 0.0,
+            "outside_nominal_range": 0,
+            "scale": 1.0,
+            "shape": [
+              227,
+              219
+            ],
+            "total_pixels": 49713,
+            "transform": [
+              10.0,
+              0.0,
+              421940.0,
+              0.0,
+              -10.0,
+              5545880.0
+            ],
+            "valid_fraction": 0.9608351940136383,
+            "valid_pixels": 47766
+          }
+        },
+        "state": "complete"
+      },
+      "age_seconds": 0.135235
+    }
+  ],
+  "attempt_count": 7,
+  "production_count": 6,
+  "attempts": [
+    {
+      "attempt_id": "attempt-83995cb0519d4030957a854d791f9a93",
+      "request_id": "request-2fd4719c1487b2ee26e807e9e8f1ea6410d5add5b10d6c3c9e1950c663d03660",
+      "status": "interrupted",
+      "stage": "before_rename",
+      "started_at": "2026-11-23T09:47:16.209826Z",
+      "finished_at": "2026-11-23T09:47:16.707004Z",
+      "temp_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/.attempt-83995cb0519d4030957a854d791f9a93.partial.tif",
+      "final_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-83995cb0519d4030957a854d791f9a93.ndvi.tif",
+      "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/logs/attempt-83995cb0519d4030957a854d791f9a93.jsonl",
+      "error_code": "PROCESS_STOPPED_BEFORE_PUBLISH",
+      "error_message": "No published output; temporary file quarantined if present",
+      "reused_from_attempt_id": null
+    },
+    {
+      "attempt_id": "attempt-6e460090199f4ff7aae9d57321a71edd",
+      "request_id": "request-2fd4719c1487b2ee26e807e9e8f1ea6410d5add5b10d6c3c9e1950c663d03660",
+      "status": "succeeded",
+      "stage": "complete",
+      "started_at": "2026-11-23T09:47:16.893906Z",
+      "finished_at": "2026-11-23T09:47:16.914866Z",
+      "temp_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/.attempt-6e460090199f4ff7aae9d57321a71edd.partial.tif",
+      "final_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-6e460090199f4ff7aae9d57321a71edd.ndvi.tif",
+      "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/logs/attempt-6e460090199f4ff7aae9d57321a71edd.jsonl",
+      "error_code": null,
+      "error_message": null,
+      "reused_from_attempt_id": null
+    },
+    {
+      "attempt_id": "attempt-29448520477a4518a463b939f5e9e660",
+      "request_id": "request-564cc1a00e8bd1dd3379d02c150bcb15b06e3acf3c5704492eab5d711f774a1e",
+      "status": "succeeded",
+      "stage": "complete",
+      "started_at": "2026-11-23T09:47:17.013199Z",
+      "finished_at": "2026-11-23T09:47:17.033830Z",
+      "temp_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/.attempt-29448520477a4518a463b939f5e9e660.partial.tif",
+      "final_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-29448520477a4518a463b939f5e9e660.ndvi.tif",
+      "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/logs/attempt-29448520477a4518a463b939f5e9e660.jsonl",
+      "error_code": null,
+      "error_message": null,
+      "reused_from_attempt_id": null
+    },
+    {
+      "attempt_id": "attempt-b67fd0fb3e7546e3a8ac847ace558140",
+      "request_id": "request-65f618b28c63ae615863e39a5715b96e5783925c7f9ab5e079d551acf267c4fb",
+      "status": "succeeded",
+      "stage": "complete",
+      "started_at": "2026-11-23T09:47:17.135097Z",
+      "finished_at": "2026-11-23T09:47:17.159489Z",
+      "temp_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/.attempt-b67fd0fb3e7546e3a8ac847ace558140.partial.tif",
+      "final_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-b67fd0fb3e7546e3a8ac847ace558140.ndvi.tif",
+      "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/logs/attempt-b67fd0fb3e7546e3a8ac847ace558140.jsonl",
+      "error_code": null,
+      "error_message": null,
+      "reused_from_attempt_id": null
+    },
+    {
+      "attempt_id": "attempt-51e7eaf778204c0da412e4c7229f9515",
+      "request_id": "request-0b8258bf3b89af35e2a1d3394c7e13379e7c432a126963c81c891211469d3789",
+      "status": "succeeded",
+      "stage": "complete",
+      "started_at": "2026-11-23T09:47:17.266680Z",
+      "finished_at": "2026-11-23T09:47:17.287728Z",
+      "temp_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/.attempt-51e7eaf778204c0da412e4c7229f9515.partial.tif",
+      "final_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-51e7eaf778204c0da412e4c7229f9515.ndvi.tif",
+      "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/logs/attempt-51e7eaf778204c0da412e4c7229f9515.jsonl",
+      "error_code": null,
+      "error_message": null,
+      "reused_from_attempt_id": null
+    },
+    {
+      "attempt_id": "attempt-e58a4ae0768a435498f0b304e96331c5",
+      "request_id": "request-c371598c8dae515b8ab13582ec12400fabfe1adc59af02c0046624ea4973f8f5",
+      "status": "succeeded",
+      "stage": "complete",
+      "started_at": "2026-11-23T09:47:17.392468Z",
+      "finished_at": "2026-11-23T09:47:17.414200Z",
+      "temp_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/.attempt-e58a4ae0768a435498f0b304e96331c5.partial.tif",
+      "final_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-e58a4ae0768a435498f0b304e96331c5.ndvi.tif",
+      "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/logs/attempt-e58a4ae0768a435498f0b304e96331c5.jsonl",
+      "error_code": null,
+      "error_message": null,
+      "reused_from_attempt_id": null
+    },
+    {
+      "attempt_id": "attempt-bfe242acfe7e4413b283cb1c88999cf0",
+      "request_id": "request-f834a7089b7e41b1c1cf10af48f194ab6f6ed95cc4bb1fcd02845db13326b5ee",
+      "status": "succeeded",
+      "stage": "complete",
+      "started_at": "2026-11-23T09:47:17.517703Z",
+      "finished_at": "2026-11-23T09:47:17.539049Z",
+      "temp_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/.attempt-bfe242acfe7e4413b283cb1c88999cf0.partial.tif",
+      "final_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/outputs/attempt-bfe242acfe7e4413b283cb1c88999cf0.ndvi.tif",
+      "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab05/cases/worker/logs/attempt-bfe242acfe7e4413b283cb1c88999cf0.jsonl",
+      "error_code": null,
+      "error_message": null,
+      "reused_from_attempt_id": null
+    }
+  ],
+  "scientific_qc": {
+    "mask_policy": "nodata_only",
+    "cloud_suitability": "unassessed"
+  },
+  "interpretation": "States describe recorded observations at their timestamps. Use refresh for new file checks.",
+  "snapshot": {
+    "file": "catalogue.sqlite",
+    "sha256": "43c33a93709c422bd70d9287cdaef729e4552adba1847dfad1fae074f7a33d56",
+    "captured_at": "2026-11-23T09:47:17.697042Z",
+    "cutoff_note": "Consistent database backup; observation times remain explicit"
+  },
+  "preview": "preview.png"
+}
