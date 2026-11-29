@@ -1,0 +1,92 @@
+{
+  "baseline_batch_id": "batch-53da311b0f3ec108cd0bab27a8cc9b164a72184e5279dbaea7a0bfec9e1ce138",
+  "baseline_manifest_sha256": "ba39158f3f6bede946875d1beec94f1385b28b0794228d838ab0d2333bbfb170",
+  "attempt_count_before_repeat": 2,
+  "attempt_count_after_repeat": 2,
+  "repeat_launched_attempts": [],
+  "reused_attempt_ids": [
+    "attempt-36678c7152ea437fb8a0fd6cc4feab3e",
+    "attempt-d40ca9f144b94f679eb5cbac467d146a"
+  ],
+  "baseline_attempts_outputs_and_assessments_unchanged_by_repeat": true,
+  "august_cutoff_030": {
+    "cutoff": 0.3,
+    "request_id": "request-7dfc980c5fbbef1c815b5526beb2dd6fc66d6cf962cb50df0af080f2274a8fa6",
+    "attempt_id": "attempt-36678c7152ea437fb8a0fd6cc4feab3e",
+    "assessment_id": 2,
+    "assessment_outcome": "accepted",
+    "usable_fraction": 0.9995816249686219,
+    "product_metrics": {
+      "low_ndmi_area_m2": 547600.0,
+      "low_ndmi_fraction": 0.11459902896366984,
+      "median_ndmi": 0.3623802363872528,
+      "observed_area_m2": 4778400.0
+    },
+    "low_ndmi_pixels": 1369
+  },
+  "august_cutoff_045": {
+    "cutoff": 0.45,
+    "request_id": "request-dacbe767db2b82aefaa27c146efe031e41fb811d2fd48fdc3d39f1963b98cfa3",
+    "attempt_id": "attempt-707dfaa9e0354ff088df70d4a46ec2f3",
+    "assessment_id": 3,
+    "assessment_outcome": "accepted",
+    "usable_fraction": 0.9995816249686219,
+    "product_metrics": {
+      "low_ndmi_area_m2": 4746000.0,
+      "low_ndmi_fraction": 0.9932194876946259,
+      "median_ndmi": 0.3623802363872528,
+      "observed_area_m2": 4778400.0
+    },
+    "low_ndmi_pixels": 11865
+  },
+  "attempt_count_after_variant": 3,
+  "variant_request_spec_change": {
+    "field": "parameters.low_ndmi_cutoff",
+    "from": 0.3,
+    "to": 0.45
+  },
+  "variant_plan": {
+    "manifest": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/personal/cutoff045_batch.json",
+    "members": 1,
+    "attempts_started": 0,
+    "batch_id": "batch-411145c9e6725903974efa320406434a9a51c10235ddf9b6792664e6e49d729c"
+  },
+  "variant_run": {
+    "batch_id": "batch-411145c9e6725903974efa320406434a9a51c10235ddf9b6792664e6e49d729c",
+    "launched_attempts": [
+      "attempt-707dfaa9e0354ff088df70d4a46ec2f3"
+    ],
+    "complete": true,
+    "members": [
+      {
+        "member_id": "niepolomice_forest_20250814_ndmi_cutoff045",
+        "state": "complete",
+        "reason": "All declared outputs were verified against the producing attempt",
+        "attempts_used": 1,
+        "last_attempt": {
+          "attempt_id": "attempt-707dfaa9e0354ff088df70d4a46ec2f3",
+          "status": "succeeded",
+          "stage": "complete",
+          "error_code": null,
+          "error_message": null,
+          "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/personal/logs/attempt-707dfaa9e0354ff088df70d4a46ec2f3.jsonl"
+        }
+      }
+    ]
+  },
+  "variant_assessment": {
+    "assessments": [
+      {
+        "member_id": "niepolomice_forest_20250814_ndmi_cutoff045",
+        "attempt_id": "attempt-707dfaa9e0354ff088df70d4a46ec2f3",
+        "assessment_id": 3,
+        "outcome": "accepted",
+        "reason": "Meets the recorded automatic coverage and range checks; visual/scientific interpretation still required"
+      }
+    ],
+    "processing_attempts_started": 0
+  },
+  "index_and_valid_mask_values_identical": true,
+  "pixels_newly_classified_low": 10496,
+  "low_ndmi_change_m2": 4198400.0
+}

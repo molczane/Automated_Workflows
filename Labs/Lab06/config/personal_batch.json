@@ -4,18 +4,19 @@
   "max_attempts": 2,
   "jobs": [
     {
-      "member_id": "my_aoi_my_product",
-      "item_id": "REPLACE_WITH_AN_ITEM_FROM_SEARCH",
+      "member_id": "niepolomice_forest_20250615_ndmi",
+      "item_id": "S2C_T34UDA_20250615T095047_L2A",
       "aoi_bbox": [
-        19.91,
-        50.04,
-        19.94,
-        50.06
+        20.29,
+        50.01,
+        20.32,
+        50.03
       ],
-      "product": "my_product",
-      "plugin": "../extensions/my_product.py",
+      "product": "ndmi",
+      "plugin": "../extensions/ndmi.py",
       "parameters": {
-        "epsilon": 1e-06
+        "epsilon": 1e-6,
+        "low_ndmi_cutoff": 0.30
       },
       "preparation": {
         "resolution_m": 20,
@@ -25,6 +26,39 @@
           1,
           2,
           3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    },
+    {
+      "member_id": "niepolomice_forest_20250814_ndmi",
+      "item_id": "S2C_T34UDA_20250814T095058_L2A",
+      "aoi_bbox": [
+        20.29,
+        50.01,
+        20.32,
+        50.03
+      ],
+      "product": "ndmi",
+      "plugin": "../extensions/ndmi.py",
+      "parameters": {
+        "epsilon": 1e-6,
+        "low_ndmi_cutoff": 0.30
+      },
+      "preparation": {
+        "resolution_m": 20,
+        "mask_policy": "scl",
+        "excluded_scl": [
+          0,
+          1,
+          2,
+          3,
+          6,
           7,
           8,
           9,

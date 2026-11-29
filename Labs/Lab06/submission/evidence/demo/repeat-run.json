@@ -1,0 +1,91 @@
+{
+  "batch_id": "batch-e71e9c58479c73964fdd29a3d0a3f0f9c5bbcd47c166a7d1ccdb1018470a13a4",
+  "launched_attempts": [],
+  "complete": true,
+  "members": [
+    {
+      "member_id": "S2A_T34UDA_20250604T094637_L2A-river-mndwi",
+      "state": "complete",
+      "reason": "All declared outputs were verified against the producing attempt",
+      "attempts_used": 1,
+      "last_attempt": {
+        "attempt_id": "attempt-99e9fa9593864da3b08dd3aac35ad504",
+        "status": "succeeded",
+        "stage": "complete",
+        "error_code": null,
+        "error_message": null,
+        "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/logs/attempt-99e9fa9593864da3b08dd3aac35ad504.jsonl"
+      }
+    },
+    {
+      "member_id": "S2A_T34UDA_20250604T094637_L2A-east-mndwi",
+      "state": "complete",
+      "reason": "All declared outputs were verified against the producing attempt",
+      "attempts_used": 1,
+      "last_attempt": {
+        "attempt_id": "attempt-b45995c6e0c843a2b4361765e1b63c9a",
+        "status": "succeeded",
+        "stage": "complete",
+        "error_code": null,
+        "error_message": null,
+        "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/logs/attempt-b45995c6e0c843a2b4361765e1b63c9a.jsonl"
+      }
+    },
+    {
+      "member_id": "S2C_T34UDA_20250605T095638_L2A-river-mndwi",
+      "state": "complete",
+      "reason": "All declared outputs were verified against the producing attempt",
+      "attempts_used": 1,
+      "last_attempt": {
+        "attempt_id": "attempt-c98e73167ffb4139a1fdd6a0e5d9d529",
+        "status": "succeeded",
+        "stage": "complete",
+        "error_code": null,
+        "error_message": null,
+        "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/logs/attempt-c98e73167ffb4139a1fdd6a0e5d9d529.jsonl"
+      }
+    },
+    {
+      "member_id": "S2C_T34UDA_20250605T095638_L2A-east-mndwi",
+      "state": "complete",
+      "reason": "All declared outputs were verified against the producing attempt",
+      "attempts_used": 1,
+      "last_attempt": {
+        "attempt_id": "attempt-bd82a24eb6994317b16e71b8c4968555",
+        "status": "succeeded",
+        "stage": "complete",
+        "error_code": null,
+        "error_message": null,
+        "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/logs/attempt-bd82a24eb6994317b16e71b8c4968555.jsonl"
+      }
+    },
+    {
+      "member_id": "S2B_T34UDA_20250610T095316_L2A-river-mndwi",
+      "state": "complete",
+      "reason": "All declared outputs were verified against the producing attempt",
+      "attempts_used": 1,
+      "last_attempt": {
+        "attempt_id": "attempt-e502d04af82441fd9f0ab968c5ef78d0",
+        "status": "succeeded",
+        "stage": "complete",
+        "error_code": null,
+        "error_message": null,
+        "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/logs/attempt-e502d04af82441fd9f0ab968c5ef78d0.jsonl"
+      }
+    },
+    {
+      "member_id": "S2B_T34UDA_20250610T095316_L2A-east-mndwi",
+      "state": "complete",
+      "reason": "All declared outputs were verified against the producing attempt",
+      "attempts_used": 1,
+      "last_attempt": {
+        "attempt_id": "attempt-f6e1841df3274ab4883b8731ab1ca8c0",
+        "status": "succeeded",
+        "stage": "complete",
+        "error_code": null,
+        "error_message": null,
+        "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/logs/attempt-f6e1841df3274ab4883b8731ab1ca8c0.jsonl"
+      }
+    }
+  ]
+}

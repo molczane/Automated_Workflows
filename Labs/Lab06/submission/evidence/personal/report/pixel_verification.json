@@ -1,0 +1,463 @@
+{
+  "batch_id": "batch-53da311b0f3ec108cd0bab27a8cc9b164a72184e5279dbaea7a0bfec9e1ce138",
+  "frozen_manifest_sha256": "ba39158f3f6bede946875d1beec94f1385b28b0794228d838ab0d2333bbfb170",
+  "input_bundle_manifest_sha256": "8129fc064de74b405375541789446ee5ab60938aa1777e800e0e664b3a7bb877",
+  "method": "Match coincident output and native pixel centres. Apply reflectance = DN * scale + offset using exact fractions, then use (B8A - B11) / (B8A + B11) and compare with the saved raster. Class 1 requires NDMI below 0.30.",
+  "scene_results": {
+    "S2C_T34UDA_20250615T095047_L2A": {
+      "request_id": "request-4efec3d0240db6f3d377e707917e77e99d73e505522d6529857ba3a5d1fa2860",
+      "attempt_id": "attempt-d40ca9f144b94f679eb5cbac467d146a",
+      "assessment_id": 1,
+      "assessment": "accepted",
+      "usable_fraction": 0.9995816249686219,
+      "summary": {
+        "low_ndmi_area_m2": 422400.0,
+        "low_ndmi_fraction": 0.08839779005524862,
+        "median_ndmi": 0.3855990767478943,
+        "observed_area_m2": 4778400.0
+      },
+      "scale_offset": {
+        "nir08": [
+          0.0001,
+          -0.1
+        ],
+        "swir16": [
+          0.0001,
+          -0.1
+        ],
+        "scl": [
+          1.0,
+          0.0
+        ]
+      },
+      "input_sha256": {
+        "nir08": "68680a65001cc5f20455d6396d9092739cc232dae92ca194bba7c3b2d7f4c295",
+        "swir16": "6befaef15d5ec94e15370e07eaabc23df9bddb9017883834c069f730869d1c81",
+        "scl": "45b9ae4d338ac2e3fab0a6e9e667a19fe16bc4012fcd5dd62ffc68f1453c5e6c"
+      },
+      "manual_pixel_checks": [
+        {
+          "output_row_column_zero_based": [
+            22,
+            21
+          ],
+          "input_row_column_zero_based": {
+            "nir08": [
+              23,
+              22
+            ],
+            "swir16": [
+              23,
+              22
+            ],
+            "scl": [
+              23,
+              22
+            ]
+          },
+          "epsg32634_center_xy_m": [
+            449550.0,
+            5541770.0
+          ],
+          "stored_dn_and_scl": {
+            "nir08": 4513,
+            "swir16": 2434,
+            "scl": 4
+          },
+          "calibrated_reflectance": {
+            "nir08": 0.3513,
+            "swir16": 0.1434
+          },
+          "exact_ndmi": "693/1649",
+          "expected_ndmi": 0.42025469981807156,
+          "raster_ndmi": 0.4202547073364258,
+          "absolute_error": 7.518354216973222e-09,
+          "expected_low_ndmi": 0,
+          "raster_low_ndmi": 0
+        },
+        {
+          "output_row_column_zero_based": [
+            45,
+            65
+          ],
+          "input_row_column_zero_based": {
+            "nir08": [
+              46,
+              66
+            ],
+            "swir16": [
+              46,
+              66
+            ],
+            "scl": [
+              46,
+              66
+            ]
+          },
+          "epsg32634_center_xy_m": [
+            450430.0,
+            5541310.0
+          ],
+          "stored_dn_and_scl": {
+            "nir08": 4104,
+            "swir16": 2366,
+            "scl": 4
+          },
+          "calibrated_reflectance": {
+            "nir08": 0.3104,
+            "swir16": 0.1366
+          },
+          "exact_ndmi": "869/2235",
+          "expected_ndmi": 0.3888143176733781,
+          "raster_ndmi": 0.3888143301010132,
+          "absolute_error": 1.2427635087686184e-08,
+          "expected_low_ndmi": 0,
+          "raster_low_ndmi": 0
+        },
+        {
+          "output_row_column_zero_based": [
+            67,
+            43
+          ],
+          "input_row_column_zero_based": {
+            "nir08": [
+              68,
+              44
+            ],
+            "swir16": [
+              68,
+              44
+            ],
+            "scl": [
+              68,
+              44
+            ]
+          },
+          "epsg32634_center_xy_m": [
+            449990.0,
+            5540870.0
+          ],
+          "stored_dn_and_scl": {
+            "nir08": 4497,
+            "swir16": 2809,
+            "scl": 4
+          },
+          "calibrated_reflectance": {
+            "nir08": 0.3497,
+            "swir16": 0.1809
+          },
+          "exact_ndmi": "844/2653",
+          "expected_ndmi": 0.31813041839427064,
+          "raster_ndmi": 0.3181304335594177,
+          "absolute_error": 1.516514708255201e-08,
+          "expected_low_ndmi": 0,
+          "raster_low_ndmi": 0
+        },
+        {
+          "output_row_column_zero_based": [
+            90,
+            87
+          ],
+          "input_row_column_zero_based": {
+            "nir08": [
+              91,
+              88
+            ],
+            "swir16": [
+              91,
+              88
+            ],
+            "scl": [
+              91,
+              88
+            ]
+          },
+          "epsg32634_center_xy_m": [
+            450870.0,
+            5540410.0
+          ],
+          "stored_dn_and_scl": {
+            "nir08": 3268,
+            "swir16": 2158,
+            "scl": 4
+          },
+          "calibrated_reflectance": {
+            "nir08": 0.2268,
+            "swir16": 0.1158
+          },
+          "exact_ndmi": "185/571",
+          "expected_ndmi": 0.3239929947460595,
+          "raster_ndmi": 0.3239929676055908,
+          "absolute_error": 2.7140468705777465e-08,
+          "expected_low_ndmi": 0,
+          "raster_low_ndmi": 0
+        },
+        {
+          "output_row_column_zero_based": [
+            2,
+            32
+          ],
+          "input_row_column_zero_based": {
+            "nir08": [
+              3,
+              33
+            ],
+            "swir16": [
+              3,
+              33
+            ],
+            "scl": [
+              3,
+              33
+            ]
+          },
+          "epsg32634_center_xy_m": [
+            449770.0,
+            5542170.0
+          ],
+          "stored_dn_and_scl": {
+            "nir08": 3866,
+            "swir16": 2558,
+            "scl": 4
+          },
+          "calibrated_reflectance": {
+            "nir08": 0.2866,
+            "swir16": 0.1558
+          },
+          "exact_ndmi": "327/1106",
+          "expected_ndmi": 0.29566003616636527,
+          "raster_ndmi": 0.29566001892089844,
+          "absolute_error": 1.724546683234962e-08,
+          "expected_low_ndmi": 1,
+          "raster_low_ndmi": 1
+        }
+      ],
+      "excluded_scl_pixel_count_verified": 5,
+      "excluded_scl_example": {
+        "output_row_column_zero_based": [
+          67,
+          76
+        ],
+        "stored_dn_and_scl": {
+          "nir08": 3081,
+          "swir16": 2800,
+          "scl": 7
+        },
+        "raster_index": "NaN",
+        "raster_low_ndmi": "NaN",
+        "raster_valid_mask": 0
+      }
+    },
+    "S2C_T34UDA_20250814T095058_L2A": {
+      "request_id": "request-7dfc980c5fbbef1c815b5526beb2dd6fc66d6cf962cb50df0af080f2274a8fa6",
+      "attempt_id": "attempt-36678c7152ea437fb8a0fd6cc4feab3e",
+      "assessment_id": 2,
+      "assessment": "accepted",
+      "usable_fraction": 0.9995816249686219,
+      "summary": {
+        "low_ndmi_area_m2": 547600.0,
+        "low_ndmi_fraction": 0.11459902896366984,
+        "median_ndmi": 0.3623802363872528,
+        "observed_area_m2": 4778400.0
+      },
+      "scale_offset": {
+        "nir08": [
+          0.0001,
+          -0.1
+        ],
+        "swir16": [
+          0.0001,
+          -0.1
+        ],
+        "scl": [
+          1.0,
+          0.0
+        ]
+      },
+      "input_sha256": {
+        "nir08": "464b47f3a9ccdb91a8b406318dceb480cfbc23db2a1aff37b6c92314716bede9",
+        "swir16": "77d005bcf31a44413d21b7f742f81fe1f9f2899502d2943cd67257f6033eee26",
+        "scl": "a24fb61b162c289fa3bec26c0f6f1c8d95c51d0e1417ace852bb887053357fe5"
+      },
+      "manual_pixel_checks": [
+        {
+          "output_row_column_zero_based": [
+            22,
+            21
+          ],
+          "input_row_column_zero_based": {
+            "nir08": [
+              23,
+              22
+            ],
+            "swir16": [
+              23,
+              22
+            ],
+            "scl": [
+              23,
+              22
+            ]
+          },
+          "epsg32634_center_xy_m": [
+            449550.0,
+            5541770.0
+          ],
+          "stored_dn_and_scl": {
+            "nir08": 4166,
+            "swir16": 2391,
+            "scl": 4
+          },
+          "calibrated_reflectance": {
+            "nir08": 0.3166,
+            "swir16": 0.1391
+          },
+          "exact_ndmi": "1775/4557",
+          "expected_ndmi": 0.38951064296686416,
+          "raster_ndmi": 0.3895106315612793,
+          "absolute_error": 1.1405584865453733e-08,
+          "expected_low_ndmi": 0,
+          "raster_low_ndmi": 0
+        },
+        {
+          "output_row_column_zero_based": [
+            45,
+            65
+          ],
+          "input_row_column_zero_based": {
+            "nir08": [
+              46,
+              66
+            ],
+            "swir16": [
+              46,
+              66
+            ],
+            "scl": [
+              46,
+              66
+            ]
+          },
+          "epsg32634_center_xy_m": [
+            450430.0,
+            5541310.0
+          ],
+          "stored_dn_and_scl": {
+            "nir08": 3632,
+            "swir16": 2292,
+            "scl": 4
+          },
+          "calibrated_reflectance": {
+            "nir08": 0.2632,
+            "swir16": 0.1292
+          },
+          "exact_ndmi": "335/981",
+          "expected_ndmi": 0.3414882772680938,
+          "raster_ndmi": 0.3414883017539978,
+          "absolute_error": 2.448590402659434e-08,
+          "expected_low_ndmi": 0,
+          "raster_low_ndmi": 0
+        },
+        {
+          "output_row_column_zero_based": [
+            67,
+            43
+          ],
+          "input_row_column_zero_based": {
+            "nir08": [
+              68,
+              44
+            ],
+            "swir16": [
+              68,
+              44
+            ],
+            "scl": [
+              68,
+              44
+            ]
+          },
+          "epsg32634_center_xy_m": [
+            449990.0,
+            5540870.0
+          ],
+          "stored_dn_and_scl": {
+            "nir08": 3316,
+            "swir16": 2792,
+            "scl": 4
+          },
+          "calibrated_reflectance": {
+            "nir08": 0.2316,
+            "swir16": 0.1792
+          },
+          "exact_ndmi": "131/1027",
+          "expected_ndmi": 0.12755598831548198,
+          "raster_ndmi": 0.12755601108074188,
+          "absolute_error": 2.276525989941547e-08,
+          "expected_low_ndmi": 1,
+          "raster_low_ndmi": 1
+        },
+        {
+          "output_row_column_zero_based": [
+            90,
+            87
+          ],
+          "input_row_column_zero_based": {
+            "nir08": [
+              91,
+              88
+            ],
+            "swir16": [
+              91,
+              88
+            ],
+            "scl": [
+              91,
+              88
+            ]
+          },
+          "epsg32634_center_xy_m": [
+            450870.0,
+            5540410.0
+          ],
+          "stored_dn_and_scl": {
+            "nir08": 3009,
+            "swir16": 2064,
+            "scl": 4
+          },
+          "calibrated_reflectance": {
+            "nir08": 0.2009,
+            "swir16": 0.1064
+          },
+          "exact_ndmi": "135/439",
+          "expected_ndmi": 0.30751708428246016,
+          "raster_ndmi": 0.3075171113014221,
+          "absolute_error": 2.701896195667075e-08,
+          "expected_low_ndmi": 0,
+          "raster_low_ndmi": 0
+        }
+      ],
+      "excluded_scl_pixel_count_verified": 5,
+      "excluded_scl_example": {
+        "output_row_column_zero_based": [
+          51,
+          55
+        ],
+        "stored_dn_and_scl": {
+          "nir08": 2372,
+          "swir16": 2067,
+          "scl": 7
+        },
+        "raster_index": "NaN",
+        "raster_low_ndmi": "NaN",
+        "raster_valid_mask": 0
+      }
+    }
+  },
+  "paired_comparison": {
+    "common_valid_pixels": 11941,
+    "common_valid_fraction_of_aoi": 0.9991632499372437,
+    "common_observed_area_m2": 4776400,
+    "median_paired_ndmi_august_minus_june": -0.022592663764953613
+  }
+}

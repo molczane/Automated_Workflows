@@ -1,0 +1,39 @@
+{
+  "database": "../work/personal/catalogue.sqlite",
+  "workspace": "../work/personal",
+  "max_attempts": 2,
+  "jobs": [
+    {
+      "member_id": "niepolomice_forest_20250814_ndmi_cutoff045",
+      "item_id": "S2C_T34UDA_20250814T095058_L2A",
+      "aoi_bbox": [
+        20.29,
+        50.01,
+        20.32,
+        50.03
+      ],
+      "product": "ndmi",
+      "plugin": "../extensions/ndmi.py",
+      "parameters": {
+        "epsilon": 1e-6,
+        "low_ndmi_cutoff": 0.45
+      },
+      "preparation": {
+        "resolution_m": 20,
+        "mask_policy": "scl",
+        "excluded_scl": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    }
+  ]
+}

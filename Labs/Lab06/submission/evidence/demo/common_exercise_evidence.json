@@ -1,0 +1,1047 @@
+{
+  "reference_file_sha256": {
+    "work/demo/batch.json": "0c4ee6dc8b63eae19394d5261e7bc99aec6e637182e3a40180ffbad514eea4e3",
+    "work/demo/report/report.json": "75eefe01d02a676211667d1e6f2228326a634db9427841a62c4b9ad1be6e7867",
+    "work/demo/report/index.html": "151445cfd3dddd20775138982e4f33b4bfb2a607bfc6068a365bc0cee4f7edee",
+    "work/demo/first-run.json": "450a180b62f49195b6752784e8ce0c31cb268c1f7315b7bcaece1e8b5b026111",
+    "work/demo/repeat-run.json": "6a2f8198f3d76e39312c569a385f1f32b43767c80d0ec9793f97f53c7775eeba"
+  },
+  "experiments": {
+    "nodata": {
+      "config": "config/mndwi_nodata_only.json",
+      "manifest": "work/demo/nodata_batch.json",
+      "plan": {
+        "manifest": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/nodata_batch.json",
+        "members": 1,
+        "attempts_started": 0,
+        "batch_id": "batch-fcc5bfc2e1385db80b8b05a3252fa34b6418f5cf8e4e1ef9e19441603d412ca6"
+      },
+      "run": {
+        "batch_id": "batch-fcc5bfc2e1385db80b8b05a3252fa34b6418f5cf8e4e1ef9e19441603d412ca6",
+        "launched_attempts": [
+          "attempt-dc5e48a51e734f47917925228a4cc930"
+        ],
+        "complete": true,
+        "members": [
+          {
+            "member_id": "river-cloudy-date-unscreened",
+            "state": "complete",
+            "reason": "All declared outputs were verified against the producing attempt",
+            "attempts_used": 1,
+            "last_attempt": {
+              "attempt_id": "attempt-dc5e48a51e734f47917925228a4cc930",
+              "status": "succeeded",
+              "stage": "complete",
+              "error_code": null,
+              "error_message": null,
+              "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/logs/attempt-dc5e48a51e734f47917925228a4cc930.jsonl"
+            }
+          }
+        ]
+      },
+      "assessment": {
+        "assessments": [
+          {
+            "member_id": "river-cloudy-date-unscreened",
+            "attempt_id": "attempt-dc5e48a51e734f47917925228a4cc930",
+            "assessment_id": 7,
+            "outcome": "review",
+            "reason": "Cloud screening was disabled for this diagnostic product"
+          }
+        ],
+        "processing_attempts_started": 0
+      },
+      "report": {
+        "html": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/nodata_report/index.html",
+        "json": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/nodata_report/report.json",
+        "counts": {
+          "ready": 0,
+          "complete": 1,
+          "blocked": 0,
+          "unresolved": 0,
+          "failed": 0
+        }
+      },
+      "changed_spec_fields": [
+        "preparation"
+      ]
+    },
+    "threshold015": {
+      "config": "config/mndwi_threshold015.json",
+      "manifest": "work/demo/threshold015_batch.json",
+      "plan": {
+        "manifest": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/threshold015_batch.json",
+        "members": 1,
+        "attempts_started": 0,
+        "batch_id": "batch-41a9652608a168b01f2fba1c93ebdce9b392805a3650119992abeac2099e858e"
+      },
+      "run": {
+        "batch_id": "batch-41a9652608a168b01f2fba1c93ebdce9b392805a3650119992abeac2099e858e",
+        "launched_attempts": [
+          "attempt-a956ad1940d449538a1ca28b8c040f39"
+        ],
+        "complete": true,
+        "members": [
+          {
+            "member_id": "river-clear-date-mndwi",
+            "state": "complete",
+            "reason": "All declared outputs were verified against the producing attempt",
+            "attempts_used": 1,
+            "last_attempt": {
+              "attempt_id": "attempt-a956ad1940d449538a1ca28b8c040f39",
+              "status": "succeeded",
+              "stage": "complete",
+              "error_code": null,
+              "error_message": null,
+              "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/logs/attempt-a956ad1940d449538a1ca28b8c040f39.jsonl"
+            }
+          }
+        ]
+      },
+      "assessment": null,
+      "report": {
+        "html": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/threshold015_report/index.html",
+        "json": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/threshold015_report/report.json",
+        "counts": {
+          "ready": 0,
+          "complete": 1,
+          "blocked": 0,
+          "unresolved": 0,
+          "failed": 0
+        }
+      },
+      "changed_spec_fields": [
+        "parameters"
+      ]
+    }
+  },
+  "river_comparison": [
+    {
+      "member_id": "S2A_T34UDA_20250604T094637_L2A-river-mndwi",
+      "request_id": "request-7c75df32a42b1538364f1b844db36113eba0735612e5c3be47ec67f6c24a479f",
+      "attempt_id": "attempt-99e9fa9593864da3b08dd3aac35ad504",
+      "raw_valid_fraction": 1.0,
+      "usable_fraction": 0.4760187824920342,
+      "mask_policy": "scl",
+      "qc_at_report_generation": "rejected",
+      "qc_reason": "Usable observation fraction below this assessment policy",
+      "candidate_water_area_m2": 130000.0,
+      "candidate_water_pixels": 325,
+      "observed_area_m2": 2270800.0,
+      "threshold": 0.0
+    },
+    {
+      "member_id": "S2C_T34UDA_20250605T095638_L2A-river-mndwi",
+      "request_id": "request-c33fcdbdc013244e6ca1346d5ee5c87e748fe44b8bf9502fb51494e95005cef6",
+      "attempt_id": "attempt-c98e73167ffb4139a1fdd6a0e5d9d529",
+      "raw_valid_fraction": 1.0,
+      "usable_fraction": 0.9939627704175751,
+      "mask_policy": "scl",
+      "qc_at_report_generation": "accepted",
+      "qc_reason": "Meets the recorded automatic coverage and range checks; visual/scientific interpretation still required",
+      "candidate_water_area_m2": 231200.0,
+      "candidate_water_pixels": 578,
+      "observed_area_m2": 4741600.0,
+      "threshold": 0.0
+    },
+    {
+      "member_id": "river-cloudy-date-unscreened",
+      "request_id": "request-8f5d5568f95338c30b724dea34081a3d7671320c7c582e25bd15f7bf39fed427",
+      "attempt_id": "attempt-dc5e48a51e734f47917925228a4cc930",
+      "raw_valid_fraction": 1.0,
+      "usable_fraction": 1.0,
+      "mask_policy": "nodata_only",
+      "qc_at_report_generation": "review",
+      "qc_reason": "Cloud screening was disabled for this diagnostic product",
+      "candidate_water_area_m2": 233600.0,
+      "candidate_water_pixels": 584,
+      "observed_area_m2": 4770400.0,
+      "threshold": 0.0
+    },
+    {
+      "member_id": "river-clear-date-mndwi",
+      "request_id": "request-953f6b656a20c47e1af4b6112824cc354425f686e7bef4e1b92ccb6b01c52c78",
+      "attempt_id": "attempt-a956ad1940d449538a1ca28b8c040f39",
+      "raw_valid_fraction": 1.0,
+      "usable_fraction": 0.9939627704175751,
+      "mask_policy": "scl",
+      "qc_at_report_generation": null,
+      "qc_reason": null,
+      "candidate_water_area_m2": 181600.0,
+      "candidate_water_pixels": 454,
+      "observed_area_m2": 4741600.0,
+      "threshold": 0.15
+    }
+  ],
+  "river_june04_june05_common_valid": {
+    "pixels": 5671,
+    "area_m2": 2268400,
+    "june04_candidate_water_m2": 129600,
+    "june05_candidate_water_m2": 133200
+  },
+  "threshold_index_arrays_equal": true,
+  "strict_qc_assessments": {
+    "assessments": [
+      {
+        "member_id": "S2A_T34UDA_20250604T094637_L2A-river-mndwi",
+        "attempt_id": "attempt-99e9fa9593864da3b08dd3aac35ad504",
+        "assessment_id": 8,
+        "outcome": "rejected",
+        "reason": "Usable observation fraction below this assessment policy"
+      },
+      {
+        "member_id": "S2A_T34UDA_20250604T094637_L2A-east-mndwi",
+        "attempt_id": "attempt-b45995c6e0c843a2b4361765e1b63c9a",
+        "assessment_id": 9,
+        "outcome": "rejected",
+        "reason": "Usable observation fraction below this assessment policy"
+      },
+      {
+        "member_id": "S2C_T34UDA_20250605T095638_L2A-river-mndwi",
+        "attempt_id": "attempt-c98e73167ffb4139a1fdd6a0e5d9d529",
+        "assessment_id": 10,
+        "outcome": "rejected",
+        "reason": "Usable observation fraction below this assessment policy"
+      },
+      {
+        "member_id": "S2C_T34UDA_20250605T095638_L2A-east-mndwi",
+        "attempt_id": "attempt-bd82a24eb6994317b16e71b8c4968555",
+        "assessment_id": 11,
+        "outcome": "rejected",
+        "reason": "Usable observation fraction below this assessment policy"
+      },
+      {
+        "member_id": "S2B_T34UDA_20250610T095316_L2A-river-mndwi",
+        "attempt_id": "attempt-e502d04af82441fd9f0ab968c5ef78d0",
+        "assessment_id": 12,
+        "outcome": "rejected",
+        "reason": "Usable observation fraction below this assessment policy"
+      },
+      {
+        "member_id": "S2B_T34UDA_20250610T095316_L2A-east-mndwi",
+        "attempt_id": "attempt-f6e1841df3274ab4883b8731ab1ca8c0",
+        "assessment_id": 13,
+        "outcome": "rejected",
+        "reason": "Usable observation fraction below this assessment policy"
+      }
+    ],
+    "processing_attempts_started": 0
+  },
+  "processing_attempt_count": {
+    "before_strict_qc": 8,
+    "after_strict_qc": 8
+  },
+  "before_after_attempt_rows_equal": true,
+  "qc_assessment_count": {
+    "before_strict_qc": 7,
+    "after_strict_qc": 13
+  },
+  "sql_results_before_strict_qc": {
+    "rejected_attempts": [
+      {
+        "attempt_id": "attempt-99e9fa9593864da3b08dd3aac35ad504",
+        "execution_status": "succeeded",
+        "outcome": "rejected",
+        "assessed_at": "2026-11-29T11:57:10.438610Z",
+        "reason": "Usable observation fraction below this assessment policy",
+        "valid_fraction": 0.4760187824920342
+      },
+      {
+        "attempt_id": "attempt-b45995c6e0c843a2b4361765e1b63c9a",
+        "execution_status": "succeeded",
+        "outcome": "rejected",
+        "assessed_at": "2026-11-29T11:57:10.440818Z",
+        "reason": "Usable observation fraction below this assessment policy",
+        "valid_fraction": 0.4853605487702861
+      }
+    ],
+    "named_outputs": [
+      {
+        "request_id": "request-7c75df32a42b1538364f1b844db36113eba0735612e5c3be47ec67f6c24a479f",
+        "attempt_id": "attempt-99e9fa9593864da3b08dd3aac35ad504",
+        "product": "mndwi",
+        "role": "index",
+        "artifact_id": "output-2c767cecfcc0fb1843544b24ac0055a41a47656abc64af1d7084f6d0780655d9"
+      },
+      {
+        "request_id": "request-7c75df32a42b1538364f1b844db36113eba0735612e5c3be47ec67f6c24a479f",
+        "attempt_id": "attempt-99e9fa9593864da3b08dd3aac35ad504",
+        "product": "mndwi",
+        "role": "valid_mask",
+        "artifact_id": "output-a138caa74b6d16f7d76578cf139f9cbbefc44ad618e10ced0253c3d5890cc370"
+      },
+      {
+        "request_id": "request-7c75df32a42b1538364f1b844db36113eba0735612e5c3be47ec67f6c24a479f",
+        "attempt_id": "attempt-99e9fa9593864da3b08dd3aac35ad504",
+        "product": "mndwi",
+        "role": "water",
+        "artifact_id": "output-a0f5f134b9707364b11040167e1981c76235a05517f850dbb71cd1e016235eae"
+      },
+      {
+        "request_id": "request-22f8eb6c50546f8754669bdc9558641fa2c5556cf0afc87cf1a68a31fa3a2439",
+        "attempt_id": "attempt-b45995c6e0c843a2b4361765e1b63c9a",
+        "product": "mndwi",
+        "role": "index",
+        "artifact_id": "output-fc65beec424fb8c9c9a6284f6489a8524986aa422d4c0b74fede763314503c37"
+      },
+      {
+        "request_id": "request-22f8eb6c50546f8754669bdc9558641fa2c5556cf0afc87cf1a68a31fa3a2439",
+        "attempt_id": "attempt-b45995c6e0c843a2b4361765e1b63c9a",
+        "product": "mndwi",
+        "role": "valid_mask",
+        "artifact_id": "output-ddad685ed23d1955f348f4d169eae7e7fa15c37147e072a326b5191feaafd87f"
+      },
+      {
+        "request_id": "request-22f8eb6c50546f8754669bdc9558641fa2c5556cf0afc87cf1a68a31fa3a2439",
+        "attempt_id": "attempt-b45995c6e0c843a2b4361765e1b63c9a",
+        "product": "mndwi",
+        "role": "water",
+        "artifact_id": "output-258df197748464a22071aaaeb18bc9d2d386190a780864f53e46b67f7d24663c"
+      },
+      {
+        "request_id": "request-c33fcdbdc013244e6ca1346d5ee5c87e748fe44b8bf9502fb51494e95005cef6",
+        "attempt_id": "attempt-c98e73167ffb4139a1fdd6a0e5d9d529",
+        "product": "mndwi",
+        "role": "index",
+        "artifact_id": "output-7ca6cc61c0f8db16b9150140f56d8ae2a3b0792ff2e463d124d49e4d07ed9c97"
+      },
+      {
+        "request_id": "request-c33fcdbdc013244e6ca1346d5ee5c87e748fe44b8bf9502fb51494e95005cef6",
+        "attempt_id": "attempt-c98e73167ffb4139a1fdd6a0e5d9d529",
+        "product": "mndwi",
+        "role": "valid_mask",
+        "artifact_id": "output-46ba64a9fce44264e9d1b680554314b88bc6aeb25c855f17a1866dacfcd06238"
+      },
+      {
+        "request_id": "request-c33fcdbdc013244e6ca1346d5ee5c87e748fe44b8bf9502fb51494e95005cef6",
+        "attempt_id": "attempt-c98e73167ffb4139a1fdd6a0e5d9d529",
+        "product": "mndwi",
+        "role": "water",
+        "artifact_id": "output-9db7045225e0b8f433a4b7ebe0679272e796a9903b7feaf49a79920d24073b57"
+      },
+      {
+        "request_id": "request-66ab54a8940232f3a230ba66d48e9bf4211376588496ab24d450cce2b1651e50",
+        "attempt_id": "attempt-bd82a24eb6994317b16e71b8c4968555",
+        "product": "mndwi",
+        "role": "index",
+        "artifact_id": "output-3bf9d8462c1f1aeb64c414247e8e00f92965ea66c399b6b77317d2bb136eb444"
+      },
+      {
+        "request_id": "request-66ab54a8940232f3a230ba66d48e9bf4211376588496ab24d450cce2b1651e50",
+        "attempt_id": "attempt-bd82a24eb6994317b16e71b8c4968555",
+        "product": "mndwi",
+        "role": "valid_mask",
+        "artifact_id": "output-d40c2f42f005688031254aecf9650e2f326276574093764abdda6c20ea9abcd9"
+      },
+      {
+        "request_id": "request-66ab54a8940232f3a230ba66d48e9bf4211376588496ab24d450cce2b1651e50",
+        "attempt_id": "attempt-bd82a24eb6994317b16e71b8c4968555",
+        "product": "mndwi",
+        "role": "water",
+        "artifact_id": "output-553ae0333b90c25364790f33063843994d462e3c5abc4497933354905bc24ad2"
+      },
+      {
+        "request_id": "request-72e3fac3c98b4c41a8bb8ff30168960f5f32f03dc05b264f6cf8b140b19bb6f7",
+        "attempt_id": "attempt-e502d04af82441fd9f0ab968c5ef78d0",
+        "product": "mndwi",
+        "role": "index",
+        "artifact_id": "output-d4cb3e7d67fc63586c9dee67cd3e3f626d2d25ebbb1b5143ccb2aa183bc940e0"
+      },
+      {
+        "request_id": "request-72e3fac3c98b4c41a8bb8ff30168960f5f32f03dc05b264f6cf8b140b19bb6f7",
+        "attempt_id": "attempt-e502d04af82441fd9f0ab968c5ef78d0",
+        "product": "mndwi",
+        "role": "valid_mask",
+        "artifact_id": "output-399733bc5697b11fbc4a83a1e5e05b672dd9b5ebe4cd1ea84dc43d514ed32710"
+      },
+      {
+        "request_id": "request-72e3fac3c98b4c41a8bb8ff30168960f5f32f03dc05b264f6cf8b140b19bb6f7",
+        "attempt_id": "attempt-e502d04af82441fd9f0ab968c5ef78d0",
+        "product": "mndwi",
+        "role": "water",
+        "artifact_id": "output-460fe2358572226210958fe7df3b557d75db2f11629bc9c6fef1c92e630d371c"
+      },
+      {
+        "request_id": "request-2f139ea88f3b5c27ff07a6def31b33c168992ac94220c1ef32ac0fdd29c6f32e",
+        "attempt_id": "attempt-f6e1841df3274ab4883b8731ab1ca8c0",
+        "product": "mndwi",
+        "role": "index",
+        "artifact_id": "output-e38f1838cd388abdde721b4b50bcce62a472fd89c2b2e215958d76f9e181d6ee"
+      },
+      {
+        "request_id": "request-2f139ea88f3b5c27ff07a6def31b33c168992ac94220c1ef32ac0fdd29c6f32e",
+        "attempt_id": "attempt-f6e1841df3274ab4883b8731ab1ca8c0",
+        "product": "mndwi",
+        "role": "valid_mask",
+        "artifact_id": "output-3c39c11a57e53dbfbafe029177751906c88956e168c1dd8d7d2f91dda2b1f750"
+      },
+      {
+        "request_id": "request-2f139ea88f3b5c27ff07a6def31b33c168992ac94220c1ef32ac0fdd29c6f32e",
+        "attempt_id": "attempt-f6e1841df3274ab4883b8731ab1ca8c0",
+        "product": "mndwi",
+        "role": "water",
+        "artifact_id": "output-f47d19caab294829ba4ca061bc6caab72397afd85cc5e3c995a80001435654e3"
+      },
+      {
+        "request_id": "request-8f5d5568f95338c30b724dea34081a3d7671320c7c582e25bd15f7bf39fed427",
+        "attempt_id": "attempt-dc5e48a51e734f47917925228a4cc930",
+        "product": "mndwi",
+        "role": "index",
+        "artifact_id": "output-1dad002bf7dfe22ea93ac1a6ed89eaeb7e639f728101450be75c3d42ec2067dc"
+      },
+      {
+        "request_id": "request-8f5d5568f95338c30b724dea34081a3d7671320c7c582e25bd15f7bf39fed427",
+        "attempt_id": "attempt-dc5e48a51e734f47917925228a4cc930",
+        "product": "mndwi",
+        "role": "valid_mask",
+        "artifact_id": "output-6a30a88f3c458e6ae9ca1e3a8d2bc242a8f49aaef484af62808478059f26c8c7"
+      },
+      {
+        "request_id": "request-8f5d5568f95338c30b724dea34081a3d7671320c7c582e25bd15f7bf39fed427",
+        "attempt_id": "attempt-dc5e48a51e734f47917925228a4cc930",
+        "product": "mndwi",
+        "role": "water",
+        "artifact_id": "output-a3eb4b756b590e03ef700f2e9a27b5e23d1c6bd992627b3c149b2f95b7caa1b3"
+      },
+      {
+        "request_id": "request-953f6b656a20c47e1af4b6112824cc354425f686e7bef4e1b92ccb6b01c52c78",
+        "attempt_id": "attempt-a956ad1940d449538a1ca28b8c040f39",
+        "product": "mndwi",
+        "role": "index",
+        "artifact_id": "output-50567ca443f6baba3e5f1f7ccc8120444ef21d66339106e3dc28cd265bd426ba"
+      },
+      {
+        "request_id": "request-953f6b656a20c47e1af4b6112824cc354425f686e7bef4e1b92ccb6b01c52c78",
+        "attempt_id": "attempt-a956ad1940d449538a1ca28b8c040f39",
+        "product": "mndwi",
+        "role": "valid_mask",
+        "artifact_id": "output-1ed5dda3c412700e6581fba765b79a1e54f7ef9d4624b09494b601c12f5e7ced"
+      },
+      {
+        "request_id": "request-953f6b656a20c47e1af4b6112824cc354425f686e7bef4e1b92ccb6b01c52c78",
+        "attempt_id": "attempt-a956ad1940d449538a1ca28b8c040f39",
+        "product": "mndwi",
+        "role": "water",
+        "artifact_id": "output-ea1b308b4773310238efafc0ecb3a0d7c81bafbb08a833c09371f7359607d582"
+      }
+    ],
+    "assessment_history": [
+      {
+        "attempt_id": "attempt-99e9fa9593864da3b08dd3aac35ad504",
+        "assessment_id": 1,
+        "assessed_at": "2026-11-29T11:57:10.438610Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "rejected",
+        "minimum_valid_fraction": 0.5,
+        "observed_valid_fraction": 0.4760187824920342
+      },
+      {
+        "attempt_id": "attempt-b45995c6e0c843a2b4361765e1b63c9a",
+        "assessment_id": 2,
+        "assessed_at": "2026-11-29T11:57:10.440818Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "rejected",
+        "minimum_valid_fraction": 0.5,
+        "observed_valid_fraction": 0.4853605487702861
+      },
+      {
+        "attempt_id": "attempt-bd82a24eb6994317b16e71b8c4968555",
+        "assessment_id": 4,
+        "assessed_at": "2026-11-29T11:57:10.444724Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "accepted",
+        "minimum_valid_fraction": 0.5,
+        "observed_valid_fraction": 0.9915509452902794
+      },
+      {
+        "attempt_id": "attempt-c98e73167ffb4139a1fdd6a0e5d9d529",
+        "assessment_id": 3,
+        "assessed_at": "2026-11-29T11:57:10.442963Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "accepted",
+        "minimum_valid_fraction": 0.5,
+        "observed_valid_fraction": 0.9939627704175751
+      },
+      {
+        "attempt_id": "attempt-dc5e48a51e734f47917925228a4cc930",
+        "assessment_id": 7,
+        "assessed_at": "2026-11-29T12:04:19.431010Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "review",
+        "minimum_valid_fraction": 0.5,
+        "observed_valid_fraction": 1.0
+      },
+      {
+        "attempt_id": "attempt-e502d04af82441fd9f0ab968c5ef78d0",
+        "assessment_id": 5,
+        "assessed_at": "2026-11-29T11:57:10.446778Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "accepted",
+        "minimum_valid_fraction": 0.5,
+        "observed_valid_fraction": 0.9919503605567668
+      },
+      {
+        "attempt_id": "attempt-f6e1841df3274ab4883b8731ab1ca8c0",
+        "assessment_id": 6,
+        "assessed_at": "2026-11-29T11:57:10.448517Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "accepted",
+        "minimum_valid_fraction": 0.5,
+        "observed_valid_fraction": 0.9905470972059561
+      }
+    ],
+    "mndwi_comparison": [
+      {
+        "item_id": "S2A_T34UDA_20250604T094637_L2A",
+        "aoi_bbox": "[19.91,50.04,19.94,50.06]",
+        "request_id": "request-8f5d5568f95338c30b724dea34081a3d7671320c7c582e25bd15f7bf39fed427",
+        "attempt_id": "attempt-dc5e48a51e734f47917925228a4cc930",
+        "mask_policy": "nodata_only",
+        "threshold": 0.0,
+        "raw_valid_fraction": 1.0,
+        "usable_fraction": 1.0,
+        "observed_area_m2": 4770400.0,
+        "candidate_water_area_m2": 233600.0,
+        "latest_qc_outcome": "review"
+      },
+      {
+        "item_id": "S2A_T34UDA_20250604T094637_L2A",
+        "aoi_bbox": "[19.91,50.04,19.94,50.06]",
+        "request_id": "request-7c75df32a42b1538364f1b844db36113eba0735612e5c3be47ec67f6c24a479f",
+        "attempt_id": "attempt-99e9fa9593864da3b08dd3aac35ad504",
+        "mask_policy": "scl",
+        "threshold": 0.0,
+        "raw_valid_fraction": 1.0,
+        "usable_fraction": 0.4760187824920342,
+        "observed_area_m2": 2270800.0,
+        "candidate_water_area_m2": 130000.0,
+        "latest_qc_outcome": "rejected"
+      },
+      {
+        "item_id": "S2A_T34UDA_20250604T094637_L2A",
+        "aoi_bbox": "[19.94,50.04,19.97,50.06]",
+        "request_id": "request-22f8eb6c50546f8754669bdc9558641fa2c5556cf0afc87cf1a68a31fa3a2439",
+        "attempt_id": "attempt-b45995c6e0c843a2b4361765e1b63c9a",
+        "mask_policy": "scl",
+        "threshold": 0.0,
+        "raw_valid_fraction": 1.0,
+        "usable_fraction": 0.4853605487702861,
+        "observed_area_m2": 2320800.0,
+        "candidate_water_area_m2": 87200.0,
+        "latest_qc_outcome": "rejected"
+      },
+      {
+        "item_id": "S2B_T34UDA_20250610T095316_L2A",
+        "aoi_bbox": "[19.91,50.04,19.94,50.06]",
+        "request_id": "request-72e3fac3c98b4c41a8bb8ff30168960f5f32f03dc05b264f6cf8b140b19bb6f7",
+        "attempt_id": "attempt-e502d04af82441fd9f0ab968c5ef78d0",
+        "mask_policy": "scl",
+        "threshold": 0.0,
+        "raw_valid_fraction": 1.0,
+        "usable_fraction": 0.9919503605567668,
+        "observed_area_m2": 4732000.0,
+        "candidate_water_area_m2": 245600.0,
+        "latest_qc_outcome": "accepted"
+      },
+      {
+        "item_id": "S2B_T34UDA_20250610T095316_L2A",
+        "aoi_bbox": "[19.94,50.04,19.97,50.06]",
+        "request_id": "request-2f139ea88f3b5c27ff07a6def31b33c168992ac94220c1ef32ac0fdd29c6f32e",
+        "attempt_id": "attempt-f6e1841df3274ab4883b8731ab1ca8c0",
+        "mask_policy": "scl",
+        "threshold": 0.0,
+        "raw_valid_fraction": 1.0,
+        "usable_fraction": 0.9905470972059561,
+        "observed_area_m2": 4736400.0,
+        "candidate_water_area_m2": 260400.0,
+        "latest_qc_outcome": "accepted"
+      },
+      {
+        "item_id": "S2C_T34UDA_20250605T095638_L2A",
+        "aoi_bbox": "[19.91,50.04,19.94,50.06]",
+        "request_id": "request-c33fcdbdc013244e6ca1346d5ee5c87e748fe44b8bf9502fb51494e95005cef6",
+        "attempt_id": "attempt-c98e73167ffb4139a1fdd6a0e5d9d529",
+        "mask_policy": "scl",
+        "threshold": 0.0,
+        "raw_valid_fraction": 1.0,
+        "usable_fraction": 0.9939627704175751,
+        "observed_area_m2": 4741600.0,
+        "candidate_water_area_m2": 231200.0,
+        "latest_qc_outcome": "accepted"
+      },
+      {
+        "item_id": "S2C_T34UDA_20250605T095638_L2A",
+        "aoi_bbox": "[19.91,50.04,19.94,50.06]",
+        "request_id": "request-953f6b656a20c47e1af4b6112824cc354425f686e7bef4e1b92ccb6b01c52c78",
+        "attempt_id": "attempt-a956ad1940d449538a1ca28b8c040f39",
+        "mask_policy": "scl",
+        "threshold": 0.15,
+        "raw_valid_fraction": 1.0,
+        "usable_fraction": 0.9939627704175751,
+        "observed_area_m2": 4741600.0,
+        "candidate_water_area_m2": 181600.0,
+        "latest_qc_outcome": null
+      },
+      {
+        "item_id": "S2C_T34UDA_20250605T095638_L2A",
+        "aoi_bbox": "[19.94,50.04,19.97,50.06]",
+        "request_id": "request-66ab54a8940232f3a230ba66d48e9bf4211376588496ab24d450cce2b1651e50",
+        "attempt_id": "attempt-bd82a24eb6994317b16e71b8c4968555",
+        "mask_policy": "scl",
+        "threshold": 0.0,
+        "raw_valid_fraction": 1.0,
+        "usable_fraction": 0.9915509452902794,
+        "observed_area_m2": 4741200.0,
+        "candidate_water_area_m2": 233600.0,
+        "latest_qc_outcome": "accepted"
+      }
+    ]
+  },
+  "sql_results_after_strict_qc": {
+    "rejected_attempts": [
+      {
+        "attempt_id": "attempt-99e9fa9593864da3b08dd3aac35ad504",
+        "execution_status": "succeeded",
+        "outcome": "rejected",
+        "assessed_at": "2026-11-29T12:04:28.633643Z",
+        "reason": "Usable observation fraction below this assessment policy",
+        "valid_fraction": 0.4760187824920342
+      },
+      {
+        "attempt_id": "attempt-b45995c6e0c843a2b4361765e1b63c9a",
+        "execution_status": "succeeded",
+        "outcome": "rejected",
+        "assessed_at": "2026-11-29T12:04:28.636359Z",
+        "reason": "Usable observation fraction below this assessment policy",
+        "valid_fraction": 0.4853605487702861
+      },
+      {
+        "attempt_id": "attempt-c98e73167ffb4139a1fdd6a0e5d9d529",
+        "execution_status": "succeeded",
+        "outcome": "rejected",
+        "assessed_at": "2026-11-29T12:04:28.638503Z",
+        "reason": "Usable observation fraction below this assessment policy",
+        "valid_fraction": 0.9939627704175751
+      },
+      {
+        "attempt_id": "attempt-bd82a24eb6994317b16e71b8c4968555",
+        "execution_status": "succeeded",
+        "outcome": "rejected",
+        "assessed_at": "2026-11-29T12:04:28.641023Z",
+        "reason": "Usable observation fraction below this assessment policy",
+        "valid_fraction": 0.9915509452902794
+      },
+      {
+        "attempt_id": "attempt-e502d04af82441fd9f0ab968c5ef78d0",
+        "execution_status": "succeeded",
+        "outcome": "rejected",
+        "assessed_at": "2026-11-29T12:04:28.643302Z",
+        "reason": "Usable observation fraction below this assessment policy",
+        "valid_fraction": 0.9919503605567668
+      },
+      {
+        "attempt_id": "attempt-f6e1841df3274ab4883b8731ab1ca8c0",
+        "execution_status": "succeeded",
+        "outcome": "rejected",
+        "assessed_at": "2026-11-29T12:04:28.645428Z",
+        "reason": "Usable observation fraction below this assessment policy",
+        "valid_fraction": 0.9905470972059561
+      }
+    ],
+    "named_outputs": [
+      {
+        "request_id": "request-7c75df32a42b1538364f1b844db36113eba0735612e5c3be47ec67f6c24a479f",
+        "attempt_id": "attempt-99e9fa9593864da3b08dd3aac35ad504",
+        "product": "mndwi",
+        "role": "index",
+        "artifact_id": "output-2c767cecfcc0fb1843544b24ac0055a41a47656abc64af1d7084f6d0780655d9"
+      },
+      {
+        "request_id": "request-7c75df32a42b1538364f1b844db36113eba0735612e5c3be47ec67f6c24a479f",
+        "attempt_id": "attempt-99e9fa9593864da3b08dd3aac35ad504",
+        "product": "mndwi",
+        "role": "valid_mask",
+        "artifact_id": "output-a138caa74b6d16f7d76578cf139f9cbbefc44ad618e10ced0253c3d5890cc370"
+      },
+      {
+        "request_id": "request-7c75df32a42b1538364f1b844db36113eba0735612e5c3be47ec67f6c24a479f",
+        "attempt_id": "attempt-99e9fa9593864da3b08dd3aac35ad504",
+        "product": "mndwi",
+        "role": "water",
+        "artifact_id": "output-a0f5f134b9707364b11040167e1981c76235a05517f850dbb71cd1e016235eae"
+      },
+      {
+        "request_id": "request-22f8eb6c50546f8754669bdc9558641fa2c5556cf0afc87cf1a68a31fa3a2439",
+        "attempt_id": "attempt-b45995c6e0c843a2b4361765e1b63c9a",
+        "product": "mndwi",
+        "role": "index",
+        "artifact_id": "output-fc65beec424fb8c9c9a6284f6489a8524986aa422d4c0b74fede763314503c37"
+      },
+      {
+        "request_id": "request-22f8eb6c50546f8754669bdc9558641fa2c5556cf0afc87cf1a68a31fa3a2439",
+        "attempt_id": "attempt-b45995c6e0c843a2b4361765e1b63c9a",
+        "product": "mndwi",
+        "role": "valid_mask",
+        "artifact_id": "output-ddad685ed23d1955f348f4d169eae7e7fa15c37147e072a326b5191feaafd87f"
+      },
+      {
+        "request_id": "request-22f8eb6c50546f8754669bdc9558641fa2c5556cf0afc87cf1a68a31fa3a2439",
+        "attempt_id": "attempt-b45995c6e0c843a2b4361765e1b63c9a",
+        "product": "mndwi",
+        "role": "water",
+        "artifact_id": "output-258df197748464a22071aaaeb18bc9d2d386190a780864f53e46b67f7d24663c"
+      },
+      {
+        "request_id": "request-c33fcdbdc013244e6ca1346d5ee5c87e748fe44b8bf9502fb51494e95005cef6",
+        "attempt_id": "attempt-c98e73167ffb4139a1fdd6a0e5d9d529",
+        "product": "mndwi",
+        "role": "index",
+        "artifact_id": "output-7ca6cc61c0f8db16b9150140f56d8ae2a3b0792ff2e463d124d49e4d07ed9c97"
+      },
+      {
+        "request_id": "request-c33fcdbdc013244e6ca1346d5ee5c87e748fe44b8bf9502fb51494e95005cef6",
+        "attempt_id": "attempt-c98e73167ffb4139a1fdd6a0e5d9d529",
+        "product": "mndwi",
+        "role": "valid_mask",
+        "artifact_id": "output-46ba64a9fce44264e9d1b680554314b88bc6aeb25c855f17a1866dacfcd06238"
+      },
+      {
+        "request_id": "request-c33fcdbdc013244e6ca1346d5ee5c87e748fe44b8bf9502fb51494e95005cef6",
+        "attempt_id": "attempt-c98e73167ffb4139a1fdd6a0e5d9d529",
+        "product": "mndwi",
+        "role": "water",
+        "artifact_id": "output-9db7045225e0b8f433a4b7ebe0679272e796a9903b7feaf49a79920d24073b57"
+      },
+      {
+        "request_id": "request-66ab54a8940232f3a230ba66d48e9bf4211376588496ab24d450cce2b1651e50",
+        "attempt_id": "attempt-bd82a24eb6994317b16e71b8c4968555",
+        "product": "mndwi",
+        "role": "index",
+        "artifact_id": "output-3bf9d8462c1f1aeb64c414247e8e00f92965ea66c399b6b77317d2bb136eb444"
+      },
+      {
+        "request_id": "request-66ab54a8940232f3a230ba66d48e9bf4211376588496ab24d450cce2b1651e50",
+        "attempt_id": "attempt-bd82a24eb6994317b16e71b8c4968555",
+        "product": "mndwi",
+        "role": "valid_mask",
+        "artifact_id": "output-d40c2f42f005688031254aecf9650e2f326276574093764abdda6c20ea9abcd9"
+      },
+      {
+        "request_id": "request-66ab54a8940232f3a230ba66d48e9bf4211376588496ab24d450cce2b1651e50",
+        "attempt_id": "attempt-bd82a24eb6994317b16e71b8c4968555",
+        "product": "mndwi",
+        "role": "water",
+        "artifact_id": "output-553ae0333b90c25364790f33063843994d462e3c5abc4497933354905bc24ad2"
+      },
+      {
+        "request_id": "request-72e3fac3c98b4c41a8bb8ff30168960f5f32f03dc05b264f6cf8b140b19bb6f7",
+        "attempt_id": "attempt-e502d04af82441fd9f0ab968c5ef78d0",
+        "product": "mndwi",
+        "role": "index",
+        "artifact_id": "output-d4cb3e7d67fc63586c9dee67cd3e3f626d2d25ebbb1b5143ccb2aa183bc940e0"
+      },
+      {
+        "request_id": "request-72e3fac3c98b4c41a8bb8ff30168960f5f32f03dc05b264f6cf8b140b19bb6f7",
+        "attempt_id": "attempt-e502d04af82441fd9f0ab968c5ef78d0",
+        "product": "mndwi",
+        "role": "valid_mask",
+        "artifact_id": "output-399733bc5697b11fbc4a83a1e5e05b672dd9b5ebe4cd1ea84dc43d514ed32710"
+      },
+      {
+        "request_id": "request-72e3fac3c98b4c41a8bb8ff30168960f5f32f03dc05b264f6cf8b140b19bb6f7",
+        "attempt_id": "attempt-e502d04af82441fd9f0ab968c5ef78d0",
+        "product": "mndwi",
+        "role": "water",
+        "artifact_id": "output-460fe2358572226210958fe7df3b557d75db2f11629bc9c6fef1c92e630d371c"
+      },
+      {
+        "request_id": "request-2f139ea88f3b5c27ff07a6def31b33c168992ac94220c1ef32ac0fdd29c6f32e",
+        "attempt_id": "attempt-f6e1841df3274ab4883b8731ab1ca8c0",
+        "product": "mndwi",
+        "role": "index",
+        "artifact_id": "output-e38f1838cd388abdde721b4b50bcce62a472fd89c2b2e215958d76f9e181d6ee"
+      },
+      {
+        "request_id": "request-2f139ea88f3b5c27ff07a6def31b33c168992ac94220c1ef32ac0fdd29c6f32e",
+        "attempt_id": "attempt-f6e1841df3274ab4883b8731ab1ca8c0",
+        "product": "mndwi",
+        "role": "valid_mask",
+        "artifact_id": "output-3c39c11a57e53dbfbafe029177751906c88956e168c1dd8d7d2f91dda2b1f750"
+      },
+      {
+        "request_id": "request-2f139ea88f3b5c27ff07a6def31b33c168992ac94220c1ef32ac0fdd29c6f32e",
+        "attempt_id": "attempt-f6e1841df3274ab4883b8731ab1ca8c0",
+        "product": "mndwi",
+        "role": "water",
+        "artifact_id": "output-f47d19caab294829ba4ca061bc6caab72397afd85cc5e3c995a80001435654e3"
+      },
+      {
+        "request_id": "request-8f5d5568f95338c30b724dea34081a3d7671320c7c582e25bd15f7bf39fed427",
+        "attempt_id": "attempt-dc5e48a51e734f47917925228a4cc930",
+        "product": "mndwi",
+        "role": "index",
+        "artifact_id": "output-1dad002bf7dfe22ea93ac1a6ed89eaeb7e639f728101450be75c3d42ec2067dc"
+      },
+      {
+        "request_id": "request-8f5d5568f95338c30b724dea34081a3d7671320c7c582e25bd15f7bf39fed427",
+        "attempt_id": "attempt-dc5e48a51e734f47917925228a4cc930",
+        "product": "mndwi",
+        "role": "valid_mask",
+        "artifact_id": "output-6a30a88f3c458e6ae9ca1e3a8d2bc242a8f49aaef484af62808478059f26c8c7"
+      },
+      {
+        "request_id": "request-8f5d5568f95338c30b724dea34081a3d7671320c7c582e25bd15f7bf39fed427",
+        "attempt_id": "attempt-dc5e48a51e734f47917925228a4cc930",
+        "product": "mndwi",
+        "role": "water",
+        "artifact_id": "output-a3eb4b756b590e03ef700f2e9a27b5e23d1c6bd992627b3c149b2f95b7caa1b3"
+      },
+      {
+        "request_id": "request-953f6b656a20c47e1af4b6112824cc354425f686e7bef4e1b92ccb6b01c52c78",
+        "attempt_id": "attempt-a956ad1940d449538a1ca28b8c040f39",
+        "product": "mndwi",
+        "role": "index",
+        "artifact_id": "output-50567ca443f6baba3e5f1f7ccc8120444ef21d66339106e3dc28cd265bd426ba"
+      },
+      {
+        "request_id": "request-953f6b656a20c47e1af4b6112824cc354425f686e7bef4e1b92ccb6b01c52c78",
+        "attempt_id": "attempt-a956ad1940d449538a1ca28b8c040f39",
+        "product": "mndwi",
+        "role": "valid_mask",
+        "artifact_id": "output-1ed5dda3c412700e6581fba765b79a1e54f7ef9d4624b09494b601c12f5e7ced"
+      },
+      {
+        "request_id": "request-953f6b656a20c47e1af4b6112824cc354425f686e7bef4e1b92ccb6b01c52c78",
+        "attempt_id": "attempt-a956ad1940d449538a1ca28b8c040f39",
+        "product": "mndwi",
+        "role": "water",
+        "artifact_id": "output-ea1b308b4773310238efafc0ecb3a0d7c81bafbb08a833c09371f7359607d582"
+      }
+    ],
+    "assessment_history": [
+      {
+        "attempt_id": "attempt-99e9fa9593864da3b08dd3aac35ad504",
+        "assessment_id": 1,
+        "assessed_at": "2026-11-29T11:57:10.438610Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "rejected",
+        "minimum_valid_fraction": 0.5,
+        "observed_valid_fraction": 0.4760187824920342
+      },
+      {
+        "attempt_id": "attempt-99e9fa9593864da3b08dd3aac35ad504",
+        "assessment_id": 8,
+        "assessed_at": "2026-11-29T12:04:28.633643Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "rejected",
+        "minimum_valid_fraction": 0.995,
+        "observed_valid_fraction": 0.4760187824920342
+      },
+      {
+        "attempt_id": "attempt-b45995c6e0c843a2b4361765e1b63c9a",
+        "assessment_id": 2,
+        "assessed_at": "2026-11-29T11:57:10.440818Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "rejected",
+        "minimum_valid_fraction": 0.5,
+        "observed_valid_fraction": 0.4853605487702861
+      },
+      {
+        "attempt_id": "attempt-b45995c6e0c843a2b4361765e1b63c9a",
+        "assessment_id": 9,
+        "assessed_at": "2026-11-29T12:04:28.636359Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "rejected",
+        "minimum_valid_fraction": 0.995,
+        "observed_valid_fraction": 0.4853605487702861
+      },
+      {
+        "attempt_id": "attempt-bd82a24eb6994317b16e71b8c4968555",
+        "assessment_id": 4,
+        "assessed_at": "2026-11-29T11:57:10.444724Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "accepted",
+        "minimum_valid_fraction": 0.5,
+        "observed_valid_fraction": 0.9915509452902794
+      },
+      {
+        "attempt_id": "attempt-bd82a24eb6994317b16e71b8c4968555",
+        "assessment_id": 11,
+        "assessed_at": "2026-11-29T12:04:28.641023Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "rejected",
+        "minimum_valid_fraction": 0.995,
+        "observed_valid_fraction": 0.9915509452902794
+      },
+      {
+        "attempt_id": "attempt-c98e73167ffb4139a1fdd6a0e5d9d529",
+        "assessment_id": 3,
+        "assessed_at": "2026-11-29T11:57:10.442963Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "accepted",
+        "minimum_valid_fraction": 0.5,
+        "observed_valid_fraction": 0.9939627704175751
+      },
+      {
+        "attempt_id": "attempt-c98e73167ffb4139a1fdd6a0e5d9d529",
+        "assessment_id": 10,
+        "assessed_at": "2026-11-29T12:04:28.638503Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "rejected",
+        "minimum_valid_fraction": 0.995,
+        "observed_valid_fraction": 0.9939627704175751
+      },
+      {
+        "attempt_id": "attempt-dc5e48a51e734f47917925228a4cc930",
+        "assessment_id": 7,
+        "assessed_at": "2026-11-29T12:04:19.431010Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "review",
+        "minimum_valid_fraction": 0.5,
+        "observed_valid_fraction": 1.0
+      },
+      {
+        "attempt_id": "attempt-e502d04af82441fd9f0ab968c5ef78d0",
+        "assessment_id": 5,
+        "assessed_at": "2026-11-29T11:57:10.446778Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "accepted",
+        "minimum_valid_fraction": 0.5,
+        "observed_valid_fraction": 0.9919503605567668
+      },
+      {
+        "attempt_id": "attempt-e502d04af82441fd9f0ab968c5ef78d0",
+        "assessment_id": 12,
+        "assessed_at": "2026-11-29T12:04:28.643302Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "rejected",
+        "minimum_valid_fraction": 0.995,
+        "observed_valid_fraction": 0.9919503605567668
+      },
+      {
+        "attempt_id": "attempt-f6e1841df3274ab4883b8731ab1ca8c0",
+        "assessment_id": 6,
+        "assessed_at": "2026-11-29T11:57:10.448517Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "accepted",
+        "minimum_valid_fraction": 0.5,
+        "observed_valid_fraction": 0.9905470972059561
+      },
+      {
+        "attempt_id": "attempt-f6e1841df3274ab4883b8731ab1ca8c0",
+        "assessment_id": 13,
+        "assessed_at": "2026-11-29T12:04:28.645428Z",
+        "policy_version": "coverage-range-v1",
+        "outcome": "rejected",
+        "minimum_valid_fraction": 0.995,
+        "observed_valid_fraction": 0.9905470972059561
+      }
+    ],
+    "mndwi_comparison": [
+      {
+        "item_id": "S2A_T34UDA_20250604T094637_L2A",
+        "aoi_bbox": "[19.91,50.04,19.94,50.06]",
+        "request_id": "request-8f5d5568f95338c30b724dea34081a3d7671320c7c582e25bd15f7bf39fed427",
+        "attempt_id": "attempt-dc5e48a51e734f47917925228a4cc930",
+        "mask_policy": "nodata_only",
+        "threshold": 0.0,
+        "raw_valid_fraction": 1.0,
+        "usable_fraction": 1.0,
+        "observed_area_m2": 4770400.0,
+        "candidate_water_area_m2": 233600.0,
+        "latest_qc_outcome": "review"
+      },
+      {
+        "item_id": "S2A_T34UDA_20250604T094637_L2A",
+        "aoi_bbox": "[19.91,50.04,19.94,50.06]",
+        "request_id": "request-7c75df32a42b1538364f1b844db36113eba0735612e5c3be47ec67f6c24a479f",
+        "attempt_id": "attempt-99e9fa9593864da3b08dd3aac35ad504",
+        "mask_policy": "scl",
+        "threshold": 0.0,
+        "raw_valid_fraction": 1.0,
+        "usable_fraction": 0.4760187824920342,
+        "observed_area_m2": 2270800.0,
+        "candidate_water_area_m2": 130000.0,
+        "latest_qc_outcome": "rejected"
+      },
+      {
+        "item_id": "S2A_T34UDA_20250604T094637_L2A",
+        "aoi_bbox": "[19.94,50.04,19.97,50.06]",
+        "request_id": "request-22f8eb6c50546f8754669bdc9558641fa2c5556cf0afc87cf1a68a31fa3a2439",
+        "attempt_id": "attempt-b45995c6e0c843a2b4361765e1b63c9a",
+        "mask_policy": "scl",
+        "threshold": 0.0,
+        "raw_valid_fraction": 1.0,
+        "usable_fraction": 0.4853605487702861,
+        "observed_area_m2": 2320800.0,
+        "candidate_water_area_m2": 87200.0,
+        "latest_qc_outcome": "rejected"
+      },
+      {
+        "item_id": "S2B_T34UDA_20250610T095316_L2A",
+        "aoi_bbox": "[19.91,50.04,19.94,50.06]",
+        "request_id": "request-72e3fac3c98b4c41a8bb8ff30168960f5f32f03dc05b264f6cf8b140b19bb6f7",
+        "attempt_id": "attempt-e502d04af82441fd9f0ab968c5ef78d0",
+        "mask_policy": "scl",
+        "threshold": 0.0,
+        "raw_valid_fraction": 1.0,
+        "usable_fraction": 0.9919503605567668,
+        "observed_area_m2": 4732000.0,
+        "candidate_water_area_m2": 245600.0,
+        "latest_qc_outcome": "rejected"
+      },
+      {
+        "item_id": "S2B_T34UDA_20250610T095316_L2A",
+        "aoi_bbox": "[19.94,50.04,19.97,50.06]",
+        "request_id": "request-2f139ea88f3b5c27ff07a6def31b33c168992ac94220c1ef32ac0fdd29c6f32e",
+        "attempt_id": "attempt-f6e1841df3274ab4883b8731ab1ca8c0",
+        "mask_policy": "scl",
+        "threshold": 0.0,
+        "raw_valid_fraction": 1.0,
+        "usable_fraction": 0.9905470972059561,
+        "observed_area_m2": 4736400.0,
+        "candidate_water_area_m2": 260400.0,
+        "latest_qc_outcome": "rejected"
+      },
+      {
+        "item_id": "S2C_T34UDA_20250605T095638_L2A",
+        "aoi_bbox": "[19.91,50.04,19.94,50.06]",
+        "request_id": "request-c33fcdbdc013244e6ca1346d5ee5c87e748fe44b8bf9502fb51494e95005cef6",
+        "attempt_id": "attempt-c98e73167ffb4139a1fdd6a0e5d9d529",
+        "mask_policy": "scl",
+        "threshold": 0.0,
+        "raw_valid_fraction": 1.0,
+        "usable_fraction": 0.9939627704175751,
+        "observed_area_m2": 4741600.0,
+        "candidate_water_area_m2": 231200.0,
+        "latest_qc_outcome": "rejected"
+      },
+      {
+        "item_id": "S2C_T34UDA_20250605T095638_L2A",
+        "aoi_bbox": "[19.91,50.04,19.94,50.06]",
+        "request_id": "request-953f6b656a20c47e1af4b6112824cc354425f686e7bef4e1b92ccb6b01c52c78",
+        "attempt_id": "attempt-a956ad1940d449538a1ca28b8c040f39",
+        "mask_policy": "scl",
+        "threshold": 0.15,
+        "raw_valid_fraction": 1.0,
+        "usable_fraction": 0.9939627704175751,
+        "observed_area_m2": 4741600.0,
+        "candidate_water_area_m2": 181600.0,
+        "latest_qc_outcome": null
+      },
+      {
+        "item_id": "S2C_T34UDA_20250605T095638_L2A",
+        "aoi_bbox": "[19.94,50.04,19.97,50.06]",
+        "request_id": "request-66ab54a8940232f3a230ba66d48e9bf4211376588496ab24d450cce2b1651e50",
+        "attempt_id": "attempt-bd82a24eb6994317b16e71b8c4968555",
+        "mask_policy": "scl",
+        "threshold": 0.0,
+        "raw_valid_fraction": 1.0,
+        "usable_fraction": 0.9915509452902794,
+        "observed_area_m2": 4741200.0,
+        "candidate_water_area_m2": 233600.0,
+        "latest_qc_outcome": "rejected"
+      }
+    ]
+  }
+}

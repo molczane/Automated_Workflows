@@ -54,4 +54,22 @@ SELECT attempt_id,
 FROM processing_attempts
 WHERE status='succeeded' AND json_extract(receipt_json,'$.contract')='optical-product-v1';
 
--- Add your own question, SQL and interpretation below.
+-- How do mask and threshold settings affect the MNDWI results for the same scene and AOI?
+-- Compare rows with the same item_id and aoi_bbox. Coverage describes the pixels
+-- evaluated by each request, and candidate water area is measured within those pixels.
+SELECT json_extract(r.normalized_json,'$.inputs.green.lineage.item_id') AS item_id,
+       json_extract(r.normalized_json,'$.grid.aoi_bbox') AS aoi_bbox,
+       r.request_id,
+       a.attempt_id,
+       json_extract(r.normalized_json,'$.preparation.mask_policy') AS mask_policy,
+       json_extract(r.normalized_json,'$.parameters.threshold') AS threshold,
+       json_extract(a.receipt_json,'$.metrics.raw_valid_fraction') AS raw_valid_fraction,
+       json_extract(a.receipt_json,'$.metrics.valid_fraction') AS usable_fraction,
+       json_extract(a.receipt_json,'$.metrics.product_metrics.observed_area_m2') AS observed_area_m2,
+       json_extract(a.receipt_json,'$.metrics.product_metrics.candidate_water_area_m2') AS candidate_water_area_m2,
+       q.outcome AS latest_qc_outcome
+FROM processing_requests AS r
+JOIN processing_attempts AS a USING(request_id)
+LEFT JOIN latest_scientific_qc AS q USING(attempt_id)
+WHERE a.status='succeeded' AND json_extract(r.normalized_json,'$.product.name')='mndwi'
+ORDER BY item_id, aoi_bbox, mask_policy, threshold, a.attempt_id;

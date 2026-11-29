@@ -1,0 +1,35 @@
+{
+  "batch_id": "batch-53da311b0f3ec108cd0bab27a8cc9b164a72184e5279dbaea7a0bfec9e1ce138",
+  "launched_attempts": [],
+  "complete": true,
+  "members": [
+    {
+      "member_id": "niepolomice_forest_20250615_ndmi",
+      "state": "complete",
+      "reason": "All declared outputs were verified against the producing attempt",
+      "attempts_used": 1,
+      "last_attempt": {
+        "attempt_id": "attempt-d40ca9f144b94f679eb5cbac467d146a",
+        "status": "succeeded",
+        "stage": "complete",
+        "error_code": null,
+        "error_message": null,
+        "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/personal/logs/attempt-d40ca9f144b94f679eb5cbac467d146a.jsonl"
+      }
+    },
+    {
+      "member_id": "niepolomice_forest_20250814_ndmi",
+      "state": "complete",
+      "reason": "All declared outputs were verified against the producing attempt",
+      "attempts_used": 1,
+      "last_attempt": {
+        "attempt_id": "attempt-36678c7152ea437fb8a0fd6cc4feab3e",
+        "status": "succeeded",
+        "stage": "complete",
+        "error_code": null,
+        "error_message": null,
+        "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/personal/logs/attempt-36678c7152ea437fb8a0fd6cc4feab3e.jsonl"
+      }
+    }
+  ]
+}

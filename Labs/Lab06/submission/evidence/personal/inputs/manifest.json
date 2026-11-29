@@ -1,0 +1,380 @@
+{
+  "schema_version": 2,
+  "endpoint": "https://earth-search.aws.element84.com/v1",
+  "collection": "sentinel-2-c1-l2a",
+  "downloaded_at": "2026-11-29T13:03:59.664083Z",
+  "source": "Actual bounded HTTPS range reads; native raw data and calibration preserved",
+  "complete": true,
+  "members": [
+    {
+      "member_id": "S2C_T34UDA_20250615T095047_L2A-niepolomice_forest",
+      "item_file": "S2C_T34UDA_20250615T095047_L2A.json",
+      "aoi_name": "niepolomice_forest",
+      "bands": {
+        "nir08": {
+          "file": "S2C_T34UDA_20250615T095047_L2A-niepolomice_forest-nir08.tif",
+          "plan": {
+            "asset_key": "nir08",
+            "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2C_T34UDA_20250615T095047_L2A/B8A.tif",
+            "crs": "EPSG:32634",
+            "source_shape": [
+              5490,
+              5490
+            ],
+            "source_transform": [
+              20.0,
+              0.0,
+              399960.0,
+              0.0,
+              -20.0,
+              5600040.0
+            ],
+            "window": [
+              2457,
+              2890,
+              111,
+              115
+            ],
+            "shape": [
+              115,
+              111
+            ],
+            "transform": [
+              20.0,
+              0.0,
+              449100.0,
+              0.0,
+              -20.0,
+              5542240.0
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "scale": 0.0001,
+            "offset": -0.1,
+            "aoi_bbox": [
+              20.29,
+              50.01,
+              20.32,
+              50.03
+            ],
+            "recipe": "native-context-v1",
+            "calibration_basis": "Collection 1 STAC raster:bands; applied only in processing"
+          },
+          "sha256": "68680a65001cc5f20455d6396d9092739cc232dae92ca194bba7c3b2d7f4c295",
+          "size_bytes": 22504
+        },
+        "swir16": {
+          "file": "S2C_T34UDA_20250615T095047_L2A-niepolomice_forest-swir16.tif",
+          "plan": {
+            "asset_key": "swir16",
+            "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2C_T34UDA_20250615T095047_L2A/B11.tif",
+            "crs": "EPSG:32634",
+            "source_shape": [
+              5490,
+              5490
+            ],
+            "source_transform": [
+              20.0,
+              0.0,
+              399960.0,
+              0.0,
+              -20.0,
+              5600040.0
+            ],
+            "window": [
+              2457,
+              2890,
+              111,
+              115
+            ],
+            "shape": [
+              115,
+              111
+            ],
+            "transform": [
+              20.0,
+              0.0,
+              449100.0,
+              0.0,
+              -20.0,
+              5542240.0
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "scale": 0.0001,
+            "offset": -0.1,
+            "aoi_bbox": [
+              20.29,
+              50.01,
+              20.32,
+              50.03
+            ],
+            "recipe": "native-context-v1",
+            "calibration_basis": "Collection 1 STAC raster:bands; applied only in processing"
+          },
+          "sha256": "6befaef15d5ec94e15370e07eaabc23df9bddb9017883834c069f730869d1c81",
+          "size_bytes": 20762
+        },
+        "scl": {
+          "file": "S2C_T34UDA_20250615T095047_L2A-niepolomice_forest-scl.tif",
+          "plan": {
+            "asset_key": "scl",
+            "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2C_T34UDA_20250615T095047_L2A/SCL.tif",
+            "crs": "EPSG:32634",
+            "source_shape": [
+              5490,
+              5490
+            ],
+            "source_transform": [
+              20.0,
+              0.0,
+              399960.0,
+              0.0,
+              -20.0,
+              5600040.0
+            ],
+            "window": [
+              2457,
+              2890,
+              111,
+              115
+            ],
+            "shape": [
+              115,
+              111
+            ],
+            "transform": [
+              20.0,
+              0.0,
+              449100.0,
+              0.0,
+              -20.0,
+              5542240.0
+            ],
+            "dtype": "uint8",
+            "nodata": 0,
+            "scale": 1.0,
+            "offset": 0.0,
+            "aoi_bbox": [
+              20.29,
+              50.01,
+              20.32,
+              50.03
+            ],
+            "recipe": "native-context-v1",
+            "calibration_basis": "Collection 1 STAC raster:bands; applied only in processing"
+          },
+          "sha256": "45b9ae4d338ac2e3fab0a6e9e667a19fe16bc4012fcd5dd62ffc68f1453c5e6c",
+          "size_bytes": 1382
+        }
+      }
+    },
+    {
+      "member_id": "S2C_T34UDA_20250814T095058_L2A-niepolomice_forest",
+      "item_file": "S2C_T34UDA_20250814T095058_L2A.json",
+      "aoi_name": "niepolomice_forest",
+      "bands": {
+        "nir08": {
+          "file": "S2C_T34UDA_20250814T095058_L2A-niepolomice_forest-nir08.tif",
+          "plan": {
+            "asset_key": "nir08",
+            "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/8/S2C_T34UDA_20250814T095058_L2A/B8A.tif",
+            "crs": "EPSG:32634",
+            "source_shape": [
+              5490,
+              5490
+            ],
+            "source_transform": [
+              20.0,
+              0.0,
+              399960.0,
+              0.0,
+              -20.0,
+              5600040.0
+            ],
+            "window": [
+              2457,
+              2890,
+              111,
+              115
+            ],
+            "shape": [
+              115,
+              111
+            ],
+            "transform": [
+              20.0,
+              0.0,
+              449100.0,
+              0.0,
+              -20.0,
+              5542240.0
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "scale": 0.0001,
+            "offset": -0.1,
+            "aoi_bbox": [
+              20.29,
+              50.01,
+              20.32,
+              50.03
+            ],
+            "recipe": "native-context-v1",
+            "calibration_basis": "Collection 1 STAC raster:bands; applied only in processing"
+          },
+          "sha256": "464b47f3a9ccdb91a8b406318dceb480cfbc23db2a1aff37b6c92314716bede9",
+          "size_bytes": 22254
+        },
+        "swir16": {
+          "file": "S2C_T34UDA_20250814T095058_L2A-niepolomice_forest-swir16.tif",
+          "plan": {
+            "asset_key": "swir16",
+            "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/8/S2C_T34UDA_20250814T095058_L2A/B11.tif",
+            "crs": "EPSG:32634",
+            "source_shape": [
+              5490,
+              5490
+            ],
+            "source_transform": [
+              20.0,
+              0.0,
+              399960.0,
+              0.0,
+              -20.0,
+              5600040.0
+            ],
+            "window": [
+              2457,
+              2890,
+              111,
+              115
+            ],
+            "shape": [
+              115,
+              111
+            ],
+            "transform": [
+              20.0,
+              0.0,
+              449100.0,
+              0.0,
+              -20.0,
+              5542240.0
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "scale": 0.0001,
+            "offset": -0.1,
+            "aoi_bbox": [
+              20.29,
+              50.01,
+              20.32,
+              50.03
+            ],
+            "recipe": "native-context-v1",
+            "calibration_basis": "Collection 1 STAC raster:bands; applied only in processing"
+          },
+          "sha256": "77d005bcf31a44413d21b7f742f81fe1f9f2899502d2943cd67257f6033eee26",
+          "size_bytes": 20932
+        },
+        "scl": {
+          "file": "S2C_T34UDA_20250814T095058_L2A-niepolomice_forest-scl.tif",
+          "plan": {
+            "asset_key": "scl",
+            "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/8/S2C_T34UDA_20250814T095058_L2A/SCL.tif",
+            "crs": "EPSG:32634",
+            "source_shape": [
+              5490,
+              5490
+            ],
+            "source_transform": [
+              20.0,
+              0.0,
+              399960.0,
+              0.0,
+              -20.0,
+              5600040.0
+            ],
+            "window": [
+              2457,
+              2890,
+              111,
+              115
+            ],
+            "shape": [
+              115,
+              111
+            ],
+            "transform": [
+              20.0,
+              0.0,
+              449100.0,
+              0.0,
+              -20.0,
+              5542240.0
+            ],
+            "dtype": "uint8",
+            "nodata": 0,
+            "scale": 1.0,
+            "offset": 0.0,
+            "aoi_bbox": [
+              20.29,
+              50.01,
+              20.32,
+              50.03
+            ],
+            "recipe": "native-context-v1",
+            "calibration_basis": "Collection 1 STAC raster:bands; applied only in processing"
+          },
+          "sha256": "a24fb61b162c289fa3bec26c0f6f1c8d95c51d0e1417ace852bb887053357fe5",
+          "size_bytes": 1402
+        }
+      }
+    }
+  ],
+  "transfers": [
+    {
+      "item_id": "S2C_T34UDA_20250615T095047_L2A",
+      "band": "nir08",
+      "network_bytes": 1310721,
+      "range_requests": 4,
+      "etag": "\"16571a2b22bd32707f02c357e0f00b3c-6\""
+    },
+    {
+      "item_id": "S2C_T34UDA_20250615T095047_L2A",
+      "band": "swir16",
+      "network_bytes": 1310721,
+      "range_requests": 4,
+      "etag": "\"ff0a3a2f4a227bc118037d09cb43be21-6\""
+    },
+    {
+      "item_id": "S2C_T34UDA_20250615T095047_L2A",
+      "band": "scl",
+      "network_bytes": 524289,
+      "range_requests": 3,
+      "etag": "\"1a2a2d8ea1744f9c26948ba20ae8116b\""
+    },
+    {
+      "item_id": "S2C_T34UDA_20250814T095058_L2A",
+      "band": "nir08",
+      "network_bytes": 1310721,
+      "range_requests": 4,
+      "etag": "\"539c3a14f257f22428943e607ba79782-6\""
+    },
+    {
+      "item_id": "S2C_T34UDA_20250814T095058_L2A",
+      "band": "swir16",
+      "network_bytes": 1310721,
+      "range_requests": 4,
+      "etag": "\"d0b88a8975c80339935236650cf2266c-6\""
+    },
+    {
+      "item_id": "S2C_T34UDA_20250814T095058_L2A",
+      "band": "scl",
+      "network_bytes": 524289,
+      "range_requests": 3,
+      "etag": "\"315d0e0c042451baba110071aefc94e2\""
+    }
+  ]
+}

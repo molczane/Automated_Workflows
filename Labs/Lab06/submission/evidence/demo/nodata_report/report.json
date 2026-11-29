@@ -1,0 +1,161 @@
+{
+  "batch_id": "batch-fcc5bfc2e1385db80b8b05a3252fa34b6418f5cf8e4e1ef9e19441603d412ca6",
+  "generated_at": "2026-11-29T12:04:27.652799Z",
+  "members": [
+    {
+      "member_id": "river-cloudy-date-unscreened",
+      "request_id": "request-8f5d5568f95338c30b724dea34081a3d7671320c7c582e25bd15f7bf39fed427",
+      "state": "complete",
+      "reason": "All declared outputs were verified against the producing attempt",
+      "attempts_used": 1,
+      "attempts": [
+        {
+          "attempt_id": "attempt-dc5e48a51e734f47917925228a4cc930",
+          "status": "succeeded",
+          "stage": "complete",
+          "error_code": null,
+          "error_message": null,
+          "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/logs/attempt-dc5e48a51e734f47917925228a4cc930.jsonl"
+        }
+      ],
+      "result": {
+        "attempt_id": "attempt-dc5e48a51e734f47917925228a4cc930",
+        "paths": {
+          "index": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/outputs/attempt-dc5e48a51e734f47917925228a4cc930/index.tif",
+          "valid_mask": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/outputs/attempt-dc5e48a51e734f47917925228a4cc930/valid_mask.tif",
+          "water": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/outputs/attempt-dc5e48a51e734f47917925228a4cc930/water.tif"
+        },
+        "receipt": {
+          "attempt_id": "attempt-dc5e48a51e734f47917925228a4cc930",
+          "contract": "optical-product-v1",
+          "grid": {
+            "aoi_bbox": [
+              19.91,
+              50.04,
+              19.94,
+              50.06
+            ],
+            "crs": "EPSG:32634",
+            "shape": [
+              114,
+              110
+            ],
+            "transform": [
+              20,
+              0,
+              421940,
+              0,
+              -20,
+              5545880
+            ]
+          },
+          "layers": {
+            "index": {
+              "filename": "index.tif",
+              "sha256": "68ab3639fe6a57e5bda6eee25e47f4a262e7d8e281888138b6d1d60c45603cc0",
+              "size_bytes": 43075
+            },
+            "valid_mask": {
+              "filename": "valid_mask.tif",
+              "sha256": "352c94edd7a338a1e0c289a75437cd8568b40086bface0f558feb103b0f42922",
+              "size_bytes": 1564
+            },
+            "water": {
+              "filename": "water.tif",
+              "sha256": "c5993143da83188c79446735fd81c3ea068cab13132fe3e168509aef156c1b81",
+              "size_bytes": 1837
+            }
+          },
+          "metrics": {
+            "aoi_pixels": 11926,
+            "area_convention": "projected UTM grid area; pixel centers inside AOI",
+            "clear_input_fraction": 1.0,
+            "clear_input_pixels": 11926,
+            "cloud_screened": false,
+            "denominator_or_product_rejected_pixels": 0,
+            "excluded_scl": [
+              0,
+              1
+            ],
+            "grid_pixels": 12540,
+            "mask_policy": "nodata_only",
+            "maximum": 0.496636301279068,
+            "mean": -0.30167847871780396,
+            "minimum": -0.6193728446960449,
+            "outside_nominal_range": 0,
+            "pixel_area_m2": 400.0,
+            "product_metrics": {
+              "candidate_water_area_m2": 233600.0,
+              "candidate_water_pixels": 584,
+              "observed_area_m2": 4770400.0,
+              "threshold": 0.0
+            },
+            "raw_valid_fraction": 1.0,
+            "raw_valid_pixels": 11926,
+            "reflectance_resampling": "average; require >=0.999 valid source fraction",
+            "scl_counts_in_aoi": {
+              "0": 0,
+              "1": 0,
+              "10": 5819,
+              "11": 0,
+              "2": 68,
+              "3": 273,
+              "4": 2630,
+              "5": 2736,
+              "6": 311,
+              "7": 0,
+              "8": 78,
+              "9": 11
+            },
+            "scl_resampling": "nearest",
+            "valid_fraction": 1.0,
+            "valid_pixels": 11926
+          },
+          "request_id": "request-8f5d5568f95338c30b724dea34081a3d7671320c7c582e25bd15f7bf39fed427"
+        },
+        "checked_at": "2026-11-29T12:04:27.652508Z"
+      },
+      "rejected_results": [],
+      "product": "mndwi",
+      "grid": {
+        "crs": "EPSG:32634",
+        "transform": [
+          20,
+          0,
+          421940,
+          0,
+          -20,
+          5545880
+        ],
+        "shape": [
+          114,
+          110
+        ],
+        "aoi_bbox": [
+          19.91,
+          50.04,
+          19.94,
+          50.06
+        ]
+      },
+      "qc": {
+        "assessment_id": 7,
+        "request_id": "request-8f5d5568f95338c30b724dea34081a3d7671320c7c582e25bd15f7bf39fed427",
+        "attempt_id": "attempt-dc5e48a51e734f47917925228a4cc930",
+        "assessed_at": "2026-11-29T12:04:19.431010Z",
+        "policy_version": "coverage-range-v1",
+        "policy_json": "{\"minimum_valid_fraction\":0.5,\"outside_nominal_fraction_review\":0.02,\"require_cloud_screening\":true}",
+        "outcome": "review",
+        "reason": "Cloud screening was disabled for this diagnostic product",
+        "metrics_json": "{\"aoi_pixels\":11926,\"area_convention\":\"projected UTM grid area; pixel centers inside AOI\",\"clear_input_fraction\":1.0,\"clear_input_pixels\":11926,\"cloud_screened\":false,\"denominator_or_product_rejected_pixels\":0,\"excluded_scl\":[0,1],\"grid_pixels\":12540,\"mask_policy\":\"nodata_only\",\"maximum\":0.496636301279068,\"mean\":-0.30167847871780396,\"minimum\":-0.6193728446960449,\"outside_nominal_range\":0,\"pixel_area_m2\":400.0,\"product_metrics\":{\"candidate_water_area_m2\":233600.0,\"candidate_water_pixels\":584,\"observed_area_m2\":4770400.0,\"threshold\":0.0},\"raw_valid_fraction\":1.0,\"raw_valid_pixels\":11926,\"reflectance_resampling\":\"average; require >=0.999 valid source fraction\",\"scl_counts_in_aoi\":{\"0\":0,\"1\":0,\"10\":5819,\"11\":0,\"2\":68,\"3\":273,\"4\":2630,\"5\":2736,\"6\":311,\"7\":0,\"8\":78,\"9\":11},\"scl_resampling\":\"nearest\",\"valid_fraction\":1.0,\"valid_pixels\":11926}"
+      }
+    }
+  ],
+  "counts": {
+    "ready": 0,
+    "complete": 1,
+    "blocked": 0,
+    "unresolved": 0,
+    "failed": 0
+  }
+}

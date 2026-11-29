@@ -1,0 +1,158 @@
+{
+  "batch_id": "batch-41a9652608a168b01f2fba1c93ebdce9b392805a3650119992abeac2099e858e",
+  "generated_at": "2026-11-29T12:04:28.369791Z",
+  "members": [
+    {
+      "member_id": "river-clear-date-mndwi",
+      "request_id": "request-953f6b656a20c47e1af4b6112824cc354425f686e7bef4e1b92ccb6b01c52c78",
+      "state": "complete",
+      "reason": "All declared outputs were verified against the producing attempt",
+      "attempts_used": 1,
+      "attempts": [
+        {
+          "attempt_id": "attempt-a956ad1940d449538a1ca28b8c040f39",
+          "status": "succeeded",
+          "stage": "complete",
+          "error_code": null,
+          "error_message": null,
+          "log_path": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/logs/attempt-a956ad1940d449538a1ca28b8c040f39.jsonl"
+        }
+      ],
+      "result": {
+        "attempt_id": "attempt-a956ad1940d449538a1ca28b8c040f39",
+        "paths": {
+          "index": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/outputs/attempt-a956ad1940d449538a1ca28b8c040f39/index.tif",
+          "valid_mask": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/outputs/attempt-a956ad1940d449538a1ca28b8c040f39/valid_mask.tif",
+          "water": "/Users/molczane/Developer/Automated_Workflows/Labs/Lab06/work/demo/outputs/attempt-a956ad1940d449538a1ca28b8c040f39/water.tif"
+        },
+        "receipt": {
+          "attempt_id": "attempt-a956ad1940d449538a1ca28b8c040f39",
+          "contract": "optical-product-v1",
+          "grid": {
+            "aoi_bbox": [
+              19.91,
+              50.04,
+              19.94,
+              50.06
+            ],
+            "crs": "EPSG:32634",
+            "shape": [
+              114,
+              110
+            ],
+            "transform": [
+              20,
+              0,
+              421940,
+              0,
+              -20,
+              5545880
+            ]
+          },
+          "layers": {
+            "index": {
+              "filename": "index.tif",
+              "sha256": "dcd3775cf2d65f0966dd830c31b8817fdb77e26609b2f957871ee536c0d2437e",
+              "size_bytes": 43443
+            },
+            "valid_mask": {
+              "filename": "valid_mask.tif",
+              "sha256": "70ea39e00ca7367cb8ba39dd8b02f902f1361bbb0179c1d7fe5984aabcddeb18",
+              "size_bytes": 1616
+            },
+            "water": {
+              "filename": "water.tif",
+              "sha256": "e851d3163956b1612b669334ee04ee4e5d2852c3a451c4e31d901265ea58d3a5",
+              "size_bytes": 1825
+            }
+          },
+          "metrics": {
+            "aoi_pixels": 11926,
+            "area_convention": "projected UTM grid area; pixel centers inside AOI",
+            "clear_input_fraction": 0.9939627704175751,
+            "clear_input_pixels": 11854,
+            "cloud_screened": true,
+            "denominator_or_product_rejected_pixels": 0,
+            "excluded_scl": [
+              0,
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "grid_pixels": 12540,
+            "mask_policy": "scl",
+            "maximum": 0.465798020362854,
+            "mean": -0.3419964611530304,
+            "minimum": -0.6638950705528259,
+            "outside_nominal_range": 0,
+            "pixel_area_m2": 400.0,
+            "product_metrics": {
+              "candidate_water_area_m2": 181600.0,
+              "candidate_water_pixels": 454,
+              "observed_area_m2": 4741600.0,
+              "threshold": 0.15
+            },
+            "raw_valid_fraction": 1.0,
+            "raw_valid_pixels": 11926,
+            "reflectance_resampling": "average; require >=0.999 valid source fraction",
+            "scl_counts_in_aoi": {
+              "0": 0,
+              "1": 0,
+              "10": 0,
+              "11": 0,
+              "2": 72,
+              "3": 0,
+              "4": 6630,
+              "5": 4663,
+              "6": 561,
+              "7": 0,
+              "8": 0,
+              "9": 0
+            },
+            "scl_resampling": "nearest",
+            "valid_fraction": 0.9939627704175751,
+            "valid_pixels": 11854
+          },
+          "request_id": "request-953f6b656a20c47e1af4b6112824cc354425f686e7bef4e1b92ccb6b01c52c78"
+        },
+        "checked_at": "2026-11-29T12:04:28.369487Z"
+      },
+      "rejected_results": [],
+      "product": "mndwi",
+      "grid": {
+        "crs": "EPSG:32634",
+        "transform": [
+          20,
+          0,
+          421940,
+          0,
+          -20,
+          5545880
+        ],
+        "shape": [
+          114,
+          110
+        ],
+        "aoi_bbox": [
+          19.91,
+          50.04,
+          19.94,
+          50.06
+        ]
+      },
+      "qc": null
+    }
+  ],
+  "counts": {
+    "ready": 0,
+    "complete": 1,
+    "blocked": 0,
+    "unresolved": 0,
+    "failed": 0
+  }
+}

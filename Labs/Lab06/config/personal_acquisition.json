@@ -1,17 +1,18 @@
 {
   "aois": {
-    "my_aoi": [
-      19.91,
-      50.04,
-      19.94,
-      50.06
+    "niepolomice_forest": [
+      20.29,
+      50.01,
+      20.32,
+      50.03
     ]
   },
   "item_ids": [
-    "REPLACE_WITH_AN_ITEM_FROM_SEARCH"
+    "S2C_T34UDA_20250615T095047_L2A",
+    "S2C_T34UDA_20250814T095058_L2A"
   ],
   "bands": [
-    "nir",
+    "nir08",
     "swir16",
     "scl"
   ]
