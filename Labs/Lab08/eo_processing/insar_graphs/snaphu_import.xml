@@ -1,0 +1,37 @@
+<graph id="Katowice-snaphu_import">
+  <version>1.0</version>
+  <node id="Wrapped">
+    <operator>Read</operator>
+    <sources />
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <file>${wrapped}</file>
+    </parameters>
+  </node>
+  <node id="Unwrapped">
+    <operator>Read</operator>
+    <sources />
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <file>${unwrapped}</file>
+    </parameters>
+  </node>
+  <node id="Import">
+    <operator>SnaphuImport</operator>
+    <sources>
+      <sourceProduct refid="Wrapped" />
+      <sourceProduct.1 refid="Unwrapped" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <doNotKeepWrapped>false</doNotKeepWrapped>
+    </parameters>
+  </node>
+  <node id="Save">
+    <operator>Write</operator>
+    <sources>
+      <sourceProduct refid="Import" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <file>${output}</file>
+      <formatName>BEAM-DIMAP</formatName>
+    </parameters>
+  </node>
+</graph>

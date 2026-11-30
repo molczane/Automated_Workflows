@@ -1,0 +1,19 @@
+schema_version: 1
+project:
+  name: Gdynia IW2 two burst interferogram
+aoi:
+  bbox: [18.43, 54.51, 18.60, 54.63]
+pair:
+  reference: '2025-11-03'
+  secondary: '2025-11-09'
+sentinel1:
+  track: 124
+  direction: DESCENDING
+  swath: IW2
+  polarization: VV
+  burst_ids: [124_264944_IW2, 124_264945_IW2]
+processing:
+  window: 5
+  min_valid_fraction: 0.75
+stitch:
+  mode: mask

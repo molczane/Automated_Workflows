@@ -1,0 +1,55 @@
+{
+  "validated_on": "2026-11-15",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "rasterio": "1.5.2",
+  "gdal": "3.12.2",
+  "proj": "9.8.1",
+  "pytest": "9.2.0",
+  "shared_checks_passed": 11,
+  "real_fixtures": {
+    "members": 6,
+    "dates": 3,
+    "aois": 2,
+    "rasters": 30
+  },
+  "default_mndwi": {
+    "completed": 6,
+    "outputs": 18,
+    "second_run_new_attempts": 0,
+    "qc_accepted": 4,
+    "qc_rejected": 2
+  },
+  "migration": "Actual Lab 05 reference catalogue copied and every row of every original table compared exactly; integrity and foreign key checks passed",
+  "live_route": {
+    "search": "Confirmed actual pinned Sentinel-2 Collection 1 item through API",
+    "additional_aoi_bbox": [
+      19.905,
+      50.025,
+      19.925,
+      50.04
+    ],
+    "acquisition_bytes": 3670019,
+    "registered": true,
+    "processed": true,
+    "usable_fraction": 0.9882923565813682
+  },
+  "limitations": [
+    "Windows-specific OS locking not executed in this Linux environment",
+    "Gaia deployment not executed",
+    "Browser rendering not verified: local headless browser launch unavailable; embedded PNG charts were inspected"
+  ],
+  "windows_hotfix_20261116": {
+    "checks_passed": 13,
+    "numpy": "1.26.4",
+    "rasterio": "1.4.4",
+    "native_windows_executed": false,
+    "descriptor_behavior_simulated": true,
+    "failed_attempts_preserved": 7,
+    "new_requests_completed": 7,
+    "repeat_attempts_started": 0,
+    "installer_idempotent": true,
+    "unknown_source_refused": true
+  }
+}

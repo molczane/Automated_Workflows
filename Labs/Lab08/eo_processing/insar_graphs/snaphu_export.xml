@@ -1,0 +1,27 @@
+<graph id="Katowice-snaphu_export">
+  <version>1.0</version>
+  <node id="Read">
+    <operator>Read</operator>
+    <sources />
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <file>${input}</file>
+    </parameters>
+  </node>
+  <node id="Export">
+    <operator>SnaphuExport</operator>
+    <sources>
+      <sourceProduct refid="Read" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <targetFolder>${folder}</targetFolder>
+      <statCostMode>DEFO</statCostMode>
+      <initMethod>MCF</initMethod>
+      <numberOfTileRows>${tileRows}</numberOfTileRows>
+      <numberOfTileCols>${tileCols}</numberOfTileCols>
+      <numberOfProcessors>${threads}</numberOfProcessors>
+      <rowOverlap>${overlap}</rowOverlap>
+      <colOverlap>${overlap}</colOverlap>
+      <tileCostThreshold>500</tileCostThreshold>
+    </parameters>
+  </node>
+</graph>

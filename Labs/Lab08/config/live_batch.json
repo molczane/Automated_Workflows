@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "discovery": {
+    "bbox": [19.91, 50.04, 19.94, 50.06],
+    "lookback_days": 30,
+    "scene_count": 2,
+    "max_items": 100
+  },
+  "processing": {
+    "product": "mndwi",
+    "parameters": {"threshold": 0.0, "epsilon": 0.000001},
+    "preparation": {
+      "resolution_m": 20,
+      "mask_policy": "scl",
+      "excluded_scl": [0, 1, 2, 3, 7, 8, 9, 10, 11],
+      "minimum_input_coverage": 0.999
+    },
+    "max_attempts": 2
+  },
+  "qc": {
+    "minimum_valid_fraction": 0.5,
+    "outside_nominal_fraction_review": 0.02,
+    "require_cloud_screening": true
+  }
+}

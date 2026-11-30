@@ -1,0 +1,473 @@
+{
+  "source": "Executed from delivered real observations with default MNDWI settings",
+  "results": [
+    {
+      "member_id": "S2A_T34UDA_20250604T094637_L2A-river-mndwi",
+      "product": "mndwi",
+      "grid": {
+        "crs": "EPSG:32634",
+        "transform": [
+          20,
+          0,
+          421940,
+          0,
+          -20,
+          5545880
+        ],
+        "shape": [
+          114,
+          110
+        ],
+        "aoi_bbox": [
+          19.91,
+          50.04,
+          19.94,
+          50.06
+        ]
+      },
+      "metrics": {
+        "aoi_pixels": 11926,
+        "area_convention": "projected UTM grid area; pixel centers inside AOI",
+        "clear_input_fraction": 0.4760187824920342,
+        "clear_input_pixels": 5677,
+        "cloud_screened": true,
+        "denominator_or_product_rejected_pixels": 0,
+        "excluded_scl": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "grid_pixels": 12540,
+        "mask_policy": "scl",
+        "maximum": 0.496636301279068,
+        "mean": -0.29763031005859375,
+        "minimum": -0.6193728446960449,
+        "outside_nominal_range": 0,
+        "pixel_area_m2": 400.0,
+        "product_metrics": {
+          "candidate_water_area_m2": 130000.0,
+          "candidate_water_pixels": 325,
+          "observed_area_m2": 2270800.0,
+          "threshold": 0.0
+        },
+        "raw_valid_fraction": 1.0,
+        "raw_valid_pixels": 11926,
+        "reflectance_resampling": "average; require >=0.999 valid source fraction",
+        "scl_counts_in_aoi": {
+          "0": 0,
+          "1": 0,
+          "10": 5819,
+          "11": 0,
+          "2": 68,
+          "3": 273,
+          "4": 2630,
+          "5": 2736,
+          "6": 311,
+          "7": 0,
+          "8": 78,
+          "9": 11
+        },
+        "scl_resampling": "nearest",
+        "valid_fraction": 0.4760187824920342,
+        "valid_pixels": 5677
+      },
+      "qc": "rejected"
+    },
+    {
+      "member_id": "S2A_T34UDA_20250604T094637_L2A-east-mndwi",
+      "product": "mndwi",
+      "grid": {
+        "crs": "EPSG:32634",
+        "transform": [
+          20,
+          0,
+          424080,
+          0,
+          -20,
+          5545840
+        ],
+        "shape": [
+          113,
+          110
+        ],
+        "aoi_bbox": [
+          19.94,
+          50.04,
+          19.97,
+          50.06
+        ]
+      },
+      "metrics": {
+        "aoi_pixels": 11954,
+        "area_convention": "projected UTM grid area; pixel centers inside AOI",
+        "clear_input_fraction": 0.4853605487702861,
+        "clear_input_pixels": 5802,
+        "cloud_screened": true,
+        "denominator_or_product_rejected_pixels": 0,
+        "excluded_scl": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "grid_pixels": 12430,
+        "mask_policy": "scl",
+        "maximum": 0.40915030241012573,
+        "mean": -0.28520849347114563,
+        "minimum": -0.6807871460914612,
+        "outside_nominal_range": 0,
+        "pixel_area_m2": 400.0,
+        "product_metrics": {
+          "candidate_water_area_m2": 87200.0,
+          "candidate_water_pixels": 218,
+          "observed_area_m2": 2320800.0,
+          "threshold": 0.0
+        },
+        "raw_valid_fraction": 1.0,
+        "raw_valid_pixels": 11954,
+        "reflectance_resampling": "average; require >=0.999 valid source fraction",
+        "scl_counts_in_aoi": {
+          "0": 0,
+          "1": 0,
+          "10": 5643,
+          "11": 0,
+          "2": 4,
+          "3": 297,
+          "4": 1948,
+          "5": 3531,
+          "6": 323,
+          "7": 5,
+          "8": 180,
+          "9": 23
+        },
+        "scl_resampling": "nearest",
+        "valid_fraction": 0.4853605487702861,
+        "valid_pixels": 5802
+      },
+      "qc": "rejected"
+    },
+    {
+      "member_id": "S2C_T34UDA_20250605T095638_L2A-river-mndwi",
+      "product": "mndwi",
+      "grid": {
+        "crs": "EPSG:32634",
+        "transform": [
+          20,
+          0,
+          421940,
+          0,
+          -20,
+          5545880
+        ],
+        "shape": [
+          114,
+          110
+        ],
+        "aoi_bbox": [
+          19.91,
+          50.04,
+          19.94,
+          50.06
+        ]
+      },
+      "metrics": {
+        "aoi_pixels": 11926,
+        "area_convention": "projected UTM grid area; pixel centers inside AOI",
+        "clear_input_fraction": 0.9939627704175751,
+        "clear_input_pixels": 11854,
+        "cloud_screened": true,
+        "denominator_or_product_rejected_pixels": 0,
+        "excluded_scl": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "grid_pixels": 12540,
+        "mask_policy": "scl",
+        "maximum": 0.4657980501651764,
+        "mean": -0.3419964611530304,
+        "minimum": -0.6638950705528259,
+        "outside_nominal_range": 0,
+        "pixel_area_m2": 400.0,
+        "product_metrics": {
+          "candidate_water_area_m2": 231200.0,
+          "candidate_water_pixels": 578,
+          "observed_area_m2": 4741600.0,
+          "threshold": 0.0
+        },
+        "raw_valid_fraction": 1.0,
+        "raw_valid_pixels": 11926,
+        "reflectance_resampling": "average; require >=0.999 valid source fraction",
+        "scl_counts_in_aoi": {
+          "0": 0,
+          "1": 0,
+          "10": 0,
+          "11": 0,
+          "2": 72,
+          "3": 0,
+          "4": 6630,
+          "5": 4663,
+          "6": 561,
+          "7": 0,
+          "8": 0,
+          "9": 0
+        },
+        "scl_resampling": "nearest",
+        "valid_fraction": 0.9939627704175751,
+        "valid_pixels": 11854
+      },
+      "qc": "accepted"
+    },
+    {
+      "member_id": "S2C_T34UDA_20250605T095638_L2A-east-mndwi",
+      "product": "mndwi",
+      "grid": {
+        "crs": "EPSG:32634",
+        "transform": [
+          20,
+          0,
+          424080,
+          0,
+          -20,
+          5545840
+        ],
+        "shape": [
+          113,
+          110
+        ],
+        "aoi_bbox": [
+          19.94,
+          50.04,
+          19.97,
+          50.06
+        ]
+      },
+      "metrics": {
+        "aoi_pixels": 11954,
+        "area_convention": "projected UTM grid area; pixel centers inside AOI",
+        "clear_input_fraction": 0.9915509452902794,
+        "clear_input_pixels": 11853,
+        "cloud_screened": true,
+        "denominator_or_product_rejected_pixels": 0,
+        "excluded_scl": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "grid_pixels": 12430,
+        "mask_policy": "scl",
+        "maximum": 0.44928598403930664,
+        "mean": -0.3064683973789215,
+        "minimum": -0.6804159283638,
+        "outside_nominal_range": 0,
+        "pixel_area_m2": 400.0,
+        "product_metrics": {
+          "candidate_water_area_m2": 233600.0,
+          "candidate_water_pixels": 584,
+          "observed_area_m2": 4741200.0,
+          "threshold": 0.0
+        },
+        "raw_valid_fraction": 1.0,
+        "raw_valid_pixels": 11954,
+        "reflectance_resampling": "average; require >=0.999 valid source fraction",
+        "scl_counts_in_aoi": {
+          "0": 0,
+          "1": 0,
+          "10": 0,
+          "11": 0,
+          "2": 101,
+          "3": 0,
+          "4": 4198,
+          "5": 7081,
+          "6": 574,
+          "7": 0,
+          "8": 0,
+          "9": 0
+        },
+        "scl_resampling": "nearest",
+        "valid_fraction": 0.9915509452902794,
+        "valid_pixels": 11853
+      },
+      "qc": "accepted"
+    },
+    {
+      "member_id": "S2B_T34UDA_20250610T095316_L2A-river-mndwi",
+      "product": "mndwi",
+      "grid": {
+        "crs": "EPSG:32634",
+        "transform": [
+          20,
+          0,
+          421940,
+          0,
+          -20,
+          5545880
+        ],
+        "shape": [
+          114,
+          110
+        ],
+        "aoi_bbox": [
+          19.91,
+          50.04,
+          19.94,
+          50.06
+        ]
+      },
+      "metrics": {
+        "aoi_pixels": 11926,
+        "area_convention": "projected UTM grid area; pixel centers inside AOI",
+        "clear_input_fraction": 0.9919503605567668,
+        "clear_input_pixels": 11830,
+        "cloud_screened": true,
+        "denominator_or_product_rejected_pixels": 0,
+        "excluded_scl": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "grid_pixels": 12540,
+        "mask_policy": "scl",
+        "maximum": 0.6182149052619934,
+        "mean": -0.3061111569404602,
+        "minimum": -0.6240190863609314,
+        "outside_nominal_range": 0,
+        "pixel_area_m2": 400.0,
+        "product_metrics": {
+          "candidate_water_area_m2": 245600.0,
+          "candidate_water_pixels": 614,
+          "observed_area_m2": 4732000.0,
+          "threshold": 0.0
+        },
+        "raw_valid_fraction": 1.0,
+        "raw_valid_pixels": 11926,
+        "reflectance_resampling": "average; require >=0.999 valid source fraction",
+        "scl_counts_in_aoi": {
+          "0": 0,
+          "1": 0,
+          "10": 0,
+          "11": 0,
+          "2": 96,
+          "3": 0,
+          "4": 6355,
+          "5": 4889,
+          "6": 586,
+          "7": 0,
+          "8": 0,
+          "9": 0
+        },
+        "scl_resampling": "nearest",
+        "valid_fraction": 0.9919503605567668,
+        "valid_pixels": 11830
+      },
+      "qc": "accepted"
+    },
+    {
+      "member_id": "S2B_T34UDA_20250610T095316_L2A-east-mndwi",
+      "product": "mndwi",
+      "grid": {
+        "crs": "EPSG:32634",
+        "transform": [
+          20,
+          0,
+          424080,
+          0,
+          -20,
+          5545840
+        ],
+        "shape": [
+          113,
+          110
+        ],
+        "aoi_bbox": [
+          19.94,
+          50.04,
+          19.97,
+          50.06
+        ]
+      },
+      "metrics": {
+        "aoi_pixels": 11954,
+        "area_convention": "projected UTM grid area; pixel centers inside AOI",
+        "clear_input_fraction": 0.9905470972059561,
+        "clear_input_pixels": 11841,
+        "cloud_screened": true,
+        "denominator_or_product_rejected_pixels": 0,
+        "excluded_scl": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "grid_pixels": 12430,
+        "mask_policy": "scl",
+        "maximum": 0.6469660997390747,
+        "mean": -0.2591337263584137,
+        "minimum": -0.6416237950325012,
+        "outside_nominal_range": 0,
+        "pixel_area_m2": 400.0,
+        "product_metrics": {
+          "candidate_water_area_m2": 260400.0,
+          "candidate_water_pixels": 651,
+          "observed_area_m2": 4736400.0,
+          "threshold": 0.0
+        },
+        "raw_valid_fraction": 1.0,
+        "raw_valid_pixels": 11954,
+        "reflectance_resampling": "average; require >=0.999 valid source fraction",
+        "scl_counts_in_aoi": {
+          "0": 0,
+          "1": 0,
+          "10": 0,
+          "11": 0,
+          "2": 113,
+          "3": 0,
+          "4": 3727,
+          "5": 7508,
+          "6": 606,
+          "7": 0,
+          "8": 0,
+          "9": 0
+        },
+        "scl_resampling": "nearest",
+        "valid_fraction": 0.9905470972059561,
+        "valid_pixels": 11841
+      },
+      "qc": "accepted"
+    }
+  ]
+}

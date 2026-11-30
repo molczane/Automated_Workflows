@@ -1,0 +1,2 @@
+include interferogram_pipeline.py
+recursive-include examples *.yaml

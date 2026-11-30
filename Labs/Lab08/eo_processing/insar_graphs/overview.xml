@@ -1,0 +1,188 @@
+<graph id="Katowice-overview">
+  <version>1.0</version>
+  <node id="Reference">
+    <operator>Read</operator>
+    <sources />
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <file>${reference}</file>
+    </parameters>
+  </node>
+  <node id="Secondary">
+    <operator>Read</operator>
+    <sources />
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <file>${secondary}</file>
+    </parameters>
+  </node>
+  <node id="Split-ref">
+    <operator>TOPSAR-Split</operator>
+    <sources>
+      <sourceProduct refid="Reference" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <subswath>IW2</subswath>
+      <selectedPolarisations>VV</selectedPolarisations>
+      <firstBurstIndex>6</firstBurstIndex>
+      <lastBurstIndex>7</lastBurstIndex>
+    </parameters>
+  </node>
+  <node id="Split-sec">
+    <operator>TOPSAR-Split</operator>
+    <sources>
+      <sourceProduct refid="Secondary" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <subswath>IW2</subswath>
+      <selectedPolarisations>VV</selectedPolarisations>
+      <firstBurstIndex>6</firstBurstIndex>
+      <lastBurstIndex>7</lastBurstIndex>
+    </parameters>
+  </node>
+  <node id="Orbit-ref">
+    <operator>Apply-Orbit-File</operator>
+    <sources>
+      <sourceProduct refid="Split-ref" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <orbitType>Sentinel Precise (Auto Download)</orbitType>
+      <polyDegree>3</polyDegree>
+      <continueOnFail>false</continueOnFail>
+    </parameters>
+  </node>
+  <node id="Orbit-sec">
+    <operator>Apply-Orbit-File</operator>
+    <sources>
+      <sourceProduct refid="Split-sec" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <orbitType>Sentinel Precise (Auto Download)</orbitType>
+      <polyDegree>3</polyDegree>
+      <continueOnFail>false</continueOnFail>
+    </parameters>
+  </node>
+  <node id="Align">
+    <operator>Back-Geocoding</operator>
+    <sources>
+      <sourceProduct refid="Orbit-ref" />
+      <sourceProduct.1 refid="Orbit-sec" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <demName>${dem}</demName>
+      <demResamplingMethod>BILINEAR_INTERPOLATION</demResamplingMethod>
+      <resamplingType>BILINEAR_INTERPOLATION</resamplingType>
+      <outputDerampDemodPhase>true</outputDerampDemodPhase>
+      <maskOutAreaWithoutElevation>true</maskOutAreaWithoutElevation>
+    </parameters>
+  </node>
+  <node id="ESD">
+    <operator>Enhanced-Spectral-Diversity</operator>
+    <sources>
+      <sourceProduct refid="Align" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <doNotWriteTargetBands>false</doNotWriteTargetBands>
+    </parameters>
+  </node>
+  <node id="Pair-phase">
+    <operator>Interferogram</operator>
+    <sources>
+      <sourceProduct refid="ESD" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <subtractFlatEarthPhase>true</subtractFlatEarthPhase>
+      <srpPolynomialDegree>5</srpPolynomialDegree>
+      <srpNumberPoints>501</srpNumberPoints>
+      <orbitDegree>3</orbitDegree>
+      <includeCoherence>true</includeCoherence>
+      <squarePixel>false</squarePixel>
+      <cohWinAz>${cohAz}</cohWinAz>
+      <cohWinRg>${cohRg}</cohWinRg>
+      <subtractTopographicPhase>true</subtractTopographicPhase>
+      <demName>${dem}</demName>
+      <tileExtensionPercent>100</tileExtensionPercent>
+    </parameters>
+  </node>
+  <node id="Deburst">
+    <operator>TOPSAR-Deburst</operator>
+    <sources>
+      <sourceProduct refid="Pair-phase" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <selectedPolarisations>VV</selectedPolarisations>
+    </parameters>
+  </node>
+  <node id="Goldstein">
+    <operator>GoldsteinPhaseFiltering</operator>
+    <sources>
+      <sourceProduct refid="Deburst" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <alpha>${alpha}</alpha>
+      <FFTSizeString>64</FFTSizeString>
+      <windowSizeString>3</windowSizeString>
+      <useCoherenceMask>false</useCoherenceMask>
+    </parameters>
+  </node>
+  <node id="Clip">
+    <operator>Subset</operator>
+    <sources>
+      <sourceProduct refid="Goldstein" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <region>${region}</region>
+      <copyMetadata>true</copyMetadata>
+    </parameters>
+  </node>
+  <node id="Save">
+    <operator>Write</operator>
+    <sources>
+      <sourceProduct refid="Clip" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <file>${output}</file>
+      <formatName>BEAM-DIMAP</formatName>
+    </parameters>
+  </node>
+  <applicationData id="Presentation">
+    <Description />
+    <node id="Reference">
+      <displayPosition x="25" y="30" />
+    </node>
+    <node id="Secondary">
+      <displayPosition x="25" y="145" />
+    </node>
+    <node id="Split-ref">
+      <displayPosition x="180" y="30" />
+    </node>
+    <node id="Split-sec">
+      <displayPosition x="180" y="145" />
+    </node>
+    <node id="Orbit-ref">
+      <displayPosition x="355" y="30" />
+    </node>
+    <node id="Orbit-sec">
+      <displayPosition x="355" y="145" />
+    </node>
+    <node id="Align">
+      <displayPosition x="540" y="90" />
+    </node>
+    <node id="ESD">
+      <displayPosition x="700" y="90" />
+    </node>
+    <node id="Pair-phase">
+      <displayPosition x="850" y="90" />
+    </node>
+    <node id="Deburst">
+      <displayPosition x="850" y="190" />
+    </node>
+    <node id="Goldstein">
+      <displayPosition x="670" y="190" />
+    </node>
+    <node id="Clip">
+      <displayPosition x="505" y="190" />
+    </node>
+    <node id="Save">
+      <displayPosition x="375" y="190" />
+    </node>
+  </applicationData>
+</graph>

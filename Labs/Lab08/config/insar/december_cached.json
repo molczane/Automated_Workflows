@@ -1,0 +1,48 @@
+{
+  "workflow": "insar-pair",
+  "backend": "bursts",
+  "pair": {
+    "reference": "2019-12-08",
+    "secondary": "2019-12-20"
+  },
+  "inventory": "katowice_inventory.json",
+  "aoi_bbox": [
+    18.44,
+    49.995,
+    18.8,
+    50.19
+  ],
+  "qc": {
+    "minimum_coherence": 0.35,
+    "minimum_valid_fraction": 0.15,
+    "reference_bbox": [
+      18.45,
+      50.113,
+      18.485,
+      50.14
+    ],
+    "transect": [
+      [
+        18.5,
+        50.068
+      ],
+      [
+        18.66,
+        50.046
+      ]
+    ]
+  },
+  "bursts": {
+    "python": "python",
+    "window": 5,
+    "minimum_window_fraction": 0.75,
+    "effective_looks": 9.0,
+    "workers": 1,
+    "threads": 2,
+    "posting_m": [
+      10,
+      5
+    ],
+    "slc_root": "../../data/katowice/gslcs"
+  }
+}

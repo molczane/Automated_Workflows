@@ -1,0 +1,7 @@
+# The processing fingerprint uses exact source bytes on every platform.
+* text=auto eol=lf
+*.tif binary
+*.tiff binary
+*.png binary
+*.jpg binary
+*.jpeg binary

@@ -1,0 +1,33 @@
+<graph id="Katowice-terrain">
+  <version>1.0</version>
+  <node id="Read">
+    <operator>Read</operator>
+    <sources />
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <file>${input}</file>
+    </parameters>
+  </node>
+  <node id="Terrain-correction">
+    <operator>Terrain-Correction</operator>
+    <sources>
+      <sourceProduct refid="Read" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <demName>${dem}</demName>
+      <imgResamplingMethod>NEAREST_NEIGHBOUR</imgResamplingMethod>
+      <pixelSpacingInMeter>${spacing}</pixelSpacingInMeter>
+      <mapProjection>WGS84(DD)</mapProjection>
+      <sourceBands>${bands}</sourceBands>
+    </parameters>
+  </node>
+  <node id="Save">
+    <operator>Write</operator>
+    <sources>
+      <sourceProduct refid="Terrain-correction" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <file>${output}</file>
+      <formatName>GeoTIFF</formatName>
+    </parameters>
+  </node>
+</graph>

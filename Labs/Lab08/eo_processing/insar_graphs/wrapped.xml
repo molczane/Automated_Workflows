@@ -1,0 +1,78 @@
+<graph id="Katowice-wrapped">
+  <version>1.0</version>
+  <node id="Reference">
+    <operator>Read</operator>
+    <sources />
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <file>${reference}</file>
+    </parameters>
+  </node>
+  <node id="Secondary">
+    <operator>Read</operator>
+    <sources />
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <file>${secondary}</file>
+    </parameters>
+  </node>
+  <node id="Align">
+    <operator>Back-Geocoding</operator>
+    <sources>
+      <sourceProduct refid="Reference" />
+      <sourceProduct.1 refid="Secondary" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <demName>${dem}</demName>
+      <demResamplingMethod>BILINEAR_INTERPOLATION</demResamplingMethod>
+      <resamplingType>BILINEAR_INTERPOLATION</resamplingType>
+      <outputDerampDemodPhase>true</outputDerampDemodPhase>
+      <maskOutAreaWithoutElevation>true</maskOutAreaWithoutElevation>
+    </parameters>
+  </node>
+  <node id="ESD">
+    <operator>Enhanced-Spectral-Diversity</operator>
+    <sources>
+      <sourceProduct refid="Align" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <doNotWriteTargetBands>false</doNotWriteTargetBands>
+    </parameters>
+  </node>
+  <node id="Pair-phase">
+    <operator>Interferogram</operator>
+    <sources>
+      <sourceProduct refid="ESD" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <subtractFlatEarthPhase>true</subtractFlatEarthPhase>
+      <srpPolynomialDegree>5</srpPolynomialDegree>
+      <srpNumberPoints>501</srpNumberPoints>
+      <orbitDegree>3</orbitDegree>
+      <includeCoherence>true</includeCoherence>
+      <squarePixel>false</squarePixel>
+      <cohWinAz>${cohAz}</cohWinAz>
+      <cohWinRg>${cohRg}</cohWinRg>
+      <subtractTopographicPhase>true</subtractTopographicPhase>
+      <demName>${dem}</demName>
+      <tileExtensionPercent>100</tileExtensionPercent>
+    </parameters>
+  </node>
+  <node id="Deburst">
+    <operator>TOPSAR-Deburst</operator>
+    <sources>
+      <sourceProduct refid="Pair-phase" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <selectedPolarisations>VV</selectedPolarisations>
+    </parameters>
+  </node>
+  <node id="Save">
+    <operator>Write</operator>
+    <sources>
+      <sourceProduct refid="Deburst" />
+    </sources>
+    <parameters class="com.bc.ceres.binding.dom.XppDomElement">
+      <file>${output}</file>
+      <formatName>BEAM-DIMAP</formatName>
+    </parameters>
+  </node>
+</graph>

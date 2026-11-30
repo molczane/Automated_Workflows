@@ -1,0 +1,68 @@
+[
+  {
+    "date": "2019-12-08",
+    "parent": "S1B_IW_SLC__1SDV_20191208T163422_20191208T163449_019276_024651_E2F6",
+    "burst_id": "175_374034_IW2",
+    "asf_index": 5,
+    "snap_index": 6,
+    "granule": "S1_374034_IW2_20191208T163436_VV_E2F6-BURST",
+    "concept": "G3040234894-ASF",
+    "orbit": 19276,
+    "url": "https://sentinel1-burst.asf.alaska.edu/S1B_IW_SLC__1SDV_20191208T163422_20191208T163449_019276_024651_E2F6/IW2/VV/5.tiff"
+  },
+  {
+    "date": "2019-12-08",
+    "parent": "S1B_IW_SLC__1SDV_20191208T163422_20191208T163449_019276_024651_E2F6",
+    "burst_id": "175_374035_IW2",
+    "asf_index": 6,
+    "snap_index": 7,
+    "granule": "S1_374035_IW2_20191208T163438_VV_E2F6-BURST",
+    "concept": "G3040234909-ASF",
+    "orbit": 19276,
+    "url": "https://sentinel1-burst.asf.alaska.edu/S1B_IW_SLC__1SDV_20191208T163422_20191208T163449_019276_024651_E2F6/IW2/VV/6.tiff"
+  },
+  {
+    "date": "2019-12-20",
+    "parent": "S1B_IW_SLC__1SDV_20191220T163421_20191220T163448_019451_024BE6_79C7",
+    "burst_id": "175_374034_IW2",
+    "asf_index": 5,
+    "snap_index": 6,
+    "granule": "S1_374034_IW2_20191220T163435_VV_79C7-BURST",
+    "concept": "G3039465527-ASF",
+    "orbit": 19451,
+    "url": "https://sentinel1-burst.asf.alaska.edu/S1B_IW_SLC__1SDV_20191220T163421_20191220T163448_019451_024BE6_79C7/IW2/VV/5.tiff"
+  },
+  {
+    "date": "2019-12-20",
+    "parent": "S1B_IW_SLC__1SDV_20191220T163421_20191220T163448_019451_024BE6_79C7",
+    "burst_id": "175_374035_IW2",
+    "asf_index": 6,
+    "snap_index": 7,
+    "granule": "S1_374035_IW2_20191220T163438_VV_79C7-BURST",
+    "concept": "G3039465532-ASF",
+    "orbit": 19451,
+    "url": "https://sentinel1-burst.asf.alaska.edu/S1B_IW_SLC__1SDV_20191220T163421_20191220T163448_019451_024BE6_79C7/IW2/VV/6.tiff"
+  },
+  {
+    "date": "2020-01-01",
+    "parent": "S1B_IW_SLC__1SDV_20200101T163421_20200101T163448_019626_02517E_73AC",
+    "burst_id": "175_374034_IW2",
+    "asf_index": 5,
+    "snap_index": 6,
+    "granule": "S1_374034_IW2_20200101T163434_VV_73AC-BURST",
+    "concept": "G3038714083-ASF",
+    "orbit": 19626,
+    "url": "https://sentinel1-burst.asf.alaska.edu/S1B_IW_SLC__1SDV_20200101T163421_20200101T163448_019626_02517E_73AC/IW2/VV/5.tiff"
+  },
+  {
+    "date": "2020-01-01",
+    "parent": "S1B_IW_SLC__1SDV_20200101T163421_20200101T163448_019626_02517E_73AC",
+    "burst_id": "175_374035_IW2",
+    "asf_index": 6,
+    "snap_index": 7,
+    "granule": "S1_374035_IW2_20200101T163437_VV_73AC-BURST",
+    "concept": "G3038713972-ASF",
+    "orbit": 19626,
+    "url": "https://sentinel1-burst.asf.alaska.edu/S1B_IW_SLC__1SDV_20200101T163421_20200101T163448_019626_02517E_73AC/IW2/VV/6.tiff"
+  }
+]

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "interferogram-baseline"
+version = "0.1.0"
+description = "Form a single Sentinel-1 interferogram from stitched geocoded bursts"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["affine>=2.4", "numpy>=1.24", "scipy>=1.10", "rasterio>=1.3", "h5py>=3.8", "PyYAML>=6"]
+
+[project.optional-dependencies]
+catalog = ["asf_search>=14.1,<15"]
+
+[project.scripts]
+interferogram-baseline = "interferogram_baseline.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["interferogram_baseline*"]

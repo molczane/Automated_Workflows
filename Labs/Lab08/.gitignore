@@ -1,0 +1,32 @@
+# Generated jobs, imagery, reports, and local catalogue files.
+/work/
+/dist/
+/build/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.lab05.lock
+
+# Local Python, notebook, and environment files.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.netrc
+_netrc
+.DS_Store
+Thumbs.db
+
+/data/katowice/
+/eo_processing/data/katowice
+/VALIDATION.md
+/README.md
