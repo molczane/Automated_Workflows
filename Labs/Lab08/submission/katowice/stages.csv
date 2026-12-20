@@ -1,0 +1,13 @@
+attempt_id,secondary_day,stage,acquisition,state,seconds,reused_gslcs
+attempt-7aa1864a9de940f3aecd3e4c7182ffe7,2019-12-20,split_orbit,2019-12-08,ran,12.141,
+attempt-7aa1864a9de940f3aecd3e4c7182ffe7,2019-12-20,split_orbit,2019-12-20,ran,11.282,
+attempt-7aa1864a9de940f3aecd3e4c7182ffe7,2019-12-20,wrapped,,ran,251.225,
+attempt-7aa1864a9de940f3aecd3e4c7182ffe7,2019-12-20,filter_subset,,ran,9.479,
+attempt-7aa1864a9de940f3aecd3e4c7182ffe7,2019-12-20,snaphu,,ran,153.517,
+attempt-7aa1864a9de940f3aecd3e4c7182ffe7,2019-12-20,import_and_terrain_correction,,ran,16.106,
+attempt-2ad7c98f88f24f1c895502f9f0adf68f,2020-01-01,split_orbit,2019-12-20,reused,0.119,
+attempt-2ad7c98f88f24f1c895502f9f0adf68f,2020-01-01,split_orbit,2020-01-01,ran,9.759,
+attempt-2ad7c98f88f24f1c895502f9f0adf68f,2020-01-01,wrapped,,ran,253.288,
+attempt-2ad7c98f88f24f1c895502f9f0adf68f,2020-01-01,filter_subset,,ran,9.352,
+attempt-2ad7c98f88f24f1c895502f9f0adf68f,2020-01-01,snaphu,,ran,161.903,
+attempt-2ad7c98f88f24f1c895502f9f0adf68f,2020-01-01,import_and_terrain_correction,,ran,15.546,
