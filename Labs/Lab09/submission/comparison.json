@@ -1,0 +1,57 @@
+{
+  "agreement": true,
+  "attempt_ids": [
+    "attempt-7cde0017cfc249b88713ba4a9d8e10a0",
+    "attempt-cfbb507c1c6d4fe6bc32691201bfc7c4"
+  ],
+  "grid": {
+    "shape": [
+      114,
+      110
+    ],
+    "crs": "EPSG:32634",
+    "affine": [
+      20.0,
+      0.0,
+      421940.0,
+      0.0,
+      -20.0,
+      5545880.0
+    ]
+  },
+  "valid_pixels": [
+    11830,
+    11830
+  ],
+  "candidate_water_pixels": [
+    586,
+    586
+  ],
+  "qc_outcomes": [
+    "accepted",
+    "accepted"
+  ],
+  "layers": {
+    "index": {
+      "nodata_differences": 0,
+      "common_finite_pixels": 11830,
+      "absolute_tolerance": 1e-06,
+      "maximum_absolute_difference": 5.960464477539063e-08,
+      "pixels_over_tolerance": 0
+    },
+    "valid_mask": {
+      "nodata_differences": 0,
+      "common_finite_pixels": 11926,
+      "absolute_tolerance": 0.0,
+      "maximum_absolute_difference": 0.0,
+      "pixels_over_tolerance": 0
+    },
+    "water": {
+      "nodata_differences": 0,
+      "common_finite_pixels": 11830,
+      "absolute_tolerance": 0.0,
+      "maximum_absolute_difference": 0.0,
+      "pixels_over_tolerance": 0
+    }
+  }
+}

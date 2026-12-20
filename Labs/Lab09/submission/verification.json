@@ -1,0 +1,43 @@
+{
+  "moved_container": {
+    "attempt_id": "attempt-cfbb507c1c6d4fe6bc32691201bfc7c4",
+    "root_from_manifest": "..",
+    "database_from_root": "container.sqlite",
+    "log_sha256": "572264a3e394b9a3545db76f8484ab34df42995d4f9d4ef7c50940227812f237"
+  },
+  "integrity": "Both catalogues OK, no foreign key violations",
+  "native_sql": [
+    {
+      "attempt_id": "attempt-7cde0017cfc249b88713ba4a9d8e10a0",
+      "threshold": 0.0,
+      "status": "succeeded",
+      "qc": "accepted"
+    },
+    {
+      "attempt_id": "attempt-32b0ad6d4e594b7f9af423023a62e363",
+      "threshold": 0.15,
+      "status": "succeeded",
+      "qc": "accepted"
+    }
+  ],
+  "native_results": [
+    {
+      "attempt_id": "attempt-7cde0017cfc249b88713ba4a9d8e10a0",
+      "threshold": 0.0,
+      "qc": "accepted",
+      "usable_pixels": 11830,
+      "candidate_pixels": 586,
+      "area_m2": 234400.0
+    },
+    {
+      "attempt_id": "attempt-32b0ad6d4e594b7f9af423023a62e363",
+      "threshold": 0.15,
+      "qc": "accepted",
+      "usable_pixels": 11830,
+      "candidate_pixels": 463,
+      "area_m2": 185200.0
+    }
+  ],
+  "index_and_valid_mask_identical": true,
+  "pixels_excluded_by_higher_threshold": 123
+}

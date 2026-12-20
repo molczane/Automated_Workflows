@@ -1,0 +1,56 @@
+{
+  "container_image": "sha256:9e18089a250178928ba6d81ce9a39aad0a2093762da0320a8cc87c089a022ce8",
+  "reports_local_links_checked": {
+    "native/report": 4,
+    "container/report": 4,
+    "container/report_moved": 4,
+    "threshold/report": 4,
+    "work/personal/batch_portable": 8,
+    "work/personal/cutoff045_batch_portable": 4
+  },
+  "forest_handoff": {
+    "zip_sha256": "256900a0d7de69d44469308c3d70e879eb14f3d1d23fe53ed9ce9a879806bec4",
+    "test": "Extracted copy mounted read-only under /forest in offline Linux amd64 container",
+    "integrity": {
+      "integrity": "ok",
+      "foreign_key_violations": []
+    },
+    "subset_checksums_verified": 6,
+    "plugin_sha256": "65f6130d267c7823680b12e3c0d7e96b8725b9566cf9f791fe5d999da157f155",
+    "results": [
+      {
+        "member": "niepolomice_forest_20250615_ndmi",
+        "attempt": "attempt-d40ca9f144b94f679eb5cbac467d146a",
+        "qc": "accepted",
+        "layers": [
+          "index",
+          "low_ndmi",
+          "valid_mask"
+        ],
+        "state": "complete"
+      },
+      {
+        "member": "niepolomice_forest_20250814_ndmi",
+        "attempt": "attempt-36678c7152ea437fb8a0fd6cc4feab3e",
+        "qc": "accepted",
+        "layers": [
+          "index",
+          "low_ndmi",
+          "valid_mask"
+        ],
+        "state": "complete"
+      },
+      {
+        "member": "niepolomice_forest_20250814_ndmi_cutoff045",
+        "attempt": "attempt-707dfaa9e0354ff088df70d4a46ec2f3",
+        "qc": "accepted",
+        "layers": [
+          "index",
+          "low_ndmi",
+          "valid_mask"
+        ],
+        "state": "complete"
+      }
+    ]
+  }
+}
