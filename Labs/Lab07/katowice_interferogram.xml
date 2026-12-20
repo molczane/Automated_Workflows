@@ -1,0 +1,88 @@
+<graph id="KatowiceInterferogram">
+    <version>1.0</version>
+    <node id="ReadReference">
+        <operator>Read</operator>
+        <sources/>
+        <parameters><file>${reference}</file></parameters>
+    </node>
+    <node id="ReadSecondary">
+        <operator>Read</operator>
+        <sources/>
+        <parameters><file>${secondary}</file></parameters>
+    </node>
+    <node id="SplitReference">
+        <operator>TOPSAR-Split</operator>
+        <sources><sourceProduct refid="ReadReference"/></sources>
+        <parameters>
+            <subswath>IW2</subswath>
+            <selectedPolarisations>VV</selectedPolarisations>
+            <firstBurstIndex>6</firstBurstIndex>
+            <lastBurstIndex>7</lastBurstIndex>
+        </parameters>
+    </node>
+    <node id="SplitSecondary">
+        <operator>TOPSAR-Split</operator>
+        <sources><sourceProduct refid="ReadSecondary"/></sources>
+        <parameters>
+            <subswath>IW2</subswath>
+            <selectedPolarisations>VV</selectedPolarisations>
+            <firstBurstIndex>6</firstBurstIndex>
+            <lastBurstIndex>7</lastBurstIndex>
+        </parameters>
+    </node>
+    <node id="OrbitReference">
+        <operator>Apply-Orbit-File</operator>
+        <sources><sourceProduct refid="SplitReference"/></sources>
+        <parameters>
+            <orbitType>Sentinel Precise (Auto Download)</orbitType>
+            <continueOnFail>false</continueOnFail>
+        </parameters>
+    </node>
+    <node id="OrbitSecondary">
+        <operator>Apply-Orbit-File</operator>
+        <sources><sourceProduct refid="SplitSecondary"/></sources>
+        <parameters>
+            <orbitType>Sentinel Precise (Auto Download)</orbitType>
+            <continueOnFail>false</continueOnFail>
+        </parameters>
+    </node>
+    <node id="Coregister">
+        <operator>Back-Geocoding</operator>
+        <sources>
+            <sourceProduct refid="OrbitReference"/>
+            <sourceProduct.1 refid="OrbitSecondary"/>
+        </sources>
+        <parameters><demName>SRTM 1Sec HGT</demName></parameters>
+    </node>
+    <node id="RefineCoregistration">
+        <operator>Enhanced-Spectral-Diversity</operator>
+        <sources><sourceProduct refid="Coregister"/></sources>
+        <parameters><doNotWriteTargetBands>false</doNotWriteTargetBands></parameters>
+    </node>
+    <node id="Interferogram">
+        <operator>Interferogram</operator>
+        <sources><sourceProduct refid="RefineCoregistration"/></sources>
+        <parameters>
+            <subtractFlatEarthPhase>true</subtractFlatEarthPhase>
+            <subtractTopographicPhase>true</subtractTopographicPhase>
+            <demName>SRTM 1Sec HGT</demName>
+            <includeCoherence>true</includeCoherence>
+            <squarePixel>false</squarePixel>
+            <cohWinRg>10</cohWinRg>
+            <cohWinAz>3</cohWinAz>
+        </parameters>
+    </node>
+    <node id="Deburst">
+        <operator>TOPSAR-Deburst</operator>
+        <sources><sourceProduct refid="Interferogram"/></sources>
+        <parameters/>
+    </node>
+    <node id="WriteInterferogram">
+        <operator>Write</operator>
+        <sources><sourceProduct refid="Deburst"/></sources>
+        <parameters>
+            <file>${output}</file>
+            <formatName>BEAM-DIMAP</formatName>
+        </parameters>
+    </node>
+</graph>
