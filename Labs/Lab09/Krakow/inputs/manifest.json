@@ -1,0 +1,206 @@
+{
+  "schema_version": 2,
+  "endpoint": "https://earth-search.aws.element84.com/v1",
+  "collection": "sentinel-2-c1-l2a",
+  "downloaded_at": "2026-12-03T18:32:13.451241Z",
+  "source": "Actual bounded HTTPS range reads; native raw data and calibration preserved",
+  "complete": true,
+  "members": [
+    {
+      "member_id": "S2C_T34UDA_20250615T095047_L2A-krakow",
+      "item_file": "S2C_T34UDA_20250615T095047_L2A.json",
+      "aoi_name": "krakow",
+      "bands": {
+        "green": {
+          "file": "S2C_T34UDA_20250615T095047_L2A-krakow-green.tif",
+          "plan": {
+            "asset_key": "green",
+            "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2C_T34UDA_20250615T095047_L2A/B03.tif",
+            "crs": "EPSG:32634",
+            "source_shape": [
+              10980,
+              10980
+            ],
+            "source_transform": [
+              10.0,
+              0.0,
+              399960.0,
+              0.0,
+              -10.0,
+              5600040.0
+            ],
+            "window": [
+              2197,
+              5415,
+              221,
+              229
+            ],
+            "shape": [
+              229,
+              221
+            ],
+            "transform": [
+              10.0,
+              0.0,
+              421930.0,
+              0.0,
+              -10.0,
+              5545890.0
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "scale": 0.0001,
+            "offset": -0.1,
+            "aoi_bbox": [
+              19.91,
+              50.04,
+              19.94,
+              50.06
+            ],
+            "recipe": "native-context-v1",
+            "calibration_basis": "Collection 1 STAC raster:bands; applied only in processing"
+          },
+          "sha256": "39377a38d6ebb30290c5671fdf2c224ba5d8bb9a5b74b378746ad6f7283617c0",
+          "size_bytes": 78356
+        },
+        "swir16": {
+          "file": "S2C_T34UDA_20250615T095047_L2A-krakow-swir16.tif",
+          "plan": {
+            "asset_key": "swir16",
+            "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2C_T34UDA_20250615T095047_L2A/B11.tif",
+            "crs": "EPSG:32634",
+            "source_shape": [
+              5490,
+              5490
+            ],
+            "source_transform": [
+              20.0,
+              0.0,
+              399960.0,
+              0.0,
+              -20.0,
+              5600040.0
+            ],
+            "window": [
+              1098,
+              2707,
+              112,
+              116
+            ],
+            "shape": [
+              116,
+              112
+            ],
+            "transform": [
+              20.0,
+              0.0,
+              421920.0,
+              0.0,
+              -20.0,
+              5545900.0
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "scale": 0.0001,
+            "offset": -0.1,
+            "aoi_bbox": [
+              19.91,
+              50.04,
+              19.94,
+              50.06
+            ],
+            "recipe": "native-context-v1",
+            "calibration_basis": "Collection 1 STAC raster:bands; applied only in processing"
+          },
+          "sha256": "f9b0f71bdd059ee5243704eec12d583c58040961e2f3d6cc236856bf1c964eda",
+          "size_bytes": 22220
+        },
+        "scl": {
+          "file": "S2C_T34UDA_20250615T095047_L2A-krakow-scl.tif",
+          "plan": {
+            "asset_key": "scl",
+            "source_url": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/34/U/DA/2025/6/S2C_T34UDA_20250615T095047_L2A/SCL.tif",
+            "crs": "EPSG:32634",
+            "source_shape": [
+              5490,
+              5490
+            ],
+            "source_transform": [
+              20.0,
+              0.0,
+              399960.0,
+              0.0,
+              -20.0,
+              5600040.0
+            ],
+            "window": [
+              1098,
+              2707,
+              112,
+              116
+            ],
+            "shape": [
+              116,
+              112
+            ],
+            "transform": [
+              20.0,
+              0.0,
+              421920.0,
+              0.0,
+              -20.0,
+              5545900.0
+            ],
+            "dtype": "uint8",
+            "nodata": 0,
+            "scale": 1.0,
+            "offset": 0.0,
+            "aoi_bbox": [
+              19.91,
+              50.04,
+              19.94,
+              50.06
+            ],
+            "recipe": "native-context-v1",
+            "calibration_basis": "Collection 1 STAC raster:bands; applied only in processing"
+          },
+          "sha256": "f7bcd012383b23c7c7c9672462291c65aaa302e4218105db946b64b9eaead974",
+          "size_bytes": 3104
+        }
+      }
+    }
+  ],
+  "transfers": [
+    {
+      "item_id": "S2C_T34UDA_20250615T095047_L2A",
+      "band": "green",
+      "network_bytes": 2097153,
+      "range_requests": 4,
+      "etag": "\"dc5fcf3543e374c754f718e94fc1cefe-21\""
+    },
+    {
+      "item_id": "S2C_T34UDA_20250615T095047_L2A",
+      "band": "swir16",
+      "network_bytes": 1048577,
+      "range_requests": 3,
+      "etag": "\"ff0a3a2f4a227bc118037d09cb43be21-6\""
+    },
+    {
+      "item_id": "S2C_T34UDA_20250615T095047_L2A",
+      "band": "scl",
+      "network_bytes": 524289,
+      "range_requests": 3,
+      "etag": "\"1a2a2d8ea1744f9c26948ba20ae8116b\""
+    }
+  ],
+  "acquisition_limits": {
+    "maximum_native_pixels": 1000000,
+    "maximum_items": 12,
+    "maximum_aois": 4,
+    "maximum_network_bytes_per_asset": 25165824,
+    "maximum_network_bytes_per_bundle": 268435456,
+    "catalogue_timeout_seconds": 40,
+    "range_timeout_seconds": 30,
+    "range_block_bytes": 262144
+  }
+}

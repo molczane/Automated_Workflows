@@ -1,0 +1,26 @@
+{
+  "database": "../container.sqlite",
+  "workspace": "../container",
+  "max_attempts": 2,
+  "jobs": [
+    {
+      "member_id": "krakow-mndwi",
+      "item_id": "S2C_T34UDA_20250615T095047_L2A",
+      "aoi_bbox": [
+        19.91,
+        50.04,
+        19.94,
+        50.06
+      ],
+      "product": "mndwi",
+      "parameters": {
+        "threshold": 0.0,
+        "epsilon": 1e-06
+      },
+      "preparation": {
+        "resolution_m": 20,
+        "mask_policy": "scl"
+      }
+    }
+  ]
+}

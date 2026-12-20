@@ -1,0 +1,9 @@
+*
+!README.md
+!pyproject.toml
+!eo_processing/
+!eo_processing/**
+!container/
+!container/requirements-linux-amd64.txt
+**/__pycache__/
+**/*.pyc

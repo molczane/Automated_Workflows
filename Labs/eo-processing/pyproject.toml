@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agh-eo-processing"
+dynamic = ["version"]
+description = "Configurable Sentinel-1 and Sentinel-2 processing workflows"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26,<3",
+    "rasterio>=1.4.3,<2",
+    "pyproj>=3.6,<4",
+    "matplotlib>=3.8,<4",
+    "fsspec>=2024.5",
+]
+
+[project.optional-dependencies]
+bursts = [
+    "affine>=2.4",
+    "asf-search>=14.1,<15",
+    "dolphin>=0.43,<0.44",
+    "h5py>=3.8",
+    "scipy>=1.10",
+]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+eo-process = "eo_processing.cli:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "eo_processing.__version__"}
+
+[tool.setuptools.packages.find]
+include = ["eo_processing*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+eo_processing = ["schemas/*.sql", "data/core_manifest.json", "insar_graphs/*.xml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
